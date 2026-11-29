@@ -1,9 +1,9 @@
 !
 ! Title: HaGeZi's Badware Hoster Blocklist
 ! Description: Blocks known free hosters that also host badware via user content to prevent the use of these hosters for malicious purposes.
-! Version: 1.0.21.75
+! Version: 1.0.21.78
 ! Homepage: https://github.com/hagezi/dns-blocklists
-! Last modified: 2026-11-27T01:12:40.748Z
+! Last modified: 2026-11-29T00:32:44.601Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -17,13 +17,11 @@
 ||blogspot.co.at^
 ||blogspot.co.id^
 ||blogspot.co.il^
-||blogspot.co.in^
 ||blogspot.co.ke^
 ||blogspot.co.nz^
 ||blogspot.co.uk^
 ||blogspot.co.za^
 ||dothome.co.kr^
-||surfblocked.co.cc^
 ||thamboli.co.za^
 ||blogspot.com.ar^
 ||blogspot.com.au^
@@ -37,7 +35,6 @@
 ||blogspot.com.es^
 ||blogspot.com.mt^
 ||blogspot.com.mx^
-||blogspot.com.my^
 ||blogspot.com.ng^
 ||blogspot.com.pl^
 ||blogspot.com.tr^
@@ -250,6 +247,7 @@
 ||arrangiert.de^
 ||asia.cm^
 ||asia.gp^
+||asset-cdn.dev^
 ||at.cr^
 ||at.st^
 ||atsnx.com^
@@ -284,6 +282,7 @@
 ||betrunken.org^
 ||bg.gp^
 ||bget.ru^
+||bidiurl.com^
 ||bigheadhosting.net^
 ||bilder.lc^
 ||billblett.com^
@@ -311,9 +310,6 @@
 ||blogspot.ba^
 ||blogspot.be^
 ||blogspot.bg^
-||blogspot.blog^
-||blogspot.bom^
-||blogspot.br^
 ||blogspot.ca^
 ||blogspot.ch^
 ||blogspot.cl^
@@ -323,7 +319,6 @@
 ||blogspot.cz^
 ||blogspot.de^
 ||blogspot.dk^
-||blogspot.edu^
 ||blogspot.es^
 ||blogspot.eu^
 ||blogspot.fi^
@@ -456,6 +451,7 @@
 ||club-area.de^
 ||clumsy.de^
 ||cn.gp^
+||co.cc^
 ||co.gp^
 ||com.nu^
 ||com-portal.de^
@@ -484,11 +480,13 @@
 ||ct.ws^
 ||ct8.pl^
 ||ctempurl.com^
+||curryfielddistribution.com^
 ||cut.vin^
 ||cutedrive.com^
 ||cwqso.net^
 ||cyberbree.com^
 ||cyberfight.de^
+||cz.cc^
 ||cz.gp^
 ||d.gp^
 ||d3l.de^
@@ -609,6 +607,7 @@
 ||firearms.com^
 ||firm.nu^
 ||firstcloudit.com^
+||flashbuilder.net^
 ||flazio.com^
 ||fleek.co^
 ||flf.li^
@@ -684,6 +683,7 @@
 ||gildenseite.de^
 ||glide.page^
 ||glitch.me^
+||gmz.cc^
 ||godaddysites.com^
 ||gofreeserve.com^
 ||gomix.me^
@@ -828,6 +828,7 @@
 ||kortlink.dk^
 ||kr.gp^
 ||kraftonevent.com^
+||kre.cc^
 ||kro.kr^
 ||kulichki.net^
 ||kulichki.ru^
@@ -865,8 +866,10 @@
 ||lnk.ink^
 ||lnkz.at^
 ||loca.lt^
+||localhost.run^
 ||localto.net^
 ||localtonet.com^
+||loclx.io^
 ||logomebel.ru^
 ||look.in^
 ||lovable.app^
@@ -1004,6 +1007,7 @@
 ||orgfree.com^
 ||orgsites.com^
 ||os.md^
+||oundhertobeconsist.org^
 ||over-blog.com^
 ||own-free-website.com^
 ||oyn.at^
@@ -1030,6 +1034,7 @@
 ||phpnet.us^
 ||picvalley.net^
 ||piczo.com^
+||pinggy.link^
 ||pirchio.com^
 ||pixelt.de^
 ||pk.gp^
@@ -1193,6 +1198,7 @@
 ||test.lc^
 ||testingnow.me^
 ||th.gp^
+||thd.cc^
 ||thoughtlanes.net^
 ||tiiny.host^
 ||tiiny.io^
@@ -1294,6 +1300,7 @@
 ||voten.in^
 ||vuzelia.com^
 ||vz.lc^
+||w0of-woof.com^
 ||w3s.link^
 ||w3spaces.com^
 ||wapka.club^
@@ -1302,6 +1309,7 @@
 ||wapka.store^
 ||wapka.top^
 ||wapka.website^
+||wavesnetwork.dev^
 ||web.gg^
 ||web.pe^
 ||web-chat.eu^
@@ -1351,6 +1359,7 @@
 ||x.gp^
 ||x10.bz^
 ||x10.mx^
+||x10host.com^
 ||x9.eu^
 ||x90x.net^
 ||xaper.com^
