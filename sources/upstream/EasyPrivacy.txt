@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: xSGXj0MTbE+/1D2ymQ/hnQ
-! Version: 202612040502
+! Checksum: wPzo2O7cadyFnPncYTmxRg
+! Version: 202612051252
 ! Title: EasyPrivacy
-! Last modified: 04 Dec 2026 05:02 UTC
+! Last modified: 05 Dec 2026 12:52 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -59,6 +59,8 @@
 .hash.outbound-links.js
 .jp/pv?
 .jp/static/js/track.js
+.js?analyticsCommon=
+.js?id=GTM-
 .net/l.gif?
 .no/app/aas/a
 .outbound-links.file-downloads.js
@@ -104,6 +106,7 @@
 /?compression=*&ip=
 /?dm=*&blogid=$script
 /?essb_counter_
+/?id=GTM-
 /?l=gtmDataLayer
 /?livehit=
 /?log=experiment&
@@ -835,6 +838,7 @@
 /DG/DEFAULT/rest/*
 /dg_measurement_protocol.js
 /dh-analytics-prod/*
+/didomi-unblocker.min.js
 /diffuser.js
 /digital-data-enrichment.min.js
 /discourse-fingerprint_
@@ -974,6 +978,7 @@
 /ezoicanalytics.js
 /ezytrack.js
 /f.gif?
+/facebook-capi/event
 /facebook-pixel-worker.js
 /facebook-pixel.js
 /facebook/pixel.js
@@ -1189,6 +1194,7 @@
 /GoogleAnalyticsPlus/distilled.FirstTouch.js
 /googleAnalyticsTracking.js
 /googleEventTracking.js
+/googlesitekit-events-
 /googletag.js
 /googletagmanageranalytics.js
 /googletrack.js
@@ -1340,6 +1346,7 @@
 /intake/v2/rum.js
 /interaction/beacon
 /intercept/intercept.js
+/iokarsten/event
 /IOL.Analytics.Tracking.min.js
 /IPbeacon.min.js
 /ipdvdc.min.js
@@ -1362,6 +1369,7 @@
 /jquery.iframetracker-
 /jquery.trackstar.js
 /js-cdn/scstats.js
+/js-mixpanel-
 /js-responsive/minimal-analytics-$script
 /js-sdk-event.min.js
 /js/_analytics.js
@@ -1864,6 +1872,7 @@
 /pix.gif?
 /pixall.min.js
 /pixel-caffeine/build/frontend.js
+/pixel-events.js
 /pixel-manager.js?
 /pixel-tracker.js
 /pixel-tracking.
@@ -1874,12 +1883,12 @@
 /pixel.modern.js
 /pixel.track
 /pixel/email/*$image
+/pixel/ndp.js
 /pixel/nvrwe?
 /pixel/sbs?
 /pixel/view?
 /pixel/visit?
 /pixel2.gif?
-/pixel?clientId=
 /pixel?tag=
 /pixel_identifier.js
 /pixel_iframe.php
@@ -2852,6 +2861,7 @@
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
 /web-vitals-analytics.js
+/web-vitals-ga4.js
 /web-vitals-with-attribution.js
 /web-vitals.iife.js
 /web/push?
@@ -4513,6 +4523,7 @@ omni.soundestlink.com$image
 ||ccgateway.net^$third-party
 ||ccscserver.com^$third-party
 ||cdn-net.com^$third-party
+||cdnaffs.com^$third-party
 ||cdnlibjs.com^$third-party
 ||cdnmaster.com^$third-party
 ||cdnopw.com^$third-party
@@ -5669,6 +5680,7 @@ omni.soundestlink.com$image
 ||oranges88.com^$third-party
 ||orcapia.com^$third-party
 ||oribi.io^$third-party
+||origami-web-visitors.com^$third-party
 ||ositracker.com^$third-party
 ||otoshiana.com^$third-party
 ||ournet-analytics.com^$third-party
@@ -5691,7 +5703,6 @@ omni.soundestlink.com$image
 ||pages05.net^$third-party
 ||pagesense.io^$third-party
 ||pageview.click^$third-party
-||pandect.es^$third-party
 ||parametre.online^$third-party
 ||parklogic.com^$third-party
 ||parrable.com^$third-party
@@ -8250,6 +8261,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||api.bluecore.app/api/track/
 ||api.collarity.com/cws/*http
 ||api.config-security.com/first
+||api.cookiewow.com/api/v1/page_views
 ||api.country.is^$third-party
 ||api.croct.io^
 ||api.dappier.com/app/widget/logwidgetevent
@@ -8347,6 +8359,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||assets.apollo.io/micro/website-tracker/
 ||assets.hearstapps.com/commerce/release/affiliate-bundle.
 ||assets.jimstatic.com/at.js
+||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.minutemediacdn.com/mm-cwv-tracker/
 ||assets.moneymade.io/js/fp.min.js
 ||assets.sprocket.bz/trackers/
@@ -8929,7 +8942,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||direct-collect.dy-api.eu^
 ||direct-events-collector.spot.im^
 ||directnews.co.uk/feedtrack/
-||directory.cookieyes.com/api/v1/ip
 ||discovery.evvnt.com/prd/evvnt_discovery_plugin-latest.min.js
 ||disqus.com/api/ping
 ||disqus.com/event.js?$script
@@ -10270,6 +10282,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||run.app/event-tracking-trigger
 ||run.app/events-receiver/get-web-event
 ||run.app/metrics/
+||run.app/tag.js
 ||run.app/track.js
 ||rw.marchex.io^
 ||rybbit-analytics.livecounts.io^
@@ -10653,6 +10666,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||tag.getamigo.io^
 ||tag.imagino.com^
 ||tag.lexer.io^
+||tag.lifmo.ai^
 ||tag.mtrcs.samba.tv^
 ||tag.myplay.com^
 ||tag.pearldiver.io^
@@ -10682,6 +10696,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||technorati.com/technoratimedia-pixel.js
 ||techtarget.com^*/GetCookiesWithCallback?
 ||techweb.com/beacon/
+||telegram.org/pxl
 ||telemetrics.klaviyo.com^
 ||telemetry.bydata.com^
 ||telemetry.goodlifefitness.com^
@@ -13355,11 +13370,13 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||d401.dollartree.com^
 ||d712.theinformation.com^
 ||dabu.askmediagroup.com^
+||dailybreeze.com/script.js
 ||dailydevstatus.com/embed/script.js
 ||dailymail.co.uk/geo/
 ||dailymail.co.uk/rta2/
 ||dailymail.com/zephr/features
 ||dailymotion.com/logger/
+||dailynews.com/script.js
 ||dap.digitalgov.gov/Universal-Federated-Analytics-Min.js
 ||dap.hindustantimes.com^
 ||darkreader.org/elements/statistics.js
@@ -13455,6 +13472,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||e.used.ca/event
 ||e2ma.net/track/
 ||ea.epochbase.com^
+||eastbaytimes.com/script.js
 ||ebay.com/4xvLYt8n2y2Icbf2jCP_k_JP/
 ||ebay.com/delstats/
 ||ebay.com^*/customer_image_service?
@@ -13781,6 +13799,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||hqq.tv/cdn-cgi/trace
 ||html5games.com/event/
 ||htrace.wetvinfo.com^
+||hubspot.com/api/usage-logging/
 ||huggingface.co/js/script.js
 ||hulkshare.com/ajax/tracker.php
 ||hulu.com/metricsconfig
@@ -13996,6 +14015,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||lyngsat.com/system/loadclick.js
 ||m.facebook.com/ajax/weblite_resources_timing_logging/
 ||m365.cloud.microsoft/events
+||m869.presstelegram.com/script.js
 ||ma.gamersnexus.net^
 ||ma.redhat.com^
 ||macys.com/tag_path/
@@ -14043,6 +14063,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||mentimeter.com/performance-metrics
 ||mercdn.net/assets/scripts/raphaelp
 ||mercedes-benz.com/datadog-
+||mercurynews.com/script.js
 ||merriam-webster.com/lapi/v1/mwol-search/stats/lookup
 ||messari.io/js/wutangtrack.js
 ||messenger.com/ajax/bnzai?
@@ -14101,6 +14122,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||motorsport.com/stat/
 ||mov.t-mobile.com/p/js/1.js
 ||movetv.com/sa-events
+||mozilla.org/media/js/gtm-snippet.
 ||mp.imgur.com^
 ||mp.sintra.ai^
 ||mp.theepochtimes.com^
@@ -14241,6 +14263,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||pappagallu.onefootball.com^
 ||pardot.com/pd.js
 ||partsgeek.com/sspgt/
+||pasadenastarnews.com/script.js
 ||patient.info/a31h/
 ||pay4fans.com/api/analytics
 ||paypal.com/credit-presentment/log
@@ -14334,6 +14357,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||prairiedog.hashnode.com^
 ||pravda.com.ua/counter/
 ||prescouter.com/pd.js
+||pressenterprise.com/script.js
 ||priceline.com/pws/v1/ace/impression/
 ||priceline.com/svcs/mkt/tag/
 ||princetonreview.com/logging/
@@ -14421,6 +14445,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||redditstatic.com/shreddit/sentry-
 ||redfin.com/rift?
 ||redgifs.com/v2/metrics/
+||redlandsdailyfacts.com/script.js
 ||reelgood.com/v3.0/checkip
 ||rei.com/customer-analytics-attributes/
 ||reichelt.com/setsid.php?
@@ -14428,6 +14453,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||relay-prod.typeracer.com/flags/
 ||relay.fiverr.com^
 ||remarkable.com/api/proxy/marker
+||rentecdirect.com/lib/rentec/analytics
 ||report.senzia.cc^
 ||reports.tunein.com^
 ||researchgate.net/beacon/
@@ -14488,7 +14514,9 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sa.uswitch.com^
 ||saa.insideedition.com^
 ||samsung.com/us/web/internal/logger
+||sandiegouniontribune.com/script.js
 ||sapi.tremendous.com^
+||sbsun.com/script.js
 ||scholar.google.com^$ping
 ||sciencechannel.com/events/
 ||scloud.online/stat/
@@ -14526,6 +14554,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sf-syn.com/conversion_outbound_tracker$subdocument,domain=sourceforge.net
 ||sfchronicle.com/api/client-logs
 ||sfgate.com/api/client-logs
+||sgvtribune.com/script.js
 ||share.9cdn.net/share/short_cache/js/tracking/$domain=nine.com.au
 ||sharechat.com/event-tracking-service/
 ||sharesies.com/v1/identify
@@ -15135,6 +15164,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||wheregoes.com/api/event
 ||whispersinthecorridors.in/public/js/analytics.js
 ||whistleout.com.au/track
+||whittierdailynews.com/script.js
 ||wikihow.com/x/collect?
 ||wikily.gg/api/event
 ||wikimonde.com/matom.js
@@ -54517,7 +54547,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 @@||realestate.yahoo.co.jp/buy/assets/pages/shared/services/LoggingService.js$~third-party
 @@||rt.rtoaster.jp^$image,domain=ec-store.net
 @@||rtoaster.jp/Rtoaster.js$domain=peachjohn.co.jp|satofull.jp
-@@||rtoaster.jp^$script,domain=cecile.co.jp|ec-store.net|jreastmall.com|lexus.jp|melonbooks.co.jp|nitori-net.jp
+@@||rtoaster.jp^$script,domain=cecile.co.jp|ec-store.net|jreastmall.com|lexus.jp|melonbooks.co.jp|nishikawa1566.com|nitori-net.jp
 @@||s.yimg.jp/images/listing/tool/cv/ytag.js$domain=redstoneonline.jp|store-jp.nintendo.com
 @@||s.yjtag.jp/tag.js$script,domain=baseball.yahoo.co.jp|bousai.yahoo.co.jp|soccer.yahoo.co.jp|www.epson.jp
 @@||sail-horizon.com/spm/spm.v1.min.js$script,domain=voguegirl.jp

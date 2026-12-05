@@ -55,6 +55,7 @@
 ||arthoodie.com^
 ||arvetellefsen.no^
 ||assassinfitness.com^
+||astronomyfitmisguided.com^
 ||atlaspvs.com^
 ||atoins.com^
 ||atrendsz.com^
@@ -108,6 +109,7 @@
 ||bncentertainment.com^
 ||bnidigital.com^
 ||bombardina.pl^
+||booking.id36183016.date^
 ||boutiqueondemand.com^
 ||bradcroninnapo82.myshopify.com^
 ||breakshirts.com^
@@ -150,7 +152,6 @@
 ||coinaps.com^
 ||coinreq.com^
 ||colorandcotton.com^
-||com-coordinates.info^
 ||compoundexotics.com^
 ||confira.io^
 ||containably.com^
@@ -209,15 +210,17 @@
 ||e-visaindiaonline.com^
 ||earnpets.com^
 ||easypayment.me^
-||ebuy8.shop^
 ||ecomicrolab.com^
 ||ecs-online.ffm.to^
 ||edwardjhutley107375938786edwardjrhutley70205433153583usps.com^
+||elonmusk2x.org^
+||eltacosu.lol^
 ||emberio.com^
 ||enchantestore.myshopify.com^
 ||envisiongear.com^
 ||equiwarmpro.co^
 ||eset.co.il^
+||eshaalfawson.shop^
 ||esl-gaming.com^
 ||estiloserena.com.br^
 ||etaindia.org^
@@ -230,7 +233,6 @@
 ||evisaindia.com^
 ||evisaindia.org^
 ||ex-torrenty.org^
-||exclusivebuyz4uu.shop^
 ||expresscourier.delivery^
 ||expressmovers.com^
 ||extradevip.com^
@@ -247,6 +249,7 @@
 ||famoury.com^
 ||fapst.com^
 ||faunugraipt.com^
+||faze0.com^
 ||faze1.com^
 ||faze10.com^
 ||faze2.com^
@@ -278,6 +281,7 @@
 ||findglocal.com^
 ||finnews7.wordpress.com^
 ||fitgirl-repacks-site.org^
+||fitgirl-repacks.vip^
 ||fiusps.com^
 ||fixpub.com^
 ||flattee.com^
@@ -286,7 +290,6 @@
 ||food-network.fwh.is^
 ||freebitcoin.pages.dev^
 ||freedom-5g.com^
-||freegiftscards.shop^
 ||friday89.com^
 ||friday99.com^
 ||frostgoddess.com^
@@ -325,6 +328,7 @@
 ||gossvibe.com^
 ||greatoffersnow.com^
 ||gsport.com^
+||gtlinfrastructurelimited.com^
 ||habtoorloyal.com^
 ||hairyfy.com^
 ||happymod.cloud^
@@ -351,7 +355,6 @@
 ||i.fundatingquest.fun^
 ||iagadvanced.com^
 ||iaqorwr.com^
-||iceao.shop^
 ||icelandclothing.myshopify.com^
 ||igloaptopto.net^
 ||ikiha.com^
@@ -432,6 +435,7 @@
 ||kra18.com^
 ||kuyhaa.cc^
 ||lasercutjewelry.net^
+||laterrhymeascertain.world^
 ||lds.xyz^
 ||lemstore.com^
 ||leonoremanry.sa.com^
@@ -450,17 +454,16 @@
 ||lisabuddy.com^
 ||litcomplex.com^
 ||load.365analytics.xyz^
+||lomoor.com^
 ||look-like-star.myshopify.com^
 ||lozly.com^
 ||lp.voucheras.com^
-||lskg.shop^
 ||lucatee.com^
 ||lucchesestore.online^
 ||lucidtiger.com^
 ||luckyhomie.com^
 ||lucysstyle.com^
 ||luxsgear.com^
-||m.coinexeu.vip^
 ||maebl.com^
 ||magnite.shop^
 ||mail-cytanet.pages.dev^
@@ -705,6 +708,7 @@
 ||singleflirt.com^
 ||skincheap.com^
 ||skinszone.net^
+||skipped.vip^
 ||skyfollowerbridge.com^
 ||sligen.com^
 ||slimsyrups.ca^
@@ -722,7 +726,6 @@
 ||souhoney.com^
 ||source84.com^
 ||southernlife.net^
-||sport-specialoffers.shop^
 ||sportfanlab.com^
 ||sportfirestore.com^
 ||sportsapparelmarket.com^
@@ -750,7 +753,6 @@
 ||successglossary.com^
 ||sugarandpearl.com^
 ||suitablepartner.life^
-||suitaptcope.live^
 ||summersale.co^
 ||summersale.online^
 ||supercutestuff.com^
@@ -768,9 +770,8 @@
 ||teezill.com^
 ||telegramweb.vercel.app^
 ||telemarktalk.com^
-||terinaverkler.click^
 ||terverystaio.info^
-||teslatime.net^
+||teslacar.io^
 ||theeaglebrand.company.site^
 ||theneurobalancetherapy.org^
 ||theonepercentcommunity.com^
@@ -816,11 +817,13 @@
 ||unifully.com^
 ||uniswap.host^
 ||uniswap.ro^
+||uniswap1.life^
 ||uniswapagent.com^
 ||uniswapai.xyz^
 ||uniswapapp.xyz^
 ||uniswapbot.xyz^
 ||uniswapcapital.xyz^
+||uniswapcriterion.org^
 ||uniswapdao.xyz^
 ||uniswapdefi.xyz^
 ||uniswapetf.xyz^
@@ -835,14 +838,12 @@
 ||uniswaptoken.xyz^
 ||uniswaptrading.xyz^
 ||universityofqatarrectorate.godaddysites.com^
-||updatesnow.click^
 ||upfilm.pl^
 ||uplevelreward.com^
 ||uprising.kip.pro^
 ||ureashi.com^
 ||us99.pro^
 ||uschse04.my03.com^
-||uszjj.fyjkxzq.shop^
 ||uusilemmikki.com^
 ||valeofoodsgroup.com^
 ||validsteamkeys.com^
@@ -873,6 +874,7 @@
 ||vod-tv.pl^
 ||vod.film^
 ||vodfix.pl^
+||vodlist.com^
 ||volcomofficial.com^
 ||voucheras.com^
 ||w0-eg-d12-de-yd-nka-ne-rklkyazwo0.vercel.app^
