@@ -117226,6 +117226,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||u.gh-proxy.com^
 ||datahighway-web.fancode.com^
 ||observability.x5.ru^
 ||pixel-pinger.aistrm.net^
@@ -117304,6 +117305,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||analytics.canibringto.com^
 ||analytics.cesaralvescorretor.com.br^
 ||analytics.chefnudge.com^
+||analytics.chophim.
 ||analytics.clivemeindl.com^
 ||analytics.codealpha.io^
 ||analytics.coolsite.cc^
@@ -490193,6 +490195,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||ldplayer.net/api/visitor-signal|
 ||subsplease.org/analytics
 ||french-stream.net/hists/
 ||ads.x5media.ru/api/v*/pixel/
@@ -498544,6 +498547,7 @@ $cookie=ev_did,domain=diariovasco.com
 !
 ! NOTE: Specific apps
 !
+||matk.temu.com^
 ||web.facebook.com^$app=com.teslacoilsw.launcher
 ||tracking.ibotta-classic.ipn-ops.net^$app=com.ibotta.android
 ||firebaselogging-pa.googleapis.com^$app=com.sampleapp
@@ -498698,6 +498702,7 @@ dlsdk.appsflyer.com^
 !
 ! NOTE: Regular rules
 !
+||beacon.logging.zozo.com^
 ||model-api.learnings.ai^
 ||appmetrica.sovcombank.ru^
 ||pp3-sdkdata-v2.profilepassport.jp^
@@ -500025,6 +500030,8 @@ d4?appid*type*
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249050
+@@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=westwing.co.uk|westwing.com.br|westwing.cz|westwing.de|westwing.es|westwing.fr|westwing.it|westwing.nl|westwing.sk
 ! slides broken
 @@||rtoaster.jp^$script,domain=nishikawa1566.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248893
@@ -505296,6 +505303,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||beelinecolor.com^
 ||beewhispering.com^
 ||beginnerpancake.com^
+||begoniaflora.com^
 ||beholdthyson.com^
 ||benchlamp.com^
 ||benefitboys.com^
@@ -505827,6 +505835,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||drydrum.com^
 ||dryerwasher.com^
 ||dualping.com^
+||duckshelf.com^
 ||duetcode.com^
 ||dusthorses.com^
 ||dustydime.com^
@@ -505841,6 +505850,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||earthyfarm.com^
 ||eastcapelots.com^
 ||eastpalms.com^
+||eaststanders.com^
 ||easysecurity.net^
 ||easysyncnews.com^
 ||eatablesquare.com^
@@ -505858,11 +505868,13 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||effulgenttempest.com^
 ||eggexperts.com^
 ||eggrecipe.com^
+||eightcolor.com^
 ||eightgreens.com^
 ||eighthlayer.net^
 ||elasticchange.com^
 ||elderlytown.com^
 ||elegantboulevard.com^
+||elitealb.com^
 ||elusivebreeze.com^
 ||elusivecascade.com^
 ||embellishedmeadow.com^
