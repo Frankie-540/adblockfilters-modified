@@ -574,6 +574,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||tryvisitor.com^$third-party
 ||rtbtrackie.com^
 ||agilesrv.com^
 ||service.wemass.com^
@@ -118638,8 +118639,10 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||tivan.video.yahoo.com^
 ||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
+||dp-collect.elementagames.com^
 ||nelo2-col.navercorp.com^
 ||analytics.morphe-patches.software^
 ||stats.slashed.cloud^
@@ -535267,6 +535270,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+/^https:\/\/www\.upday\.com\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]\.js$/$script,match-case,domain=upday.com
 ||api.seel.com/gateway/frontend/api/push-event|
 getmatch.ru#%#//scriptlet('set-local-storage-item', 'ca_landing_anon_id', '$remove$')
 ||getmatch.ru/api/analytics/
@@ -535274,6 +535278,8 @@ getmatch.ru#%#//scriptlet('set-local-storage-item', 'ca_landing_anon_id', '$remo
 ||api.cian.ru/browser-telemetry/v*/send-log/
 ||api.chzzk.naver.com/service/live-status
 ||allkeyshop.com/analytics/
+||tiger-algebra.com/papi/vitals
+||elementagames.com/server/index.php/home/point$xmlhttprequest
 ||moanatv.live/api/analytics-ingest|
 ||neuralanalog.com/ph/
 ||neuralanalog.com/fb-capi/
@@ -545166,6 +545172,8 @@ d4?appid*type*
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://x.com/etsujiro/status/2133302847160897602
+@@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~third-party
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249780
 @@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249720
