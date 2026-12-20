@@ -4,9 +4,9 @@ payload:
   # Description: 适用于 Clash Classical 的去广告合并规则，每 12 小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、Hblock、OISD Basic、StevenBlack hosts、Pollock hosts、anti-AD、Phishing URL Blocklist、Malicious URL Blocklist、Online Malicious URL Blocklist、PeterLowe、SmartTV、HageziMultiPro、HaGeZi's Apple Tracker Blocklist、HaGeZi's Badware Hoster Blocklist、HaGeZi's Windows/Office Tracker Blocklist、HaGeZi's Xiaomi Tracker Blocklist、HaGeZi's Vivo Tracker Blocklist、HaGeZi's Samsung Tracker Blocklist、HaGeZi's OPPO & Realme Tracker Blocklist、HaGeZi's Gambling Blocklist、HaGeZi's Threat Intelligence Feeds、uBlock Badware risks、OISD Big、Stalkerware、Scam Blocklist、uBlock Ads、uBlock Privacy、AdGuard Tracking Protection、AdGuard Annoyances、lingeringsound adblock_auto。Lite 版仅针对国内域名拦截。
   # Homepage: https://github.com/Frankie-540/adblockfilters-modified
   # Source: https://raw.githubusercontent.com/Frankie-540/adblockfilters-modified/main/rules/adblockclashclassicallite.yaml
-  # Version: 20261219212802
-  # Last modified: 2026/12/19 21:28:02
-  # Blocked domains: 26791
+  # Version: 20261220204333
+  # Last modified: 2026/12/20 20:43:33
+  # Blocked domains: 27114
   #
   - DOMAIN,0-0asia.com
   - DOMAIN,00001676.com
@@ -15,8 +15,6 @@ payload:
   - DOMAIN,00012023.com
   - DOMAIN,0001zhekoushouyoupingtai.org.cn
   - DOMAIN,server.000444.cn
-  - DOMAIN,001.app
-  - DOMAIN,00114137.com
   - DOMAIN,001zhekoushouyouhezi.org.cn
   - DOMAIN,002.sh.cn
   - DOMAIN,002310.cn
@@ -30,9 +28,18 @@ payload:
   - DOMAIN,007sbw.cn
   - DOMAIN,status.007yp.com
   - DOMAIN,00929.com
+  - DOMAIN,009b.app
+  - DOMAIN,009g.app
   - DOMAIN,009hd.app
+  - DOMAIN,009i.app
+  - DOMAIN,009j.app
   - DOMAIN,009kf.app
+  - DOMAIN,009m.app
   - DOMAIN,009my.app
+  - DOMAIN,009o.app
+  - DOMAIN,009q.app
+  - DOMAIN,009r.app
+  - DOMAIN,009t.app
   - DOMAIN,00cf.com
   - DOMAIN,00ef6bce51ccd47d.com
   - DOMAIN,010aa.cn
@@ -46,9 +53,6 @@ payload:
   - DOMAIN,01219.my
   - DOMAIN,01302.cn
   - DOMAIN,013572.cn
-  - DOMAIN,014901490149a.com
-  - DOMAIN,014901490149b.com
-  - DOMAIN,014901490149c.com
   - DOMAIN,014b7530f014d545.com
   - DOMAIN,014d3c192313c843.com
   - DOMAIN,01515.vip
@@ -84,6 +88,7 @@ payload:
   - DOMAIN,0398smenxia.com
   - DOMAIN,03ab2qdorz.com
   - DOMAIN,gemini.03vps.cn
+  - DOMAIN,04028.cc
   - DOMAIN,04379.cc
   - DOMAIN,0442e82f19c68f18.com
   - DOMAIN,0453.hl.cn
@@ -122,7 +127,6 @@ payload:
   - DOMAIN,062ccdb0167dad6c.com
   - DOMAIN,063501.com
   - DOMAIN,06470.cn
-  - DOMAIN,0665gg.com
   - DOMAIN,06743.vip
   - DOMAIN,069.cc
   - DOMAIN,06eu.us
@@ -132,7 +136,6 @@ payload:
   - DOMAIN,06on.us
   - DOMAIN,status.0705.fun
   - DOMAIN,071d0c8b5c4b0ec9.com
-  - DOMAIN,072207.com
   - DOMAIN,m.072va.cn
   - DOMAIN,07353.com
   - DOMAIN,0735tc.cn
@@ -168,7 +171,7 @@ payload:
   - DOMAIN,08f61fc6f31de219.com
   - DOMAIN,m.08jq9b.cn
   - DOMAIN,08office.com.cn
-  - DOMAIN,08xin.com
+  - DOMAIN,09.app
   - DOMAIN,tzl.091023.xyz
   - DOMAIN,09107.vip
   - DOMAIN,09306.cn
@@ -256,7 +259,6 @@ payload:
   - DOMAIN,1015600.com
   - DOMAIN,101sexmovies.com
   - DOMAIN,1021thesound.com
-  - DOMAIN,103.115.56.12
   - DOMAIN,103.115.57.95
   - DOMAIN,10416548a9755.xyz
   - DOMAIN,10592.eu.cc
@@ -315,8 +317,8 @@ payload:
   - DOMAIN,116.205.168.247
   - DOMAIN,11653388.com
   - DOMAIN,1166.com
-  - DOMAIN,11666.com
   - DOMAIN,117.157.17.194
+  - DOMAIN,117.72.112.223
   - DOMAIN,117.72.125.206
   - DOMAIN,117131e5d83359d5.com
   - DOMAIN,11745.cn
@@ -327,6 +329,7 @@ payload:
   - DOMAIN,1187000222.com
   - DOMAIN,1188.com
   - DOMAIN,119.91.141.214
+  - DOMAIN,119xiazai.com
   - DOMAIN,11aog.com
   - DOMAIN,11dd.xyz
   - DOMAIN,11e11ab599d6b736.com
@@ -364,7 +367,6 @@ payload:
   - DOMAIN,121mai0112.com
   - DOMAIN,12221.cfd
   - DOMAIN,12291.com
-  - DOMAIN,123.232.43.185
   - DOMAIN,123.249.20.250
   - DOMAIN,123.57.153.206
   - DOMAIN,123.57.30.209
@@ -378,6 +380,15 @@ payload:
   - DOMAIN,1234wu.com
   - DOMAIN,123835.com
   - DOMAIN,1239090.com
+  - DOMAIN,1239aaa123.baby
+  - DOMAIN,1239aaa123.click
+  - DOMAIN,1239aaa123.com
+  - DOMAIN,1239aaa123.lol
+  - DOMAIN,1239aaa123.mom
+  - DOMAIN,1239aaa123.monster
+  - DOMAIN,1239aaa123.pics
+  - DOMAIN,1239aaa123.sbs
+  - DOMAIN,1239aaa123.xyz
   - DOMAIN,123aog.com
   - DOMAIN,123jzs.com
   - DOMAIN,123lm.com
@@ -396,6 +407,8 @@ payload:
   - DOMAIN,126.com
   - DOMAIN,admusicpic.music.126.net
   - DOMAIN,ads.music.126.net
+  - DOMAIN,android.push.126.net
+  - DOMAIN,api-sentry.ws.126.net
   - DOMAIN,iadmusicmat.music.126.net
   - DOMAIN,iadmusicmatvideo.music.126.net
   - DOMAIN,img1.126.net
@@ -450,6 +463,7 @@ payload:
   - DOMAIN,1366.co
   - DOMAIN,136bet4.com
   - DOMAIN,13785.cn
+  - DOMAIN,138bets.net
   - DOMAIN,139.198.15.223
   - DOMAIN,139.224.67.151
   - DOMAIN,ad.mcloud.139.com
@@ -457,6 +471,7 @@ payload:
   - DOMAIN,lyapi.1391.com
   - DOMAIN,mhjk.1391.com
   - DOMAIN,13982.com
+  - DOMAIN,139slots.asia
   - DOMAIN,13cdfbb86083d6b5.com
   - DOMAIN,13cee53650459d21.com
   - DOMAIN,13e8c7eddf1dc73d.com
@@ -514,6 +529,7 @@ payload:
   - DOMAIN,adgeo.163.com
   - DOMAIN,adimg.163.com
   - DOMAIN,analytics.163.com
+  - DOMAIN,api.iplay.163.com
   - DOMAIN,bobo.163.com
   - DOMAIN,channel.m.163.com
   - DOMAIN,clientlog.music.163.com
@@ -635,6 +651,7 @@ payload:
   - DOMAIN,ads.17track.net
   - DOMAIN,vstlog.17u.cn
   - DOMAIN,17weilai.net
+  - DOMAIN,17wowph.co
   - DOMAIN,18-60s.com
   - DOMAIN,180.76.153.78
   - DOMAIN,180.76.52.207
@@ -652,6 +669,9 @@ payload:
   - DOMAIN,1866.co
   - DOMAIN,188.vip
   - DOMAIN,1889cp73.cc
+  - DOMAIN,188jili.link
+  - DOMAIN,188jili.one
+  - DOMAIN,188jili.wiki
   - DOMAIN,email.189.cn
   - DOMAIN,webwebfenxi.189.cn
   - DOMAIN,18boompanalo.cc
@@ -664,7 +684,6 @@ payload:
   - DOMAIN,link.1905.com
   - DOMAIN,190b32ea962065fb.com
   - DOMAIN,191game.com
-  - DOMAIN,19275.cn
   - DOMAIN,19335.cn
   - DOMAIN,19374.cn
   - DOMAIN,195193.com
@@ -736,6 +755,7 @@ payload:
   - DOMAIN,1tlm.cn
   - DOMAIN,1tvg524vih.com
   - DOMAIN,1win-casino.best
+  - DOMAIN,1wkg.cn
   - DOMAIN,wowjs.1www.cn
   - DOMAIN,1wwwqishuiyinyue.com.cn
   - DOMAIN,1x3x.com
@@ -828,7 +848,7 @@ payload:
   - DOMAIN,2026zuixindianshijumianfeiguankan.com.cn
   - DOMAIN,202799.cc
   - DOMAIN,202m.com
-  - DOMAIN,203322.com
+  - DOMAIN,202superph.vip
   - DOMAIN,20340.cn
   - DOMAIN,203606.xyz
   - DOMAIN,2060advisory.com
@@ -850,6 +870,7 @@ payload:
   - DOMAIN,2144.cn
   - DOMAIN,2144.com
   - DOMAIN,2147ae4e85715ac1.com
+  - DOMAIN,216wowph.com
   - DOMAIN,218.29.16.163
   - DOMAIN,21b5237a358c4ae7.com
   - DOMAIN,ad.21cn.com
@@ -866,6 +887,7 @@ payload:
   - DOMAIN,222gallery.com
   - DOMAIN,223x98m.cn
   - DOMAIN,2255039.com
+  - DOMAIN,226wowph.com
   - DOMAIN,22769.cn
   - DOMAIN,2288bet.app
   - DOMAIN,2288bet.cc
@@ -873,14 +895,17 @@ payload:
   - DOMAIN,2288bet3.com
   - DOMAIN,2288bet5.com
   - DOMAIN,2288fun.com
+  - DOMAIN,228aceph.cc
   - DOMAIN,22936.cn
   - DOMAIN,22996.cn
+  - DOMAIN,229superph.vip
   - DOMAIN,22bao.com
   - DOMAIN,22ev88.com
   - DOMAIN,matomo.22kf.com
   - DOMAIN,22wwwqishuiyinyue.com.cn
   - DOMAIN,23172.cn
   - DOMAIN,232380f2b2bf1296.com
+  - DOMAIN,232wowph.club
   - DOMAIN,2333.com
   - DOMAIN,233599.com
   - DOMAIN,233778.xyz
@@ -904,77 +929,13 @@ payload:
   - DOMAIN,23wwwqishuiyinyue.com.cn
   - DOMAIN,23yue.cn
   - DOMAIN,240a1ce4c10d29a9.com
-  - DOMAIN,24158.vip
   - DOMAIN,24162.tw
-  - DOMAIN,242244.xyz
-  - DOMAIN,24320.cn
-  - DOMAIN,24591.cc
-  - DOMAIN,248555.top
-  - DOMAIN,24bb0cd0c3b8480d.com
-  - DOMAIN,24coinqianbaoxiazaigw.com.cn
   - DOMAIN,m.24ihe.cn
-  - DOMAIN,24qianbaoappxiazaianzhuanggw.com.cn
-  - DOMAIN,250a3526251.xin
-  - DOMAIN,250dc635d2a36512.com
-  - DOMAIN,2513.com.cn
-  - DOMAIN,25451.cn
   - DOMAIN,nezha.256119.xyz
-  - DOMAIN,25662zubo23739.com
-  - DOMAIN,2584256188.work
-  - DOMAIN,25847.com
-  - DOMAIN,258zw.com
-  - DOMAIN,25936.vip
-  - DOMAIN,25996m.com
-  - DOMAIN,25az.com
-  - DOMAIN,25d0574129a1f77f.com
-  - DOMAIN,25de76a0ade4fa02.com
-  - DOMAIN,25f312d381f94de4.com
-  - DOMAIN,25ffa63d6d9093c6.com
-  - DOMAIN,25t9uxgnx.com
-  - DOMAIN,260103.cfd
-  - DOMAIN,2607.cn
-  - DOMAIN,260999.com
-  - DOMAIN,261467.xyz
-  - DOMAIN,261615.xyz
-  - DOMAIN,26254275460e01db.com
-  - DOMAIN,262j.com
-  - DOMAIN,26866.my
-  - DOMAIN,269527.cc
-  - DOMAIN,26gq.com
-  - DOMAIN,26skins.com
-  - DOMAIN,26v.cn
-  - DOMAIN,26wwwqishuiyinyue.com.cn
-  - DOMAIN,26zsd.cn
-  - DOMAIN,27090.cc
-  - DOMAIN,271b0c2b40b818dd.com
-  - DOMAIN,273dce9ebd.top
-  - DOMAIN,275-win.com
-  - DOMAIN,27639f535f4ca336.com
-  - DOMAIN,278365174.cn
-  - DOMAIN,27869.xin
-  - DOMAIN,27wwwqishuiyinyue.com.cn
   - DOMAIN,ad.23.88.207.28.cn
-  - DOMAIN,28154516379a1cde.com
-  - DOMAIN,2828.cfd
-  - DOMAIN,282a29cef89e25fe.com
-  - DOMAIN,28395.cc
-  - DOMAIN,28493.com
-  - DOMAIN,28628f24a4d46e92.com
-  - DOMAIN,2870.cn
-  - DOMAIN,287636.xyz
-  - DOMAIN,2877.com
-  - DOMAIN,2883331cc1.pro
-  - DOMAIN,2885.com
-  - DOMAIN,288c2e691902665c.com
   - DOMAIN,vip222idc.s169.288idc.com
   - DOMAIN,a1.289.com
-  - DOMAIN,28wwwqishuiyinyue.com.cn
-  - DOMAIN,28yj.app
-  - DOMAIN,290142.xyz
-  - DOMAIN,29035.cn
-  - DOMAIN,29049.cc
-  - DOMAIN,29138.cc
-  - DOMAIN,29274.cn
+  - DOMAIN,292f529d831e911f.com
   - DOMAIN,29371.cn
   - DOMAIN,295412.com
   - DOMAIN,2a.com.cn
@@ -1026,6 +987,7 @@ payload:
   - DOMAIN,file.30.net
   - DOMAIN,static.3001.net
   - DOMAIN,analytics.300624.com
+  - DOMAIN,300ds.org
   - DOMAIN,300year.top
   - DOMAIN,30179.cn
   - DOMAIN,301848.com
@@ -1082,8 +1044,6 @@ payload:
   - DOMAIN,3322032.com
   - DOMAIN,332903494.xyz
   - DOMAIN,333.cc
-  - DOMAIN,333498.com
-  - DOMAIN,33364.com
   - DOMAIN,333bet.casino
   - DOMAIN,333bet2.com
   - DOMAIN,334999.com
@@ -1103,6 +1063,7 @@ payload:
   - DOMAIN,33cssf.cn
   - DOMAIN,33ev88.com
   - DOMAIN,33pgkn.com
+  - DOMAIN,33wowph.net
   - DOMAIN,33yh68.com
   - DOMAIN,209.8.180.34.com
   - DOMAIN,34066.xin
@@ -1123,6 +1084,7 @@ payload:
   - DOMAIN,35390e280054497e.com
   - DOMAIN,353qp5.com
   - DOMAIN,35475.cn
+  - DOMAIN,3550z.tv
   - DOMAIN,35680.top
   - DOMAIN,35851.cn
   - DOMAIN,3587p.com
@@ -1253,6 +1215,7 @@ payload:
   - DOMAIN,360tiyu2.cn
   - DOMAIN,display.360totalsecurity.com
   - DOMAIN,cdndown.360tpcdn.com
+  - DOMAIN,hot.m.shouji.360tpcdn.com
   - DOMAIN,softdl.360tpcdn.com
   - DOMAIN,softdl2.360tpcdn.com
   - DOMAIN,360weishi-360.cn
@@ -1335,7 +1298,6 @@ payload:
   - DOMAIN,38mhw.com
   - DOMAIN,m.38xs.com
   - DOMAIN,38yh93.com
-  - DOMAIN,38zu.cn
   - DOMAIN,abody.39.net
   - DOMAIN,app-g.39.net
   - DOMAIN,d.39.net
@@ -1350,19 +1312,18 @@ payload:
   - DOMAIN,397d588588afac61.com
   - DOMAIN,app.3987.com
   - DOMAIN,m.3987.com
+  - DOMAIN,3990.tv
   - DOMAIN,39990.com
   - DOMAIN,39a3b98014924812.com
   - DOMAIN,39f592b9e9474e60.com
   - DOMAIN,classic.39health.com
   - DOMAIN,39mob.com
   - DOMAIN,fbmjc.39yst.com
-  - DOMAIN,jsm.39yst.com
   - DOMAIN,3a00490c4f8b7d71.com
   - DOMAIN,3a7bcb472036ae42.com
   - DOMAIN,3a9.net
   - DOMAIN,3a986fad3ecae9ea.com
   - DOMAIN,3ace32d09bde1b69.com
-  - DOMAIN,3ae0b6a3b4aed76b.com
   - DOMAIN,3ae514078a500eae.com
   - DOMAIN,3b75e23fcef7e031.com
   - DOMAIN,abc.3bcs.cn
@@ -1388,10 +1349,8 @@ payload:
   - DOMAIN,3e1.cn
   - DOMAIN,3e22ae.com
   - DOMAIN,3ecad372c8d4715e.com
-  - DOMAIN,3ef73970e9c8d80b.com
   - DOMAIN,3estafetamexicana.top
   - DOMAIN,3f571039adca8b47.com
-  - DOMAIN,3fcca477493e51e6.com
   - DOMAIN,3fjc.cn
   - DOMAIN,3fpbet.com
   - DOMAIN,gostat.3g.cn
@@ -1415,6 +1374,7 @@ payload:
   - DOMAIN,3p8801.co
   - DOMAIN,3pf2kwmc3g.com
   - DOMAIN,3pgkn.com
+  - DOMAIN,3poker.cn
   - DOMAIN,3pradapg.com
   - DOMAIN,3q3l.cn
   - DOMAIN,3rainhaspg.com
@@ -1449,14 +1409,12 @@ payload:
   - DOMAIN,40wv.com
   - DOMAIN,41188844.com
   - DOMAIN,414309.cn
-  - DOMAIN,415be81928fd3250.com
   - DOMAIN,416548ebbf96c1b9.com
   - DOMAIN,417-bet.net
   - DOMAIN,4191d01ebd1bc2da.com
   - DOMAIN,41942.vip
   - DOMAIN,419833.com
   - DOMAIN,420367af1a9266c1.com
-  - DOMAIN,42043.cn
   - DOMAIN,420555.com
   - DOMAIN,420aeb23214e0f9c.com
   - DOMAIN,420km.cn
@@ -1465,6 +1423,7 @@ payload:
   - DOMAIN,42120.cn
   - DOMAIN,42200.cn
   - DOMAIN,422877.com
+  - DOMAIN,422lovejili.com
   - DOMAIN,42329.vip
   - DOMAIN,4234.org
   - DOMAIN,4234q.com
@@ -1514,7 +1473,6 @@ payload:
   - DOMAIN,451t.cn
   - DOMAIN,452c4e295b30017b.com
   - DOMAIN,456bet6.com
-  - DOMAIN,458.vip
   - DOMAIN,45852.cn
   - DOMAIN,45863.vip
   - DOMAIN,462e646be16fa55d.com
@@ -1528,8 +1486,8 @@ payload:
   - DOMAIN,47.104.96.89
   - DOMAIN,47.105.36.109
   - DOMAIN,47.105.74.195
-  - DOMAIN,47.109.104.63
   - DOMAIN,47.115.37.164
+  - DOMAIN,47.120.34.30
   - DOMAIN,47.121.138.211
   - DOMAIN,47.123.2.19
   - DOMAIN,47.95.246.31
@@ -1541,7 +1499,6 @@ payload:
   - DOMAIN,47330.vip
   - DOMAIN,47490.cn
   - DOMAIN,4761810.com
-  - DOMAIN,47774.com
   - DOMAIN,47787.com
   - DOMAIN,47e26edce97afc2a.com
   - DOMAIN,47f636d16a564d6b.com
@@ -1553,8 +1510,10 @@ payload:
   - DOMAIN,484sa.cn
   - DOMAIN,48571.cn
   - DOMAIN,4862b7f8c8a8535f.com
+  - DOMAIN,488568.com
   - DOMAIN,4888033.com
   - DOMAIN,4888g.vip
+  - DOMAIN,488lovejili.vip
   - DOMAIN,48a00041168132b3.com
   - DOMAIN,48jl12.com
   - DOMAIN,48jl6.com
@@ -1651,7 +1610,6 @@ payload:
   - DOMAIN,4gkuailian.com.cn
   - DOMAIN,4h44.com
   - DOMAIN,jb.4hw.com.cn
-  - DOMAIN,js.4hw.com.cn
   - DOMAIN,ssp.4hw.com.cn
   - DOMAIN,4jitobd.com
   - DOMAIN,m.4joon8.cn
@@ -1844,6 +1802,7 @@ payload:
   - DOMAIN,5213s.com
   - DOMAIN,521520.com.cn
   - DOMAIN,52182f4f15cd84fc.com
+  - DOMAIN,5218x.com
   - DOMAIN,52292.cn
   - DOMAIN,5229c4164a9fc005.com
   - DOMAIN,5251.net
@@ -1862,12 +1821,14 @@ payload:
   - DOMAIN,52pk.com
   - DOMAIN,ad-drs.52qumao.com
   - DOMAIN,ad-drs-ipv6.52qumao.com
+  - DOMAIN,api-adx.52qumao.com
   - DOMAIN,t-adx.52qumao.com
   - DOMAIN,52read.cn
   - DOMAIN,amz-web.52ritao.cn
   - DOMAIN,adm.52swine.com
   - DOMAIN,52wyx.com.cn
   - DOMAIN,52xiyou.com
+  - DOMAIN,api.52youtu.com
   - DOMAIN,52yysf.com
   - DOMAIN,52zhushou.com
   - DOMAIN,a.52zxw.com
@@ -1890,14 +1851,16 @@ payload:
   - DOMAIN,53yh66.com
   - DOMAIN,5414050.com
   - DOMAIN,5414900.com
+  - DOMAIN,544lovejili.com
   - DOMAIN,54508e3ba66df965.com
   - DOMAIN,54540333.com
   - DOMAIN,54608.cn
   - DOMAIN,5467b.vip
-  - DOMAIN,5471fce91f11612a.com
+  - DOMAIN,54778.vip
   - DOMAIN,54836.cn
   - DOMAIN,54839.vip
   - DOMAIN,549d046201bd1ce6.com
+  - DOMAIN,54a306219cf0185c.com
   - DOMAIN,54kefu.net
   - DOMAIN,down.54nb.com
   - DOMAIN,55.la
@@ -1947,6 +1910,7 @@ payload:
   - DOMAIN,55d91e2b0bfa80a6.com
   - DOMAIN,55pgkn.com
   - DOMAIN,55vipaba.top
+  - DOMAIN,55wowph.net
   - DOMAIN,acs.56.com
   - DOMAIN,agent.56.com
   - DOMAIN,cdn.danmu.56.com
@@ -1960,8 +1924,6 @@ payload:
   - DOMAIN,www.56.com
   - DOMAIN,56.js.cn
   - DOMAIN,560023ac79093411.com
-  - DOMAIN,56103.vip
-  - DOMAIN,56174.xin
   - DOMAIN,562013.com
   - DOMAIN,56308.cc
   - DOMAIN,563228.xyz
@@ -2010,7 +1972,6 @@ payload:
   - DOMAIN,advert.58.com
   - DOMAIN,brandshow.58.com
   - DOMAIN,jing.58.com
-  - DOMAIN,jumpluna.58.com
   - DOMAIN,news.58.com
   - DOMAIN,poro.58.com
   - DOMAIN,ptracker.58.com
@@ -2018,6 +1979,7 @@ payload:
   - DOMAIN,tracklog.58.com
   - DOMAIN,usdtop.58.com
   - DOMAIN,zzpush.58.com
+  - DOMAIN,apiwmda.58.com.cn
   - DOMAIN,58075.cc
   - DOMAIN,5811x.com
   - DOMAIN,5818888.com
@@ -2060,7 +2022,6 @@ payload:
   - DOMAIN,599.com
   - DOMAIN,59958b.com
   - DOMAIN,599671c4b17628b6.com
-  - DOMAIN,59cn.cn
   - DOMAIN,59yh85.com
   - DOMAIN,5a598e64c3c2ea3c.com
   - DOMAIN,5a6279161db55c43.com
@@ -2076,228 +2037,26 @@ payload:
   - DOMAIN,5b3768c3451cfb68.com
   - DOMAIN,5b42206ca9c4e7d8.com
   - DOMAIN,5b6ca73c2792c121.com
-  - DOMAIN,5c0639633cd3f898.com
-  - DOMAIN,5c1b354f684b2fda.com
-  - DOMAIN,5c9d116873a508d7.com
-  - DOMAIN,5cb69e8045837fa9.com
-  - DOMAIN,5cc392ca07790b44.com
-  - DOMAIN,5ce111f4b022ef4e.com
-  - DOMAIN,5cq.com
-  - DOMAIN,5djl12.cc
-  - DOMAIN,5djl17.cc
-  - DOMAIN,5djl28.cc
-  - DOMAIN,5djl36.cc
-  - DOMAIN,5djl61.cc
-  - DOMAIN,5djl65.cc
-  - DOMAIN,5djl83.cc
-  - DOMAIN,5e929e64119bd4e6.com
-  - DOMAIN,5enhjla7z.com
-  - DOMAIN,5eplay-win.com
-  - DOMAIN,5esm.com
-  - DOMAIN,5etv.com
-  - DOMAIN,5f5da26a4e07ac69.com
-  - DOMAIN,5ff1907a9522ce15.com
-  - DOMAIN,5fpbet.com
   - DOMAIN,ctappdownload2018.5fun.com
-  - DOMAIN,5gbrazil.com
-  - DOMAIN,5gkuailian.com.cn
-  - DOMAIN,5hffr1p22j.com
-  - DOMAIN,5i9.com.cn
-  - DOMAIN,5ilog.com
-  - DOMAIN,5ipaypal.cn
-  - DOMAIN,5ipifco2tf.com
-  - DOMAIN,5ivu.com
-  - DOMAIN,5j.com
-  - DOMAIN,5kx.me
-  - DOMAIN,5l.com
-  - DOMAIN,5l2b.cn
-  - DOMAIN,5l333.com
-  - DOMAIN,5l5r.cn
-  - DOMAIN,5l888.com
-  - DOMAIN,5mc.cn
-  - DOMAIN,5musapg.com
   - DOMAIN,adjb.5nd.com
-  - DOMAIN,5pgkn.com
-  - DOMAIN,5pradapg.com
-  - DOMAIN,5pub.com
-  - DOMAIN,5q6f178.cn
-  - DOMAIN,5qzone.net
-  - DOMAIN,5qzs.cn
-  - DOMAIN,5rainhaspg.com
-  - DOMAIN,5s886.cn
-  - DOMAIN,5s98.com
-  - DOMAIN,5seniu.com
   - DOMAIN,e.5tbiec.cn
   - DOMAIN,m.5tbiec.cn
-  - DOMAIN,5tmobi.cn
-  - DOMAIN,5tqjogo.com
-  - DOMAIN,5u.coffee
-  - DOMAIN,5ubet.bar
-  - DOMAIN,5ufaka.cn
-  - DOMAIN,5upcb.com
   - DOMAIN,ip.5uu8.com
-  - DOMAIN,5wapp.com
-  - DOMAIN,5wq.cn
-  - DOMAIN,5wwwqishuiyinyue.com.cn
-  - DOMAIN,5yh583.com
-  - DOMAIN,5yh898.com
-  - DOMAIN,5yh988.com
-  - DOMAIN,5yh989.com
-  - DOMAIN,5z9625ypf5.world
-  - DOMAIN,5zz66.com
-  - DOMAIN,6-888.cn
   - DOMAIN,shrek.6.cn
   - DOMAIN,simba.6.cn
   - DOMAIN,union.6.cn
   - DOMAIN,60.22.23.50
-  - DOMAIN,600912.com
-  - DOMAIN,6012af51ea6bc381.com
-  - DOMAIN,60207.cn
-  - DOMAIN,603603b.com
-  - DOMAIN,603603d.com
-  - DOMAIN,6042.com.cn
-  - DOMAIN,60608787.com
-  - DOMAIN,60662.com
-  - DOMAIN,6071.com
-  - DOMAIN,607b7ba5dd9305f0.com
-  - DOMAIN,60806.my
-  - DOMAIN,60819.cn
-  - DOMAIN,60999.cn
-  - DOMAIN,609999.xyz
-  - DOMAIN,60a9a72d37f917c3.com
   - DOMAIN,ee.60w3s.cn
-  - DOMAIN,61046.cn
-  - DOMAIN,61104.cn
-  - DOMAIN,61165.com
-  - DOMAIN,6151.bet
-  - DOMAIN,6169966.com
-  - DOMAIN,61feb3b137419771.com
-  - DOMAIN,61tv260102.top
-  - DOMAIN,6202.com
-  - DOMAIN,6230581818.top
-  - DOMAIN,62358d5b8fe2838d.com
-  - DOMAIN,62456e3303420792.com
-  - DOMAIN,6261122.com
-  - DOMAIN,6270.cn
-  - DOMAIN,628-win.net
-  - DOMAIN,6285s.com
-  - DOMAIN,62tv260102.top
+  - DOMAIN,61.183.16.127
   - DOMAIN,server.635206.cn
-  - DOMAIN,63610.vip
-  - DOMAIN,6369999bdf.cn
-  - DOMAIN,636qp9.com
-  - DOMAIN,6377p.com
-  - DOMAIN,637891.cn
-  - DOMAIN,6385844.com
-  - DOMAIN,6387p.com
-  - DOMAIN,638yh6.com
-  - DOMAIN,639-win.com
-  - DOMAIN,63936b71f3e4ab6a.com
-  - DOMAIN,63939.my
-  - DOMAIN,63b4ff1aeff2818d.com
-  - DOMAIN,63f448a07eb64d20.com
-  - DOMAIN,63x94.com
-  - DOMAIN,63yh98.com
-  - DOMAIN,6401.com.cn
-  - DOMAIN,642cn.cn
-  - DOMAIN,64363.cc
-  - DOMAIN,6442500.com
-  - DOMAIN,644446.com
-  - DOMAIN,64504.com
-  - DOMAIN,64622.cn
-  - DOMAIN,64691.vip
-  - DOMAIN,64734e98f389532c.com
-  - DOMAIN,64999.com
-  - DOMAIN,649d87bbe2f87a80.com
-  - DOMAIN,64a65cdf2e61e43d.com
-  - DOMAIN,64e1b3da11fcffdb.com
-  - DOMAIN,64pc.com
-  - DOMAIN,65022.cn
-  - DOMAIN,652215.com
-  - DOMAIN,6525142ccb.top
-  - DOMAIN,65335.xin
-  - DOMAIN,653f81ef2532780a.com
-  - DOMAIN,653qp5.com
-  - DOMAIN,656qp9.com
-  - DOMAIN,658789.cn
-  - DOMAIN,658798.cn
-  - DOMAIN,65ec0ea7f04562ad.com
-  - DOMAIN,65f296050241db7b.com
-  - DOMAIN,65f4070e217cd7af.com
-  - DOMAIN,66016.com
-  - DOMAIN,6605oo.com
   - DOMAIN,m5.66077.cn
-  - DOMAIN,6613167.cn
-  - DOMAIN,661399.cn
-  - DOMAIN,6633102.com
-  - DOMAIN,6633488.com
-  - DOMAIN,6633696.com
-  - DOMAIN,663433.com
-  - DOMAIN,664999.com
   - DOMAIN,ykykvip.6655.la
-  - DOMAIN,6655.online
-  - DOMAIN,6655304.com
-  - DOMAIN,665888j.com
-  - DOMAIN,665888s.com
-  - DOMAIN,666.hl.cn
   - DOMAIN,nzdata.6661234.xyz
-  - DOMAIN,6666692.com
-  - DOMAIN,6666888.xyz
-  - DOMAIN,6666m.vip
-  - DOMAIN,6669832.com
-  - DOMAIN,666kuailian.com.cn
-  - DOMAIN,6677243.com
-  - DOMAIN,6677640.com
-  - DOMAIN,6677hj.com
-  - DOMAIN,66786.cc
-  - DOMAIN,66849.cn
-  - DOMAIN,6686.com
-  - DOMAIN,6686a9.com
-  - DOMAIN,6686appwangyebandlrukoushenqing.com.cn
-  - DOMAIN,6686x5.com
-  - DOMAIN,6686x8.com
-  - DOMAIN,6688yingyuandianshijumianfeiguankanzaix4.org.cn
-  - DOMAIN,6699129.com
-  - DOMAIN,6699301.com
-  - DOMAIN,6699343.com
-  - DOMAIN,6699407.com
-  - DOMAIN,6699408.com
-  - DOMAIN,6699496.com
-  - DOMAIN,6699497.com
-  - DOMAIN,6699758.com
-  - DOMAIN,6699784.com
-  - DOMAIN,6699804.com
-  - DOMAIN,6699811.com
-  - DOMAIN,6699848.com
-  - DOMAIN,6699873.com
-  - DOMAIN,66brl.com
-  - DOMAIN,66fc6f91207d47c7.com
-  - DOMAIN,66ip.net
-  - DOMAIN,66j.me
-  - DOMAIN,66kuailian.com.cn
   - DOMAIN,1.66law.cn
   - DOMAIN,bj.ad.track.66mobi.com
   - DOMAIN,sdk-track.66mobi.com
-  - DOMAIN,66qp6.com
   - DOMAIN,attach.66rpg.com
-  - DOMAIN,66soul777.com
-  - DOMAIN,66xfz.cn
-  - DOMAIN,6700.cn
-  - DOMAIN,6711.com
-  - DOMAIN,67121.vip
-  - DOMAIN,67143.cn
-  - DOMAIN,67349.com
-  - DOMAIN,6757f73b258b1ac3.com
-  - DOMAIN,675860697.fun
-  - DOMAIN,678.hl.cn
-  - DOMAIN,67830.vip
-  - DOMAIN,6789.net
-  - DOMAIN,678slots000.com
-  - DOMAIN,678slots111.com
-  - DOMAIN,67946.vip
   - DOMAIN,kl.67it.com
-  - DOMAIN,681024.com
-  - DOMAIN,6820062.xyz
   - DOMAIN,68287zubo85737.com
   - DOMAIN,6828d85307e69179.com
   - DOMAIN,682ff8a9c89d5d88.com
@@ -2389,7 +2148,6 @@ payload:
   - DOMAIN,6yh866.com
   - DOMAIN,6yh869.com
   - DOMAIN,6yh885.com
-  - DOMAIN,6zk.me
   - DOMAIN,7-6-8.com
   - DOMAIN,7-seas-casino-world.com
   - DOMAIN,7-zip.net.cn
@@ -2421,7 +2179,6 @@ payload:
   - DOMAIN,71zrh.cn
   - DOMAIN,2026.72.chat
   - DOMAIN,error.72.chat
-  - DOMAIN,goto1.72.chat
   - DOMAIN,72085.cn
   - DOMAIN,720dushi.com.cn
   - DOMAIN,72258q.com
@@ -2441,8 +2198,10 @@ payload:
   - DOMAIN,737365.com
   - DOMAIN,739-win.com
   - DOMAIN,73cce8249725be5d.com
+  - DOMAIN,73uu.com
   - DOMAIN,74252.cn
   - DOMAIN,74326.cn
+  - DOMAIN,hollg8023.745c.cn
   - DOMAIN,74615ee887a99dd7.com
   - DOMAIN,s.7477.com
   - DOMAIN,747win-pg.com
@@ -2462,6 +2221,7 @@ payload:
   - DOMAIN,75414.my
   - DOMAIN,754win-pg.com
   - DOMAIN,755dd34ac3c8b3b8.com
+  - DOMAIN,755lovejili.cc
   - DOMAIN,756win-pg.com
   - DOMAIN,7577.cc
   - DOMAIN,75909.cn
@@ -2485,6 +2245,7 @@ payload:
   - DOMAIN,res1.76aca206c0e2134956dc03c144fe7ad2.com
   - DOMAIN,76pokies.com
   - DOMAIN,77-club.com
+  - DOMAIN,770pnl.com
   - DOMAIN,7710005.com
   - DOMAIN,77112007.com
   - DOMAIN,7716273672.com
@@ -2562,6 +2323,7 @@ payload:
   - DOMAIN,7766380.com
   - DOMAIN,7766398.com
   - DOMAIN,7766hj.com
+  - DOMAIN,776pnl.com
   - DOMAIN,777763.com
   - DOMAIN,777aa.com
   - DOMAIN,777aa0.com
@@ -2599,6 +2361,7 @@ payload:
   - DOMAIN,777ny78.cc
   - DOMAIN,777ny95.cc
   - DOMAIN,777ny98.cc
+  - DOMAIN,777panalo.vip
   - DOMAIN,777par.org
   - DOMAIN,777pklh.com
   - DOMAIN,777rr.com
@@ -2615,10 +2378,13 @@ payload:
   - DOMAIN,7799358.com
   - DOMAIN,7799378.com
   - DOMAIN,77994008.com
+  - DOMAIN,779pnl.com
   - DOMAIN,77b43947e5d92f07.com
   - DOMAIN,77c4466d853c362e.com
   - DOMAIN,statistics.77hd.com
   - DOMAIN,77pgkn.com
+  - DOMAIN,77ph4.cc
+  - DOMAIN,77pht.com
   - DOMAIN,77soul777.com
   - DOMAIN,m.77vcd.com
   - DOMAIN,77xxmm.cn
@@ -2626,6 +2392,7 @@ payload:
   - DOMAIN,7829t.com
   - DOMAIN,782eeb7d9c33b0ef.com
   - DOMAIN,78302.com
+  - DOMAIN,783123.xyz
   - DOMAIN,78495.cn
   - DOMAIN,1.78500.cn
   - DOMAIN,78537.cn
@@ -2649,12 +2416,12 @@ payload:
   - DOMAIN,78meitu.com
   - DOMAIN,78ms.com
   - DOMAIN,790.com
+  - DOMAIN,790win-pg.com
   - DOMAIN,7919580103a1b03a.com
   - DOMAIN,791dbe40ede5c321.com
   - DOMAIN,79319.vip
   - DOMAIN,79381.cn
   - DOMAIN,79399.cc
-  - DOMAIN,79597.my
   - DOMAIN,796258.cn
   - DOMAIN,79686.cn
   - DOMAIN,79768.cn
@@ -2670,6 +2437,7 @@ payload:
   - DOMAIN,7b777.com
   - DOMAIN,7b7d70d8eda69b12.com
   - DOMAIN,7c3b489fc315e426.com
+  - DOMAIN,7ca55835b5875ffb.com
   - DOMAIN,7car.com.cn
   - DOMAIN,7cbwus.cn
   - DOMAIN,7d00e8453e0fca20.com
@@ -2723,7 +2491,6 @@ payload:
   - DOMAIN,7zip.top
   - DOMAIN,nz.7zz.cn
   - DOMAIN,8.131.63.6
-  - DOMAIN,8.133.225.94
   - DOMAIN,8.135.46.127
   - DOMAIN,8.146.227.247
   - DOMAIN,8.152.203.130
@@ -2752,6 +2519,7 @@ payload:
   - DOMAIN,808qianbaoappxiazaiguanwanggw.com.cn
   - DOMAIN,808qianbaopingguoxiazai.com.cn
   - DOMAIN,808qianbaoxiazaigw.com.cn
+  - DOMAIN,a.80982.org
   - DOMAIN,80fc6408125f338d.com
   - DOMAIN,80pg66.com
   - DOMAIN,80sdy.hl.cn
@@ -2878,6 +2646,7 @@ payload:
   - DOMAIN,fuckdd.8800.org
   - DOMAIN,fuckmm.8800.org
   - DOMAIN,ngcc.8800.org
+  - DOMAIN,packer.8800.org
   - DOMAIN,88183322.com
   - DOMAIN,88183355.com
   - DOMAIN,8822304.com
@@ -2893,7 +2662,6 @@ payload:
   - DOMAIN,887bet.com
   - DOMAIN,887bet5.com
   - DOMAIN,8885n.com
-  - DOMAIN,888881.com
   - DOMAIN,8888bwxdy6cx.shop
   - DOMAIN,8888e35w83d8.shop
   - DOMAIN,8888hjb2h3jd.shop
@@ -2908,6 +2676,7 @@ payload:
   - DOMAIN,888win-site-oficial.com
   - DOMAIN,888win.com
   - DOMAIN,888win12.com
+  - DOMAIN,api1.888zy.cn
   - DOMAIN,889024.xyz
   - DOMAIN,88942.cc
   - DOMAIN,88ef6da5790ba853.com
@@ -2996,8 +2765,10 @@ payload:
   - DOMAIN,90787.com
   - DOMAIN,9078ce9e48810098.com
   - DOMAIN,90acbd7709d6218e.com
+  - DOMAIN,90e5b8aa4ea7b7ca.com
   - DOMAIN,90game.bet
   - DOMAIN,90game2.com
+  - DOMAIN,90jili.club
   - DOMAIN,90jogo.bet
   - DOMAIN,e.91.com
   - DOMAIN,monitorsz.910app.com
@@ -3008,6 +2779,7 @@ payload:
   - DOMAIN,911bl09.com
   - DOMAIN,911bl13.com
   - DOMAIN,911cg7.com
+  - DOMAIN,91206.vip
   - DOMAIN,91290.vip
   - DOMAIN,91435.vip
   - DOMAIN,915.com
@@ -3041,6 +2813,8 @@ payload:
   - DOMAIN,9199.com
   - DOMAIN,91adv.com.cn
   - DOMAIN,91apple.cn
+  - DOMAIN,91c018180aa9cfc5.com
+  - DOMAIN,91c78421de58c91f.com
   - DOMAIN,91cgb01.com
   - DOMAIN,91cgz03.com
   - DOMAIN,tool1.91danji.com
@@ -3086,10 +2860,8 @@ payload:
   - DOMAIN,92302.cn
   - DOMAIN,923363.com
   - DOMAIN,923973.cn
-  - DOMAIN,92413c8b476fcf72.com
   - DOMAIN,926b779914ed1251.com
   - DOMAIN,92757.vip
-  - DOMAIN,92b91c8711bc2505.com
   - DOMAIN,92bbbe9cc0009690.com
   - DOMAIN,92fe64cd6fcda425.com
   - DOMAIN,92i.cn
@@ -3097,7 +2869,6 @@ payload:
   - DOMAIN,92tv260102.top
   - DOMAIN,930b335355532398.com
   - DOMAIN,931111.xyz
-  - DOMAIN,931421f075c9070b.com
   - DOMAIN,933qp3.com
   - DOMAIN,9345478333.cn
   - DOMAIN,934f1465ba128735.com
@@ -3155,7 +2926,6 @@ payload:
   - DOMAIN,tz.963333.xyz
   - DOMAIN,96382zubo66756.com
   - DOMAIN,96593.xin
-  - DOMAIN,9666.net
   - DOMAIN,967thebridge.com
   - DOMAIN,969286.com
   - DOMAIN,96a8ba95da671f9c.com
@@ -3346,31 +3116,41 @@ payload:
   - DOMAIN,a1751ae9d7b3d539.com
   - DOMAIN,a17835900994.cn
   - DOMAIN,a1a99a8546e62374.com
+  - DOMAIN,a1b37381216f0397.com
   - DOMAIN,a1f9edd9138f2e81.com
+  - DOMAIN,a1fb80040b9e6766.com
   - DOMAIN,a1icdn.com
   - DOMAIN,a2000.net.cn
-  - DOMAIN,a281507858.top
   - DOMAIN,a2893005741.top
   - DOMAIN,a2901487ab93b536.com
+  - DOMAIN,a2pfs5k90i.com
   - DOMAIN,a32a.com.cn
+  - DOMAIN,a3447cc7a0c08d08.com
   - DOMAIN,a34b718ad63f67b4.com
+  - DOMAIN,a397a8b3123c7007.com
   - DOMAIN,a3i7.cn
   - DOMAIN,a3p4.net
   - DOMAIN,a4376a0b644c73e2.com
   - DOMAIN,a479f0043be93b94.com
   - DOMAIN,a4bc2bc23ceed7cf.com
+  - DOMAIN,a4e74220f6c0d443.com
   - DOMAIN,a4xvv2g18l.com
   - DOMAIN,a50870975c3b0155.com
+  - DOMAIN,a51c6b6513932fd9.com
+  - DOMAIN,a5724d7baf68f9fe.com
   - DOMAIN,a5806.cn
   - DOMAIN,a5b65d.com
+  - DOMAIN,a5d8a9ff88e56e45.com
   - DOMAIN,a5wlr2yplf.com
   - DOMAIN,a601c40c57bbf452.com
   - DOMAIN,a60a3d5ddcf1f6f7.com
   - DOMAIN,a62ac30e21e1344c.com
+  - DOMAIN,a6462a8720f160aa.com
   - DOMAIN,a65a9119ab2ec4e6.com
   - DOMAIN,a6e65208c43c82d1.com
   - DOMAIN,a6fd129d758dd974.com
   - DOMAIN,a73a48959662fc05.com
+  - DOMAIN,a74bde6caf64a5e5.com
   - DOMAIN,a76ad206d23f5d66.com
   - DOMAIN,a776bbeaedd1ef16.com
   - DOMAIN,a7b3-wending.com.cn
@@ -3396,6 +3176,7 @@ payload:
   - DOMAIN,aaa-youdao.com.cn
   - DOMAIN,aaaa1234567.cn
   - DOMAIN,aaaa123456789.cn
+  - DOMAIN,aaajili.app
   - DOMAIN,aaapoker.com.cn
   - DOMAIN,aaawz.cc
   - DOMAIN,aabbccdd123.com
@@ -3466,7 +3247,6 @@ payload:
   - DOMAIN,abzm.cn
   - DOMAIN,ac-deepll.hl.cn
   - DOMAIN,ac-wending.com.cn
-  - DOMAIN,ac84.cn
   - DOMAIN,aca3427ba9c36697.com
   - DOMAIN,acalmx.life
   - DOMAIN,acc-ackuailiandc.com.cn
@@ -3506,7 +3286,8 @@ payload:
   - DOMAIN,acehighwin.com
   - DOMAIN,acepokie.com
   - DOMAIN,acfb.cn
-  - DOMAIN,jscode.acg68.com
+  - DOMAIN,apilog-web.acfun.cn
+  - DOMAIN,apilog.app.acfun.cn
   - DOMAIN,acgshenshicha.cn
   - DOMAIN,achildunheard.com
   - DOMAIN,xolfu.achu.wang
@@ -3697,7 +3478,6 @@ payload:
   - DOMAIN,agen822247782.com
   - DOMAIN,agen957323709.com
   - DOMAIN,agen973541231.com
-  - DOMAIN,agenbaju.com
   - DOMAIN,agence-durable.com
   - DOMAIN,agentcasino77.com
   - DOMAIN,agentdataprocess.asia
@@ -3819,6 +3599,8 @@ payload:
   - DOMAIN,aimaikj.com
   - DOMAIN,aimidjourney.shop
   - DOMAIN,aionline.com.cn
+  - DOMAIN,apas.aipai.com
+  - DOMAIN,apkdownload.aipai.com
   - DOMAIN,atiws.aipai.com
   - DOMAIN,download.aipai.com
   - DOMAIN,mlog.aipai.com
@@ -3829,6 +3611,7 @@ payload:
   - DOMAIN,td.airdroid.com
   - DOMAIN,airfind.com.cn
   - DOMAIN,airline.org.cn
+  - DOMAIN,airmb.com
   - DOMAIN,agn.aty.snmsohu.aisee.tv
   - DOMAIN,m.aty.snmsohu.aisee.tv
   - DOMAIN,mmg.aty.snmsohu.aisee.tv
@@ -3861,6 +3644,7 @@ payload:
   - DOMAIN,aiwin-win.com
   - DOMAIN,aiwin-win.vip
   - DOMAIN,aixiaosimen.com
+  - DOMAIN,api.aixifan.com
   - DOMAIN,aixlg.com
   - DOMAIN,aiyewin10win10bdrhqh-3a.cn
   - DOMAIN,aiyouxiline.com.cn
@@ -3898,7 +3682,7 @@ payload:
   - DOMAIN,akht09.vip
   - DOMAIN,as-datareceiver.aki-game.net
   - DOMAIN,eu-datareceiver.aki-game.net
-  - DOMAIN,jp-datareceiver.aki-game.net
+  - DOMAIN,hk-datareceiver.aki-game.net
   - DOMAIN,us-datareceiver.aki-game.net
   - DOMAIN,aki-googlezhcn.hl.cn
   - DOMAIN,tz.akiker.top
@@ -3913,6 +3697,7 @@ payload:
   - DOMAIN,akydw.com
   - DOMAIN,alakik.info
   - DOMAIN,alapihixkge.eu
+  - DOMAIN,alcasa.cn
   - DOMAIN,tracker-prd.aldi.com.cn
   - DOMAIN,aldoofficial.shop
   - DOMAIN,alelectronics.com
@@ -3935,7 +3720,6 @@ payload:
   - DOMAIN,web.ali213.net
   - DOMAIN,em1122.aliapp.com
   - DOMAIN,fun88.aliapp.com
-  - DOMAIN,jpay.aliapp.com
   - DOMAIN,cdn.ynuf.aliapp.org
   - DOMAIN,umdc.aliapp.org
   - DOMAIN,us.ynuf.aliapp.org
@@ -3967,6 +3751,7 @@ payload:
   - DOMAIN,afp.alicdn.com
   - DOMAIN,afpmm.alicdn.com
   - DOMAIN,alimama.alicdn.com
+  - DOMAIN,antliveplay.alicdn.com
   - DOMAIN,asearch.alicdn.com
   - DOMAIN,atanx.alicdn.com
   - DOMAIN,atanx2.alicdn.com
@@ -4051,9 +3836,6 @@ payload:
   - DOMAIN,202a47.oss-cn-beijing.aliyuncs.com
   - DOMAIN,231z.oss-me-east-1.aliyuncs.com
   - DOMAIN,23vb.oss-me-east-1.aliyuncs.com
-  - DOMAIN,25nm.oss-cn-hangzhou.aliyuncs.com
-  - DOMAIN,26qewsdz.oss-accelerate.aliyuncs.com
-  - DOMAIN,26usdm.oss-cn-beijing.aliyuncs.com
   - DOMAIN,2ao2my.oss-cn-beijing.aliyuncs.com
   - DOMAIN,2hao2.oss-cn-hongkong.aliyuncs.com
   - DOMAIN,2j1i9uqw.oss-eu-central-1.aliyuncs.com
@@ -4066,9 +3848,6 @@ payload:
   - DOMAIN,47a181.oss-cn-beijing.aliyuncs.com
   - DOMAIN,47b17.oss-cn-beijing.aliyuncs.com
   - DOMAIN,4re.oss-me-east-1.aliyuncs.com
-  - DOMAIN,5oss.oss-cn-hangzhou.aliyuncs.com
-  - DOMAIN,61toolll.oss-us-east-1.aliyuncs.com
-  - DOMAIN,67yao4.oss-cn-qingdao.aliyuncs.com
   - DOMAIN,6fdhgbtreh.oss-accelerate.aliyuncs.com
   - DOMAIN,6oiue.oss-accelerate.aliyuncs.com
   - DOMAIN,6yuyyh.oss-cn-beijing.aliyuncs.com
@@ -4115,6 +3894,10 @@ payload:
   - DOMAIN,allinonemessenger.oss-cn-shenzhen.aliyuncs.com
   - DOMAIN,allstars.oss-ap-southeast-5.aliyuncs.com
   - DOMAIN,amidst.oss-me-east-1.aliyuncs.com
+  - DOMAIN,andu-eu.oss-eu-central-1.aliyuncs.com
+  - DOMAIN,andyla.oss-us-west-1.aliyuncs.com
+  - DOMAIN,aoci.oss-eu-central-1.aliyuncs.com
+  - DOMAIN,aomeikj.oss-cn-hongkong.aliyuncs.com
   - DOMAIN,app-client.oss-cn-hangzhou.aliyuncs.com
   - DOMAIN,appear.oss-eu-central-1.aliyuncs.com
   - DOMAIN,appgiftwall.oss-us-west-1.aliyuncs.com
@@ -4230,6 +4013,8 @@ payload:
   - DOMAIN,denni.oss-ap-northeast-1.aliyuncs.com
   - DOMAIN,depths.oss-eu-central-1.aliyuncs.com
   - DOMAIN,designate.oss-eu-west-1.aliyuncs.com
+  - DOMAIN,dftuchu.oss-cn-beijing.aliyuncs.com
+  - DOMAIN,dg1042.oss-eu-central-1.aliyuncs.com
   - DOMAIN,dgsxc.oss-us-east-1.aliyuncs.com
   - DOMAIN,dhejv510vhf.oss-accelerate.aliyuncs.com
   - DOMAIN,dingz.oss-us-west-1.aliyuncs.com
@@ -4330,6 +4115,9 @@ payload:
   - DOMAIN,hdphotouno.oss-me-east-1.aliyuncs.com
   - DOMAIN,he99eh.oss-cn-beijing.aliyuncs.com
   - DOMAIN,heyuedi-app.oss-cn-beijing.aliyuncs.com
+  - DOMAIN,hiuioh391sfwe.oss-accelerate.aliyuncs.com
+  - DOMAIN,hkuu.oss-cn-hongkong.aliyuncs.com
+  - DOMAIN,holoohg.oss-cn-hongkong.aliyuncs.com
   - DOMAIN,howmuch.oss-me-east-1.aliyuncs.com
   - DOMAIN,httpdns-api.aliyuncs.com
   - DOMAIN,httpdns-sc.aliyuncs.com
@@ -4363,12 +4151,6 @@ payload:
   - DOMAIN,jiefx.oss-ap-southeast-3.aliyuncs.com
   - DOMAIN,jk50hj.oss-accelerate.aliyuncs.com
   - DOMAIN,jk8681oy.oss-eu-central-1.aliyuncs.com
-  - DOMAIN,jordi.oss-us-east-1.aliyuncs.com
-  - DOMAIN,joyjo.oss-us-east-1.aliyuncs.com
-  - DOMAIN,jpg1.oss-cn-beijing.aliyuncs.com
-  - DOMAIN,julyhcdszstsxqll.oss-ap-southeast-3.aliyuncs.com
-  - DOMAIN,jun01.oss-cn-beijing.aliyuncs.com
-  - DOMAIN,juneeoumaos.oss-ap-northeast-2.aliyuncs.com
   - DOMAIN,jwhua.oss-us-west-1.aliyuncs.com
   - DOMAIN,kadmg.oss-me-east-1.aliyuncs.com
   - DOMAIN,kanju8.oss-cn-shanghai.aliyuncs.com
@@ -4507,6 +4289,7 @@ payload:
   - DOMAIN,pitch.oss-eu-west-1.aliyuncs.com
   - DOMAIN,plantgrowthtracker.oss-cn-zhangjiakou.aliyuncs.com
   - DOMAIN,playing-music.oss-ap-southeast-7.aliyuncs.com
+  - DOMAIN,pleasecloud.oss-ap-southeast-7.aliyuncs.com
   - DOMAIN,plucky.oss-eu-west-1.aliyuncs.com
   - DOMAIN,pluczld.oss-eu-central-1.aliyuncs.com
   - DOMAIN,pluzz.oss-eu-central-1.aliyuncs.com
@@ -4765,6 +4548,7 @@ payload:
   - DOMAIN,abroad.apilocate.amap.com
   - DOMAIN,adashx.ut.amap.com
   - DOMAIN,amap-aos-info-nogw.amap.com
+  - DOMAIN,apiinit.amap.com
   - DOMAIN,apsrgeo.amap.com
   - DOMAIN,cgicol.amap.com
   - DOMAIN,dualstack-cgicol.amap.com
@@ -4773,6 +4557,7 @@ payload:
   - DOMAIN,logs.amap.com
   - DOMAIN,optimus-ads.amap.com
   - DOMAIN,optimus-ads-ykx.amap.com
+  - DOMAIN,analytics.amarea.cn
   - DOMAIN,amateurold.com
   - DOMAIN,fls-cn.amazon.cn
   - DOMAIN,unagi.amazon.cn
@@ -4832,34 +4617,130 @@ payload:
   - DOMAIN,images.h.analog.com
   - DOMAIN,analysys.cn
   - DOMAIN,analytics-api-external-alb-222534322.cn-north-1.elb.amazonaws.com.cn
+  - DOMAIN,ancra.shop
+  - DOMAIN,ancw-9betsports.com.cn
+  - DOMAIN,andayiyuan.com
+  - DOMAIN,andesledger.shop
+  - DOMAIN,android-wending-pg.com.cn
+  - DOMAIN,androidapps.spdns.eu
   - DOMAIN,rrepo.androidzip.com
+  - DOMAIN,andsum.cn
+  - DOMAIN,andylab.cn
+  - DOMAIN,anfcnh.com
+  - DOMAIN,anfeng.com
+  - DOMAIN,anfirst.cn
+  - DOMAIN,anglo-oriental.com
+  - DOMAIN,anhaengershopstore.shop
+  - DOMAIN,anhko.club
+  - DOMAIN,anhuiwolong.com
+  - DOMAIN,anig.cn
+  - DOMAIN,anima-gemella.com
+  - DOMAIN,animalxclips.com
+  - DOMAIN,animon.ai
+  - DOMAIN,anji85167073.top
   - DOMAIN,soft.anjian.com
+  - DOMAIN,anjieqifu.cn
+  - DOMAIN,anjuu.cn
+  - DOMAIN,ankarakontrat.com
+  - DOMAIN,annajat.com
+  - DOMAIN,annlivyoung.com
+  - DOMAIN,anode-bet365.com.cn
+  - DOMAIN,anpostti.one
+  - DOMAIN,anqi88.cn
+  - DOMAIN,anqianlaw.com
+  - DOMAIN,ansenzhou.xyz
+  - DOMAIN,antcarry.com
+  - DOMAIN,antheamlhotel.com
+  - DOMAIN,api.antibanads.com
+  - DOMAIN,anticancercure.com
+  - DOMAIN,antithesis.cn
   - DOMAIN,www.antonkreil.com.cn
+  - DOMAIN,antony0127.cn
+  - DOMAIN,antpaytech.cn
   - DOMAIN,soft.antutu.com
   - DOMAIN,bu.antutu.net
   - DOMAIN,show.antutu.net
   - DOMAIN,srtj.antutu.net
   - DOMAIN,yanjiapi.antutu.net
+  - DOMAIN,anumber.click
+  - DOMAIN,anxin360.cn
   - DOMAIN,umami.anxndsgn.com
+  - DOMAIN,anycarlink.com
+  - DOMAIN,anyes.com.cn
+  - DOMAIN,anygou.top
+  - DOMAIN,anyicloud.com
   - DOMAIN,mu-api.anyremote.cn
+  - DOMAIN,anysdk.com
+  - DOMAIN,anzhuobanxiazaibinance.com.cn
+  - DOMAIN,anzw.cn
   - DOMAIN,nz.ao9.cn
+  - DOMAIN,aoao-youdao.com.cn
+  - DOMAIN,aochjn.com.cn
+  - DOMAIN,aoe-clash.hl.cn
+  - DOMAIN,aoe-google.com.cn
+  - DOMAIN,aoe-google.hl.cn
+  - DOMAIN,aoe-qishuiyinyue.com.cn
+  - DOMAIN,aoe-wps.hl.cn
+  - DOMAIN,aog5.com
+  - DOMAIN,aog775.com
+  - DOMAIN,aog777b.com
+  - DOMAIN,aog787.com
+  - DOMAIN,aogbbb.com
+  - DOMAIN,aogca.vip
+  - DOMAIN,aogcao.vip
+  - DOMAIN,aogccc.com
+  - DOMAIN,aogchuon.vip
+  - DOMAIN,aogdien.vip
+  - DOMAIN,aoghai.vip
+  - DOMAIN,aogiftshop.com
+  - DOMAIN,aognohu.com
+  - DOMAIN,aogthap.vip
+  - DOMAIN,aohwef.cn
+  - DOMAIN,aok123.com
+  - DOMAIN,aokeonline.com.cn
+  - DOMAIN,aomaigesi.com.cn
+  - DOMAIN,aonijie.com.cn
+  - DOMAIN,aoo-google.hl.cn
+  - DOMAIN,aoo-wps.com.cn
+  - DOMAIN,aoqinglv.cn
   - DOMAIN,mail.aortec.com.cn
   - DOMAIN,wxhawk.aoscdn.com
   - DOMAIN,log-pub-hk.aoshitang.com
+  - DOMAIN,aosldz.com
   - DOMAIN,log-cn.aosulife.com
+  - DOMAIN,aotiw.cn
+  - DOMAIN,aoy.me
+  - DOMAIN,aoyobook.com
+  - DOMAIN,aoyolo.com
+  - DOMAIN,aoytace.com
   - DOMAIN,v1-feed-ad.ap4r.com
   - DOMAIN,v2-feed-ad.ap4r.com
+  - DOMAIN,apc-apc.com
+  - DOMAIN,apd-dingtalk.com.cn
+  - DOMAIN,apdfmhp.cn
+  - DOMAIN,apec.qpon
+  - DOMAIN,apexglass.ah.cn
+  - DOMAIN,apexlpi.com
+  - DOMAIN,apexslots.club
+  - DOMAIN,apf-wps.com.cn
+  - DOMAIN,analytics.api.myqnapcloud.cn
   - DOMAIN,qcenter-metrics-device.api.myqnapcloud.cn
+  - DOMAIN,api20260509.com
   - DOMAIN,adx.apicgate.com
   - DOMAIN,3snzh72om4.apifox.cn
   - DOMAIN,580-298.bj.apigwtencent.com
+  - DOMAIN,apimy.cn
   - DOMAIN,whatsapp-and-chill.apitask.com
+  - DOMAIN,apk137.top
+  - DOMAIN,apkera.com
+  - DOMAIN,apkevery.com
+  - DOMAIN,apkpure.com.cn
   - DOMAIN,aplicativo-bet365.com
+  - DOMAIN,api.apm.cn
   - DOMAIN,apo-kuailian.hl.cn
   - DOMAIN,app-analytics-services.com
   - DOMAIN,app-biwin.cn
   - DOMAIN,app-clash.com.cn
-  - DOMAIN,app-deepseekcn.com.cn
   - DOMAIN,app-feiji.com.cn
   - DOMAIN,app-google-chromme.com.cn
   - DOMAIN,app-google-zh.hl.cn
@@ -5062,6 +4943,7 @@ payload:
   - DOMAIN,audgaming.online
   - DOMAIN,audgaming8.com
   - DOMAIN,audgo.net
+  - DOMAIN,analytics.audiencecue.com
   - DOMAIN,audioadx.com
   - DOMAIN,audplay.com
   - DOMAIN,audplay168.com
@@ -5083,6 +4965,7 @@ payload:
   - DOMAIN,somni.australia.cn
   - DOMAIN,authority-the.net
   - DOMAIN,authoritysuccess.com
+  - DOMAIN,so.auto999.cn
   - DOMAIN,m.autobedo.com.cn
   - DOMAIN,autoclicker.cn
   - DOMAIN,autodesk-atc.com.cn
@@ -5190,7 +5073,6 @@ payload:
   - DOMAIN,collector.azure.cn
   - DOMAIN,dc.applicationinsights.azure.cn
   - DOMAIN,b-er-whatsapp.com.cn
-  - DOMAIN,b-google.hl.cn
   - DOMAIN,b-ou-whatsapp.com.cn
   - DOMAIN,b-sports-apple.com.cn
   - DOMAIN,b-sports-online.com.cn
@@ -5214,8 +5096,6 @@ payload:
   - DOMAIN,b2w.group
   - DOMAIN,b3394177e86ce121.com
   - DOMAIN,b3507b592d09a7e5.com
-  - DOMAIN,b3757ae70cdf66ed.com
-  - DOMAIN,b375a6f6cd000011.com
   - DOMAIN,b396662319.cn
   - DOMAIN,finance.b3p.cn
   - DOMAIN,b4641y3dw.com
@@ -5248,7 +5128,6 @@ payload:
   - DOMAIN,b8a2a2db74afd3da.com
   - DOMAIN,b8d4be2fd17add1e.com
   - DOMAIN,b8d58eae227a8b72.com
-  - DOMAIN,b910268668.cn
   - DOMAIN,b93a0ccdfcd1d26c.com
   - DOMAIN,b971206c72cd3d90.com
   - DOMAIN,b9901234.com
@@ -5264,6 +5143,9 @@ payload:
   - DOMAIN,baalpan.com
   - DOMAIN,babadianyingmianfeigaoqingwanzhengbanzaxianguankan2.com.cn
   - DOMAIN,babinance.com.cn
+  - DOMAIN,baby-wing.cn
+  - DOMAIN,apishow.babybus.com
+  - DOMAIN,apishowstats.babybus.com
   - DOMAIN,apppromoteapi.babybus.com
   - DOMAIN,collect.babybus.com
   - DOMAIN,tjinit-event.babybus.com
@@ -5303,6 +5185,7 @@ payload:
   - DOMAIN,bagatellevogue.shop
   - DOMAIN,bagletantle.top
   - DOMAIN,eu.bagsvalley.cn
+  - DOMAIN,bahiscasino-giris20.cam
   - DOMAIN,bahsegel-slot.cam
   - DOMAIN,baibaoxiang.vip
   - DOMAIN,game.baichuanhd.cn
@@ -5323,6 +5206,9 @@ payload:
   - DOMAIN,afdconf.baidu.com
   - DOMAIN,alltbcsp2p.baidu.com
   - DOMAIN,als.baidu.com
+  - DOMAIN,anquan.baidu.com
+  - DOMAIN,anti-bot.baidu.com
+  - DOMAIN,antivirus.baidu.com
   - DOMAIN,appc.baidu.com
   - DOMAIN,as.baidu.com
   - DOMAIN,as1.wenku.baidu.com
@@ -5380,6 +5266,9 @@ payload:
   - DOMAIN,hao123union.baidu.com
   - DOMAIN,hdj.baidu.com
   - DOMAIN,hectorstatic.baidu.com
+  - DOMAIN,hijack.baidu.com
+  - DOMAIN,hm.baidu.com
+  - DOMAIN,hmma.baidu.com
   - DOMAIN,hpd.baidu.com
   - DOMAIN,httpdns.baidu.com
   - DOMAIN,httpsdns.baidu.com
@@ -5625,6 +5514,7 @@ payload:
   - DOMAIN,bcd-youdao.com.cn
   - DOMAIN,aawwf.hkg.bcebos.com
   - DOMAIN,ad-ops.cdn.bcebos.com
+  - DOMAIN,aod-image-material.cdn.bcebos.com
   - DOMAIN,baiducom.bj.bcebos.com
   - DOMAIN,bjh-pixel.cdn.bcebos.com
   - DOMAIN,cms-image.cdn.bcebos.com
@@ -5666,7 +5556,6 @@ payload:
   - DOMAIN,ecma.bdimg.com
   - DOMAIN,ecmb.bdimg.com
   - DOMAIN,ecmc.bdimg.com
-  - DOMAIN,js.youxi.bdimg.com
   - DOMAIN,ms.bdimg.com
   - DOMAIN,p2.youxi.bdimg.com
   - DOMAIN,pups.bdimg.com
@@ -5746,7 +5635,6 @@ payload:
   - DOMAIN,beptdujtykxwstl.net
   - DOMAIN,bergerac-wine.cn
   - DOMAIN,bersatu88.com
-  - DOMAIN,beserka.bond
   - DOMAIN,best-casino-game.com
   - DOMAIN,best-casino-onlinehq.com
   - DOMAIN,best-casino-slot-games.com
@@ -5829,8 +5717,10 @@ payload:
   - DOMAIN,beta-bet365.com.cn
   - DOMAIN,beta-buddy.com
   - DOMAIN,beta-research.com
+  - DOMAIN,betasus-giris08.cam
   - DOMAIN,betasus-son-girislerimiz.icu
   - DOMAIN,betbb.com
+  - DOMAIN,betcio-2026erisimadresi.cam
   - DOMAIN,betcio-resmierisimi.cam
   - DOMAIN,bridge.beteen.tech
   - DOMAIN,betfair-2.com
@@ -5866,6 +5756,7 @@ payload:
   - DOMAIN,better-fun.cn
   - DOMAIN,betterzip.net
   - DOMAIN,betterzipcn.com
+  - DOMAIN,bettiyu-online.cn
   - DOMAIN,betusapartners.com
   - DOMAIN,betvictor-online.cn
   - DOMAIN,betweb.app
@@ -5915,6 +5806,7 @@ payload:
   - DOMAIN,bigbro.top
   - DOMAIN,bigcityimprov.com
   - DOMAIN,bigcloudedu.com
+  - DOMAIN,hlog.bigda.com
   - DOMAIN,mlog.bigda.com
   - DOMAIN,union-mlog.bigda.com
   - DOMAIN,yyapp-mlog.bigda.com
@@ -5922,6 +5814,7 @@ payload:
   - DOMAIN,xjdl.bigeyes.com
   - DOMAIN,biggaming.online
   - DOMAIN,ad.bignox.com
+  - DOMAIN,api.bignox.com
   - DOMAIN,res09.bignox.com
   - DOMAIN,protostats.bigo.sg
   - DOMAIN,go.bigo.tv
@@ -6088,6 +5981,7 @@ payload:
   - DOMAIN,bk83l6i.xin
   - DOMAIN,bk85.cn
   - DOMAIN,bk88168.cn
+  - DOMAIN,bk888.cn
   - DOMAIN,bk8888.cn
   - DOMAIN,bk8hpu1.org.cn
   - DOMAIN,bkjn-9betsports.com.cn
@@ -6129,7 +6023,6 @@ payload:
   - DOMAIN,iiid.bluescream.cn
   - DOMAIN,bluewaters.space
   - DOMAIN,bluewhalechat.com
-  - DOMAIN,track.bluexad.ai
   - DOMAIN,bm-binance.com.cn
   - DOMAIN,bm-telegram.hl.cn
   - DOMAIN,fpbbdx2.bmcx.com
@@ -6194,6 +6087,7 @@ payload:
   - DOMAIN,bonus888h.com
   - DOMAIN,bonuspoker.fun
   - DOMAIN,bonza96.com
+  - DOMAIN,analytics.bookmepk.com
   - DOMAIN,bookonline.com.cn
   - DOMAIN,a.booksir.cn
   - DOMAIN,c.booksir.com.cn
@@ -6219,6 +6113,7 @@ payload:
   - DOMAIN,botify.ltd
   - DOMAIN,status.botium.cn
   - DOMAIN,botouxinxi.com.cn
+  - DOMAIN,ap1-logs-app.botslab.com
   - DOMAIN,na1-logs-app.botslab.com
   - DOMAIN,bowlgirl.com
   - DOMAIN,bowo666.com
@@ -6314,7 +6209,6 @@ payload:
   - DOMAIN,bucsa.qpon
   - DOMAIN,budingdangjia.com.cn
   - DOMAIN,bueta.qpon
-  - DOMAIN,buffalogloryslots.com
   - DOMAIN,buffalomilke.com
   - DOMAIN,llt.bugu360.net
   - DOMAIN,buiec.qpon
@@ -6322,11 +6216,13 @@ payload:
   - DOMAIN,bulage.com
   - DOMAIN,bulkdiscount.shop
   - DOMAIN,bid.buluken.com
+  - DOMAIN,analytics.bumo.cc
   - DOMAIN,bunchappropriate.com
   - DOMAIN,bundesliga-live-kaiyun.com.cn
   - DOMAIN,bungapapanku.com
   - DOMAIN,burnercombustion.org.cn
   - DOMAIN,burningash.cn
+  - DOMAIN,burungbet-gg.lol
   - DOMAIN,buscocasinos.com
   - DOMAIN,busines.vip
   - DOMAIN,butcherboxdelivery.shop
@@ -6337,7 +6233,6 @@ payload:
   - DOMAIN,buzfi.cn
   - DOMAIN,bv-kuailian.hl.cn
   - DOMAIN,bve.com.cn
-  - DOMAIN,bvitpie.com
   - DOMAIN,bvmlt.top
   - DOMAIN,bvviksou.click
   - DOMAIN,bw-bybit.hl.cn
@@ -6359,8 +6254,8 @@ payload:
   - DOMAIN,by-windows.cn
   - DOMAIN,by5578.cn
   - DOMAIN,by87d.com
-  - DOMAIN,opentelemetry.bybanking.com
-  - DOMAIN,plausible-izzi1m3i.bybanking.com
+  - DOMAIN,analytics1.izzi1m3i.bybanking.com
+  - DOMAIN,plausible.bybanking.com
   - DOMAIN,posthog.bybanking.com
   - DOMAIN,bybiat.hl.cn
   - DOMAIN,bybict.hl.cn
@@ -6387,7 +6282,6 @@ payload:
   - DOMAIN,bybit-st.com.cn
   - DOMAIN,bybit-wx.com.cn
   - DOMAIN,bybit-yz.com.cn
-  - DOMAIN,bybit-za.com.cn
   - DOMAIN,bybitcd.com.cn
   - DOMAIN,bybitcm.com.cn
   - DOMAIN,bybitglobal.club
@@ -6404,6 +6298,7 @@ payload:
   - DOMAIN,bylme.com
   - DOMAIN,bymnk.com
   - DOMAIN,by.byqgwcgzs.cn
+  - DOMAIN,byqzyzz.com
   - DOMAIN,byrne.cn
   - DOMAIN,byscy.cn
   - DOMAIN,dm.bytedance.com
@@ -6411,9 +6306,15 @@ payload:
   - DOMAIN,mssdk-bu.bytedance.com
   - DOMAIN,tnc3-aliec2.bytedance.com
   - DOMAIN,tnc3-bjlgy.bytedance.com
+  - DOMAIN,analytics.oceanengine.com.bytedns1.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao-b.com.bytedns1.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao.com.bytedns1.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao1.com.bytedns1.com
   - DOMAIN,gromore.pangolin-sdk-toutiao.com.bytedns1.com
   - DOMAIN,log-api.pangolin-sdk-toutiao-b.com.bytedns1.com
   - DOMAIN,log-api.pangolin-sdk-toutiao.com.bytedns1.com
+  - DOMAIN,api.bytegle.site
+  - DOMAIN,api.bytegle.tech
   - DOMAIN,https-api.bytegle.tech
   - DOMAIN,vad-https-api.bytegle.tech
   - DOMAIN,p1-feedback.byteimg.com
@@ -6429,6 +6330,7 @@ payload:
   - DOMAIN,bzkuailian.hl.cn
   - DOMAIN,bzlinsenkeji.com
   - DOMAIN,bzlvip.com
+  - DOMAIN,api.bzmajiang.cn
   - DOMAIN,ht.bzmajiang.cn
   - DOMAIN,bzsougou.hl.cn
   - DOMAIN,bzxzku.com
@@ -6442,7 +6344,7 @@ payload:
   - DOMAIN,c0aa652484dd6589.com
   - DOMAIN,c0c2d4e7632d8fa4.com
   - DOMAIN,c0cc5a055f5f8540.com
-  - DOMAIN,stgspoon.com.c0m.cn
+  - DOMAIN,i-gym.or.kr.c0m.cn
   - DOMAIN,waterworksh.incheon.kr.c0m.cn
   - DOMAIN,c1070352040.top
   - DOMAIN,c1k.cn
@@ -6485,7 +6387,6 @@ payload:
   - DOMAIN,c7526.com
   - DOMAIN,c77200.com
   - DOMAIN,c785b2515be389cf.com
-  - DOMAIN,c7e20d60cecff7ba.com
   - DOMAIN,c7fffvip16.com
   - DOMAIN,c7fffvip29.com
   - DOMAIN,c7vvv.com
@@ -6520,6 +6421,7 @@ payload:
   - DOMAIN,ad.caiyunapp.com
   - DOMAIN,cakc-sbetsports.com.cn
   - DOMAIN,calculadora-poker.com
+  - DOMAIN,api.callget.cn
   - DOMAIN,metrics.calvinklein.cn
   - DOMAIN,smetrics.calvinklein.cn
   - DOMAIN,cambridgepartnersinc.com
@@ -6546,7 +6448,6 @@ payload:
   - DOMAIN,canjederecompensas.click
   - DOMAIN,canjedirecto.click
   - DOMAIN,canjepuntosfacil.click
-  - DOMAIN,canjepuntosplus.click
   - DOMAIN,canoperation.com
   - DOMAIN,canva-kh.com.cn
   - DOMAIN,canva-pc.com.cn
@@ -6638,6 +6539,16 @@ payload:
   - DOMAIN,casino777club.com
   - DOMAIN,casino888br.com
   - DOMAIN,casino8online.com
+  - DOMAIN,casino99021.sbs
+  - DOMAIN,casino9b.sbs
+  - DOMAIN,casinofriends.click
+  - DOMAIN,casinogameslab.com
+  - DOMAIN,casinogurucom.com
+  - DOMAIN,casinohub.sbs
+  - DOMAIN,casinooreanda.com
+  - DOMAIN,casinoplayhubhq.com
+  - DOMAIN,casinoplus.com
+  - DOMAIN,casinorealmoneyhub.com
   - DOMAIN,casinorulz.com
   - DOMAIN,casinos-123.com
   - DOMAIN,casinoscorebrasil.com
@@ -6787,6 +6698,11 @@ payload:
   - DOMAIN,ads3-normal-hl.zijieapi.com.w.cdngslb.com
   - DOMAIN,ads3-normal-lf.zijieapi.com.w.cdngslb.com
   - DOMAIN,ads3-normal-lq.zijieapi.com.w.cdngslb.com
+  - DOMAIN,analytics.emqx.com.w.cdngslb.com
+  - DOMAIN,analytics.oceanengine.com.w.cdngslb.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao-b.com.w.cdngslb.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao.com.w.cdngslb.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao1.com.w.cdngslb.com
   - DOMAIN,event-tracking-project.log-global.aliyuncs.com.w.cdngslb.com
   - DOMAIN,log-api.pangolin-sdk-toutiao.com.w.cdngslb.com
   - DOMAIN,m0z.api.qq.com.w.cdngslb.com
@@ -6841,6 +6757,7 @@ payload:
   - DOMAIN,center-live-kaiyun.com.cn
   - DOMAIN,central-bet365.com.cn
   - DOMAIN,centralproam.com
+  - DOMAIN,ceorsai.help
   - DOMAIN,ceotz.click
   - DOMAIN,ceremony79.com
   - DOMAIN,cers-ai.cn
@@ -6968,6 +6885,7 @@ payload:
   - DOMAIN,chenvq.cn
   - DOMAIN,chenyuxi.fun
   - DOMAIN,cherokee-casino.com
+  - DOMAIN,analytics.cherry-ai.com
   - DOMAIN,chery-elizbeth.cn
   - DOMAIN,media.cheshi-img.com
   - DOMAIN,click.cheshi.com
@@ -7011,6 +6929,7 @@ payload:
   - DOMAIN,gdk.func.api.chinadd.cn
   - DOMAIN,piwik.chinaedu.net
   - DOMAIN,chinaiei.org.cn
+  - DOMAIN,analytics.webproxy.idc.chinamobile.com
   - DOMAIN,chinamyart.com
   - DOMAIN,sdkoptedge.chinanetcenter.com
   - DOMAIN,app.chinaparking.org
@@ -7019,6 +6938,7 @@ payload:
   - DOMAIN,adq.chinaso.com
   - DOMAIN,chinasoftoem.com.cn
   - DOMAIN,m.chinasuteng.cn
+  - DOMAIN,a2put.chinaz.com
   - DOMAIN,ip.chinaz.com
   - DOMAIN,stats.chinaz.com
   - DOMAIN,chinazmob.com
@@ -7101,6 +7021,7 @@ payload:
   - DOMAIN,chuairan.com
   - DOMAIN,ad.chuandong.com
   - DOMAIN,chuangyeoffice.com.cn
+  - DOMAIN,api-ad.chuangyuejoy.com
   - DOMAIN,chuanqishengdazhengbangw.org.cn
   - DOMAIN,chuanqishengshi2shouyougwxz.com.cn
   - DOMAIN,chuanqishijiegfwangzhan.org.cn
@@ -7126,11 +7047,13 @@ payload:
   - DOMAIN,tc.ci123.com
   - DOMAIN,hpplay.cdn.cibn.cc
   - DOMAIN,adx.op.cp18.ott.cibntv.net
+  - DOMAIN,andrbugly.play.cp81.ott.cibntv.net
   - DOMAIN,ark.cp21.ott.cibntv.net
   - DOMAIN,aty.cp45.ott.cibntv.net
   - DOMAIN,bkmcgi.play.cp81.ott.cibntv.net
   - DOMAIN,bksdkconfig.play.cp81.ott.cibntv.net
   - DOMAIN,dc.cp21.ott.cibntv.net
+  - DOMAIN,de.as.cp61.ott.cibntv.net
   - DOMAIN,dp3.play.cp81.ott.cibntv.net
   - DOMAIN,ipm.atm.cp31.ott.cibntv.net
   - DOMAIN,livep.l.cp81.ott.cibntv.net
@@ -7233,6 +7156,7 @@ payload:
   - DOMAIN,clawrank.com.cn
   - DOMAIN,clawtech.com.cn
   - DOMAIN,clawxx.com.cn
+  - DOMAIN,dg.claz.com.cn
   - DOMAIN,cleanwins.com
   - DOMAIN,cleartone.club
   - DOMAIN,clhuaxue.com
@@ -7307,6 +7231,7 @@ payload:
   - DOMAIN,cn-din-dingtalk.com.cn
   - DOMAIN,cn-dingtalkdingtal.com.cn
   - DOMAIN,cn-dingtalkdingtalk.com.cn
+  - DOMAIN,cn-ebet-huya.cn
   - DOMAIN,cn-excel-wps.com.cn
   - DOMAIN,cn-feishu.com.cn
   - DOMAIN,cn-ggoogle-google-zh.hl.cn
@@ -7361,6 +7286,7 @@ payload:
   - DOMAIN,cnb-kuailian.com.cn
   - DOMAIN,cnbanbao.com
   - DOMAIN,ad-api.cnblogs.com
+  - DOMAIN,analytics.cnblogs.com
   - DOMAIN,cnbp.net
   - DOMAIN,cne-online.com.cn
   - DOMAIN,cnfocus.cn
@@ -7388,9 +7314,9 @@ payload:
   - DOMAIN,rf.cnlongshou.com
   - DOMAIN,cnmagical.com
   - DOMAIN,h5.cnmeihua.com
+  - DOMAIN,hmjs.cnmo-img.com.cn
   - DOMAIN,pic.cnmo-img.com.cn
   - DOMAIN,icon.cnmo.com
-  - DOMAIN,js.cnmo.com
   - DOMAIN,webcert.cnmstl.net
   - DOMAIN,cnn-google.hl.cn
   - DOMAIN,cnn-wps.com.cn
@@ -7455,7 +7381,6 @@ payload:
   - DOMAIN,codfod.cn
   - DOMAIN,reportwest-midas.codmwest.com
   - DOMAIN,coets.cn
-  - DOMAIN,coffeeplantco.shop
   - DOMAIN,cogitoai.cn
   - DOMAIN,cohostmarket.cn
   - DOMAIN,coin-casinohq.com
@@ -7530,6 +7455,7 @@ payload:
   - DOMAIN,convey.top
   - DOMAIN,coocaatv.com
   - DOMAIN,coocent.com
+  - DOMAIN,analytics.coodesker.com
   - DOMAIN,cookcai.com
   - DOMAIN,cookiegeeks.com
   - DOMAIN,cool-bet365.com.cn
@@ -7636,7 +7562,6 @@ payload:
   - DOMAIN,sx.cplh.net
   - DOMAIN,cpmoz.com
   - DOMAIN,cpmq.cn
-  - DOMAIN,cpoad.qpon
   - DOMAIN,102bd03.r9.cpolar.top
   - DOMAIN,mmmooo.cpolar.top
   - DOMAIN,tcp.cpolar.top
@@ -7682,6 +7607,8 @@ payload:
   - DOMAIN,crasheye.cn
   - DOMAIN,crashlyticsreports-pa.googleapis.com
   - DOMAIN,cratosroyalbet-son-girislerimiz.icu
+  - DOMAIN,cratosslot-girisadresi26.icu
+  - DOMAIN,cratosslot-girisi.cam
   - DOMAIN,crazynamer.com
   - DOMAIN,crdh1.com
   - DOMAIN,create-tide.com
@@ -7708,7 +7635,6 @@ payload:
   - DOMAIN,crowns-coins-casino.com
   - DOMAIN,crpa.top
   - DOMAIN,crqp.cn
-  - DOMAIN,crsind.com
   - DOMAIN,metrics-cloud-gaming.crtrcloud.com
   - DOMAIN,crust-whatsapp.com.cn
   - DOMAIN,crustbikesco.shop
@@ -7736,6 +7662,7 @@ payload:
   - DOMAIN,csjplatform.com
   - DOMAIN,cslthailand.com
   - DOMAIN,csocial.digital
+  - DOMAIN,cspoker.cc
   - DOMAIN,cspos2026.top
   - DOMAIN,cssa.cn
   - DOMAIN,cssuv.cn
@@ -7772,6 +7699,7 @@ payload:
   - DOMAIN,e.cuomm.com
   - DOMAIN,ads.cup.com.cn
   - DOMAIN,cupfox.hl.cn
+  - DOMAIN,curebay.cn
   - DOMAIN,curiosityrats.com
   - DOMAIN,cusaa.org.cn
   - DOMAIN,cust-line.com.cn
@@ -7884,6 +7812,7 @@ payload:
   - DOMAIN,g.d.cg
   - DOMAIN,res5.d.cn
   - DOMAIN,d0511d9ed0050877.com
+  - DOMAIN,d06812371cf6ce1d.com
   - DOMAIN,d0741.cn
   - DOMAIN,d0a7594dfdcc7294.com
   - DOMAIN,d1-binance.com.cn
@@ -7909,7 +7838,6 @@ payload:
   - DOMAIN,d46e707f485c77d5.com
   - DOMAIN,d48paxyhx.com
   - DOMAIN,d5092moci.com
-  - DOMAIN,d576d128cc72ecdd.com
   - DOMAIN,d5868.com
   - DOMAIN,d593c91df39a64ab.com
   - DOMAIN,d595599e23ffcffe.com
@@ -7921,6 +7849,7 @@ payload:
   - DOMAIN,d6836.com
   - DOMAIN,d6839.com
   - DOMAIN,d6c8fba0d0d363f1.com
+  - DOMAIN,d6fbde42c15fffe0.com
   - DOMAIN,d6fd4e27eaa65deb.com
   - DOMAIN,m.d6s2pn5t.cn
   - DOMAIN,d7278452688.com
@@ -7931,6 +7860,7 @@ payload:
   - DOMAIN,d8092003484.com
   - DOMAIN,d828566344.com
   - DOMAIN,d8360753826.com
+  - DOMAIN,d83a520f1b7dda92.com
   - DOMAIN,d84090bfcbaae8b4.com
   - DOMAIN,d8535.com
   - DOMAIN,d8556.com
@@ -7965,6 +7895,8 @@ payload:
   - DOMAIN,dae1fe0585577fd6.com
   - DOMAIN,daebdd99d0e65100.com
   - DOMAIN,daede.cn
+  - DOMAIN,dafapoker.com.cn
+  - DOMAIN,analytics.daglare.com
   - DOMAIN,daguogroup.com
   - DOMAIN,dagwi.cn
   - DOMAIN,dahecc.com
@@ -7999,6 +7931,7 @@ payload:
   - DOMAIN,schprompt.dangdang.com
   - DOMAIN,t.dangdang.com
   - DOMAIN,union.dangdang.com
+  - DOMAIN,analytics.danghongyun.com
   - DOMAIN,danjmajangyongjumianfeiban.com.cn
   - DOMAIN,danjyongjumianfeibanyouxi9.com.cn
   - DOMAIN,dano.net.cn
@@ -8014,10 +7947,8 @@ payload:
   - DOMAIN,daosw.vip
   - DOMAIN,daoyoudao.com
   - DOMAIN,s1.dapenti.com
-  - DOMAIN,dapoker9.cn
   - DOMAIN,daque.cn
   - DOMAIN,daquexing.com
-  - DOMAIN,daracasinoclub.com
   - DOMAIN,daraz.com
   - DOMAIN,net.daraz.lk
   - DOMAIN,net.daraz.pk
@@ -8067,8 +7998,6 @@ payload:
   - DOMAIN,bdjs.daziba.cn
   - DOMAIN,db-bet.cn
   - DOMAIN,db-kuailian.com.cn
-  - DOMAIN,db3338cc28e4b622.com
-  - DOMAIN,db731c42dcc30d64.com
   - DOMAIN,dt-pay.hlxy.db9x.com
   - DOMAIN,dba166a03b0c5976.com
   - DOMAIN,dba1e4c0e4bf28d5.com
@@ -8128,6 +8057,10 @@ payload:
   - DOMAIN,grs.dbankcloud.com
   - DOMAIN,grs-iot.platform.dbankcloud.com
   - DOMAIN,grs-pub.platform.dbankcloud.com
+  - DOMAIN,hisearch-dra.dt.dbankcloud.com
+  - DOMAIN,hisearch-drcn.dt.dbankcloud.com
+  - DOMAIN,hisearch-dre.dt.dbankcloud.com
+  - DOMAIN,hisearch-drru.dt.dbankcloud.com
   - DOMAIN,httpdns.platform.dbankcloud.com
   - DOMAIN,logservice-dra.platform.dbankcloud.com
   - DOMAIN,logservice-dre.platform.dbankcloud.com
@@ -8176,6 +8109,9 @@ payload:
   - DOMAIN,grs-dbankcloud-com-dre.appacc-region.dbankedge.cn
   - DOMAIN,grs-dbankcloud-com-dre.edge.dbankedge.cn
   - DOMAIN,grs-dbankcloud-com-dre.region.dbankedge.cn
+  - DOMAIN,hisearch-dra-dt-dbankcloud-com-dra.appacc.dbankedge.cn
+  - DOMAIN,hisearch-dra-dt-dbankcloud-com-dra.appacc-region.dbankedge.cn
+  - DOMAIN,hisearch-dra-dt-dbankcloud-com-dra.edge.dbankedge.cn
   - DOMAIN,metrics1-data-hicloud-com.ge.dbankedge.cn
   - DOMAIN,metrics1-data-hicloud-com.gere.dbankedge.cn
   - DOMAIN,metrics1-drcn-dt-dbankcloud-cn.ge.dbankedge.cn
@@ -8201,6 +8137,7 @@ payload:
   - DOMAIN,dd-didingtalk.com.cn
   - DOMAIN,dd-ding.com.cn
   - DOMAIN,dd-google.hl.cn
+  - DOMAIN,pan.dd-life.com
   - DOMAIN,dd0513702337fb4b.com
   - DOMAIN,dd19f180dbdd78a1.com
   - DOMAIN,dd1a8acc1eb13957.com
@@ -8280,7 +8217,6 @@ payload:
   - DOMAIN,ddqb3596.com
   - DOMAIN,ddqb3598.com
   - DOMAIN,ddqb3599.com
-  - DOMAIN,605yuym.ddqhnjb.cn
   - DOMAIN,cuic7w5.ddqhnjb.cn
   - DOMAIN,ddqp.one
   - DOMAIN,ddqp13.com
@@ -8421,15 +8357,48 @@ payload:
   - DOMAIN,detailroi.com
   - DOMAIN,detsound.com
   - DOMAIN,dev-web-whatsapp.com.cn
+  - DOMAIN,develenv.com
   - DOMAIN,info.deviy.cn
+  - DOMAIN,devondale.com.cn
   - DOMAIN,nginx-imfi.fcv3.1197883384467965.cn-hangzhou.fc.devsapp.net
   - DOMAIN,nginx.web-framework-kesh.1398747042169696.cn-shanghai.fc.devsapp.net
+  - DOMAIN,api.dewmobile.net
   - DOMAIN,downloada.dewmobile.net
   - DOMAIN,downloadb.dewmobile.net
+  - DOMAIN,deword.cn
   - DOMAIN,app-log.dewu.com
   - DOMAIN,eu1-sentry.deyecloud.com
   - DOMAIN,sentry.deyecloud.com
+  - DOMAIN,dezg.cn
+  - DOMAIN,dezhou-poker-room.com.cn
+  - DOMAIN,dezhouhhpoker.com.cn
+  - DOMAIN,dezhouhhpokerxiazai.com.cn
+  - DOMAIN,dezhoupoker-arena.com.cn
+  - DOMAIN,dezhoupoker-hall.com.cn
+  - DOMAIN,dezhouqishoupaishenglvjisuanbiao.org.cn
+  - DOMAIN,df-binance.com.cn
+  - DOMAIN,df-link.com
+  - DOMAIN,apisoft.df0535.com
+  - DOMAIN,df2a99af2c694270.com
+  - DOMAIN,df2cc4de81446476.com
+  - DOMAIN,df54bbc3abec1a86.com
+  - DOMAIN,df569d5e671272b2.com
+  - DOMAIN,df9477f807f2ec61.com
+  - DOMAIN,df9c705d7a7508b3.com
+  - DOMAIN,dfblandarch.com
+  - DOMAIN,dfbworld.shop
+  - DOMAIN,dfcars.cn
+  - DOMAIN,dffdf23455dd.asia
+  - DOMAIN,dfhm.cloud
+  - DOMAIN,dfhuw.cn
+  - DOMAIN,dfjygs.cn
   - DOMAIN,newswifiapi.dfshurufa.com
+  - DOMAIN,dfsx.cn
+  - DOMAIN,dfz-telegram.com.cn
+  - DOMAIN,dfzxly.com
+  - DOMAIN,dg-kuailian.com.cn
+  - DOMAIN,dg-sl.com
+  - DOMAIN,dg-suken.com
   - DOMAIN,dgbangyuan.cn
   - DOMAIN,dgboiler.cn
   - DOMAIN,dgbtjs.com
@@ -8534,7 +8503,7 @@ payload:
   - DOMAIN,dhlza.eu.cc
   - DOMAIN,dhlzc.eu.cc
   - DOMAIN,dhlzhif.asia
-  - DOMAIN,dhs9eoh.cn
+  - DOMAIN,dhncjn.com
   - DOMAIN,dhusch.com
   - DOMAIN,dhwmms.com
   - DOMAIN,dhxps.cc
@@ -8765,8 +8734,10 @@ payload:
   - DOMAIN,dnsoray.cn
   - DOMAIN,dnsoray.com
   - DOMAIN,dnssafe.org.cn
+  - DOMAIN,anquan.qianxin.com.dsa.dnsv1.com
   - DOMAIN,beacon.cdn.qq.com.cdn.dnsv1.com
   - DOMAIN,v1-feed-ad.ap4r.com.cdn.dnsv1.com
+  - DOMAIN,api.update2021.oppo.cn.cdn.dnsv1.com.cn
   - DOMAIN,bmw.ccb.com.cdn.dnsv1.com.cn
   - DOMAIN,image.baidu.cn.cdn.dnsv1.com.cn
   - DOMAIN,kani-cn.bytedance.net.cdn.dnsv1.com.cn
@@ -8813,9 +8784,11 @@ payload:
   - DOMAIN,domp4.cn
   - DOMAIN,domsvadeb.com
   - DOMAIN,donbestcorp.com
+  - DOMAIN,ap.dongdianqiu.com
   - DOMAIN,supershell.dongling.xyz
   - DOMAIN,donglinjd.com
   - DOMAIN,donglong666.top
+  - DOMAIN,ap.dongqiudi.com
   - DOMAIN,sensors-log.dongqiudi.com
   - DOMAIN,stat.dongqiudi.com
   - DOMAIN,static1.dongqiudi.com
@@ -8883,7 +8856,6 @@ payload:
   - DOMAIN,openclaw.dowstone.com.cn
   - DOMAIN,doxipups.com
   - DOMAIN,img.doyo.cn
-  - DOMAIN,s.doyo.cn
   - DOMAIN,dp-bigbet.fun
   - DOMAIN,dpd-at.com
   - DOMAIN,dpd-trackse.cn
@@ -8897,7 +8869,6 @@ payload:
   - DOMAIN,dpdlocalw.cn
   - DOMAIN,dpdlocaox.cyou
   - DOMAIN,dpdlocauc.cyou
-  - DOMAIN,dpdteamsd.click
   - DOMAIN,dpdteamsn.click
   - DOMAIN,dpdteamso.click
   - DOMAIN,dpdteamsx.click
@@ -8944,6 +8915,7 @@ payload:
   - DOMAIN,droyee.com
   - DOMAIN,drvsky.com
   - DOMAIN,drvsu.qpon
+  - DOMAIN,drxhjbhj.com
   - DOMAIN,dry-google.com.cn
   - DOMAIN,ds-google-chrome.com.cn
   - DOMAIN,dsbjdeh.cn
@@ -8953,6 +8925,7 @@ payload:
   - DOMAIN,dspunion.com
   - DOMAIN,dsupay.com
   - DOMAIN,dswkqzg.cn
+  - DOMAIN,analytics.dsyqt.com
   - DOMAIN,dt-kuailian.hl.cn
   - DOMAIN,dtdn.cn
   - DOMAIN,dtlnupp.cn
@@ -8977,7 +8950,6 @@ payload:
   - DOMAIN,dukerscn.com
   - DOMAIN,dumptycore.click
   - DOMAIN,dun-youdao.com.cn
-  - DOMAIN,duocpa2.cn
   - DOMAIN,ad.duoduo.link
   - DOMAIN,duoduojiayou.com
   - DOMAIN,picture.duokan.com
@@ -8989,7 +8961,6 @@ payload:
   - DOMAIN,duoroumao.cn
   - DOMAIN,duote.com
   - DOMAIN,duote.com.cn
-  - DOMAIN,js.duotegame.com
   - DOMAIN,a.v.duowan.com
   - DOMAIN,crash-reporting.duowan.com
   - DOMAIN,gamecollaborate.yy.duowan.com
@@ -9059,6 +9030,7 @@ payload:
   - DOMAIN,dykuailian.hl.cn
   - DOMAIN,dynmhng.cn
   - DOMAIN,by.dyq.cn
+  - DOMAIN,hl.dyq.cn
   - DOMAIN,dyshpt.com
   - DOMAIN,dysjygs.com
   - DOMAIN,dyswlgbj.cn
@@ -9087,6 +9059,7 @@ payload:
   - DOMAIN,e-quark.com.cn
   - DOMAIN,e-scout.com.cn
   - DOMAIN,e-sewingpatterns.com
+  - DOMAIN,api.e-toys.cn
   - DOMAIN,e-z-m-whatsapp.com.cn
   - DOMAIN,e.pw
   - DOMAIN,e05e89c45b9b5818.com
@@ -9094,6 +9067,7 @@ payload:
   - DOMAIN,e0f03c8b5a84f9e7.com
   - DOMAIN,e1b880772af1119c.com
   - DOMAIN,e1cad606fcf00352.com
+  - DOMAIN,e1ce0ecaec8599c4.com
   - DOMAIN,e1dfaec838f30bad.com
   - DOMAIN,e20cb858c4bf5efc.com
   - DOMAIN,e23f691c1063fbd6.com
@@ -9104,6 +9078,7 @@ payload:
   - DOMAIN,e3ad7bb469c181ed.com
   - DOMAIN,e3e5f9796e27c079.com
   - DOMAIN,e4154b55a29e109a.com
+  - DOMAIN,e4438c638a6374f0.com
   - DOMAIN,e46ffcce60555f51.com
   - DOMAIN,e519f7840e5f7a95.com
   - DOMAIN,e553f03b2f.top
@@ -9138,6 +9113,7 @@ payload:
   - DOMAIN,eagley1ma.vip
   - DOMAIN,eaponline.com.cn
   - DOMAIN,eapplicationonline.com
+  - DOMAIN,earlyanswered.com
   - DOMAIN,earmasterchina.cn
   - DOMAIN,track.easeus.com
   - DOMAIN,easou.com
@@ -9153,9 +9129,9 @@ payload:
   - DOMAIN,cp2.eastmoney.com
   - DOMAIN,emdcadvertise.eastmoney.com
   - DOMAIN,huaxiang.eastmoney.com
-  - DOMAIN,js4.eastmoney.com
   - DOMAIN,mobappconfig.securities.eastmoney.com
   - DOMAIN,same.eastmoney.com
+  - DOMAIN,eastwin-med.cn
   - DOMAIN,easygbd.cn
   - DOMAIN,easyliao.com
   - DOMAIN,img.easypass.cn
@@ -9164,7 +9140,6 @@ payload:
   - DOMAIN,easytomessage.com
   - DOMAIN,eatger.cn
   - DOMAIN,eaticc.com
-  - DOMAIN,eayule.cn
   - DOMAIN,eazypark.asia
   - DOMAIN,eb-kuailian.com.cn
   - DOMAIN,eb622fd20e3c44c7.com
@@ -9706,6 +9681,7 @@ payload:
   - DOMAIN,emocc.cc
   - DOMAIN,emotionalworld.cn
   - DOMAIN,emperorpoker.cn
+  - DOMAIN,analytics.emqx.com
   - DOMAIN,emtapes.com
   - DOMAIN,en-sogou.com.cn
   - DOMAIN,en-wps.hl.cn
@@ -9723,6 +9699,7 @@ payload:
   - DOMAIN,brc.englishdict.cc
   - DOMAIN,brc.englishtimes.cc
   - DOMAIN,engmatl.com
+  - DOMAIN,engooo.com
   - DOMAIN,enjoy-bet-11.icu
   - DOMAIN,ad.adtrack.enlightent.cn
   - DOMAIN,iqiyim.adtrack.enlightent.cn
@@ -9734,9 +9711,7 @@ payload:
   - DOMAIN,m.enrogwm.cn
   - DOMAIN,enshuxx77x.xyz
   - DOMAIN,enterpriser.com.cn
-  - DOMAIN,js.entm.top
   - DOMAIN,entrance-1xbetsports.com.cn
-  - DOMAIN,jquery.envi-met.com.cn
   - DOMAIN,envion.top
   - DOMAIN,enviroletbuzz.com
   - DOMAIN,eobuwieplonline.com
@@ -9818,12 +9793,15 @@ payload:
   - DOMAIN,eva-pc-binance.com.cn
   - DOMAIN,evamatshq.shop
   - DOMAIN,eve-ogzhenren.com.cn
+  - DOMAIN,from.eve-whatsapp.com.cn
+  - DOMAIN,api.eventbus.me
   - DOMAIN,eventify.club
   - DOMAIN,everestpoker.cn
   - DOMAIN,server.everlastingness.net
   - DOMAIN,g.x.evolife.cn
   - DOMAIN,evoly.cn
   - DOMAIN,evoqueebikeshop.shop
+  - DOMAIN,evpoker.cn
   - DOMAIN,evq-pc-binance.com.cn
   - DOMAIN,evri-parcelsw.cn
   - DOMAIN,evriiuk.com
@@ -9863,6 +9841,7 @@ payload:
   - DOMAIN,demo.ez-wms.com
   - DOMAIN,ez33.org.cn
   - DOMAIN,ez4q2.cn
+  - DOMAIN,analytics.ezbim.net
   - DOMAIN,ezcreditwarehouse.com
   - DOMAIN,ezkuailian.com.cn
   - DOMAIN,ezpayguanfangzhengbanxiazaigw.com.cn
@@ -9885,6 +9864,7 @@ payload:
   - DOMAIN,c.f1zd.com
   - DOMAIN,f2228957d3238132.com
   - DOMAIN,c1313.f28014.cn
+  - DOMAIN,analytics.f2b211.com
   - DOMAIN,f2b2c.shop
   - DOMAIN,f2cca7592f8a0441.com
   - DOMAIN,f2f0b207b99d81a4.com
@@ -9940,6 +9920,9 @@ payload:
   - DOMAIN,status.fakev.cn
   - DOMAIN,z2.fakutownee.cn
   - DOMAIN,k6d.falang.net
+  - DOMAIN,api-ad-callback.falconnet.app
+  - DOMAIN,api-adx-callback.falconnet.app
+  - DOMAIN,api-event.falconnet.app
   - DOMAIN,config.ad.falconnet.app
   - DOMAIN,falgin.cn
   - DOMAIN,faloge.com
@@ -9966,7 +9949,6 @@ payload:
   - DOMAIN,clickm.fang.com
   - DOMAIN,clickn.fang.com
   - DOMAIN,countpvn.light.fang.com
-  - DOMAIN,js.ub.fang.com
   - DOMAIN,mshow.fang.com
   - DOMAIN,probe.light.fang.com
   - DOMAIN,show3.fang.com
@@ -10000,7 +9982,6 @@ payload:
   - DOMAIN,fanyi3-youdao.com.cn
   - DOMAIN,fanyia-youdao.com.cn
   - DOMAIN,fanyid-youdao.com.cn
-  - DOMAIN,fanyingwangjia.com
   - DOMAIN,fanyip-youdao.com.cn
   - DOMAIN,fanyiyoudao-ci.com.cn
   - DOMAIN,fanyizhuanjia.com.cn
@@ -10025,7 +10006,6 @@ payload:
   - DOMAIN,favicon.net.cn
   - DOMAIN,favorablegap.com
   - DOMAIN,faw55.cn
-  - DOMAIN,fax-docs-viewer.s3.amazonaws.com
   - DOMAIN,fayuns.cn
   - DOMAIN,fb-sports-online.com.cn
   - DOMAIN,fb32dc52302e6b9b.com
@@ -10041,6 +10021,8 @@ payload:
   - DOMAIN,aaa-bbb-xnibhcfkew.cn-shanghai.fcapp.run
   - DOMAIN,alisso-alisso-vbadupbpwk.cn-zhangjiakou.fcapp.run
   - DOMAIN,aliyun-prvhqgdlsj.cn-hangzhou.fcapp.run
+  - DOMAIN,api-pyciglnrcf.cn-beijing.fcapp.run
+  - DOMAIN,apibaidu-cjklerlcfx.cn-hangzhou.fcapp.run
   - DOMAIN,app-oa-jcleneivmn.cn-shanghai.fcapp.run
   - DOMAIN,appweb-fbbafboydh.cn-hangzhou.fcapp.run
   - DOMAIN,asf-sikkeiyjga.cn-shenzhen.fcapp.run
@@ -10095,6 +10077,7 @@ payload:
   - DOMAIN,fdhvczd.cn
   - DOMAIN,fdjgc.cn
   - DOMAIN,fdoffice.com.cn
+  - DOMAIN,fdxbz.com
   - DOMAIN,fe239ba6761d70b4.com
   - DOMAIN,fe63645f3718312b.com
   - DOMAIN,feawk.com
@@ -10102,6 +10085,7 @@ payload:
   - DOMAIN,feedbackr.club
   - DOMAIN,feedbackr.sbs
   - DOMAIN,feedhome.com.cn
+  - DOMAIN,news-id.feednews.com
   - DOMAIN,pps-log.feednews.com
   - DOMAIN,feet-clasp.shop
   - DOMAIN,fei-su.com.cn
@@ -10145,6 +10129,9 @@ payload:
   - DOMAIN,fenbo.cn
   - DOMAIN,ggllqs.fengak.cn
   - DOMAIN,fenggui-baking.com
+  - DOMAIN,api-fp-retry-eur.fengkongcloud.com
+  - DOMAIN,api-fp-retry-na.fengkongcloud.com
+  - DOMAIN,api-fp-retry-sa.fengkongcloud.com
   - DOMAIN,cloudconf.fengkongcloud.com
   - DOMAIN,fp.fengkongcloud.com
   - DOMAIN,fp-bj.fengkongcloud.com
@@ -10160,7 +10147,6 @@ payload:
   - DOMAIN,fp-sz.fengkongcloud.com
   - DOMAIN,static.fengkongcloud.com
   - DOMAIN,tracker.fengkongcloud.com
-  - DOMAIN,js.fengniao.com
   - DOMAIN,stat.fengniao.com
   - DOMAIN,panel.fengqiwu.xyz
   - DOMAIN,dsa-mfp.fengshows.cn
@@ -10184,6 +10170,7 @@ payload:
   - DOMAIN,feveoa.click
   - DOMAIN,ff1084e1b20a81f3.com
   - DOMAIN,ff18049b6f132a24.com
+  - DOMAIN,ff5ikq5.cn
   - DOMAIN,ffafed102daaea1d.com
   - DOMAIN,ffcchh.com
   - DOMAIN,ffee500c049baf1f.com
@@ -10262,11 +10249,13 @@ payload:
   - DOMAIN,first-bwinsport.cn
   - DOMAIN,wzy.firstanquan.cn
   - DOMAIN,celib.firstlight.cn
+  - DOMAIN,api.firwinds.site
   - DOMAIN,fite-sbetsports.com.cn
   - DOMAIN,fitfotog.com
   - DOMAIN,fitop.com
   - DOMAIN,five999.com
   - DOMAIN,fiwyjar.cn
+  - DOMAIN,fixbet-guncelim.cam
   - DOMAIN,fj-sougou.com.cn
   - DOMAIN,fjd.com.cn
   - DOMAIN,fjdvzx.cn
@@ -10320,6 +10309,7 @@ payload:
   - DOMAIN,fly921.cn
   - DOMAIN,stats.flyingcaraivideo.com
   - DOMAIN,flykuailian.com.cn
+  - DOMAIN,api-flow.flyme.cn
   - DOMAIN,bro.flyme.cn
   - DOMAIN,madx.flyme.cn
   - DOMAIN,t-e.flyme.cn
@@ -10351,6 +10341,7 @@ payload:
   - DOMAIN,folk.bet
   - DOMAIN,folkbet.net
   - DOMAIN,nezha.fomal.host
+  - DOMAIN,analytics.fontke.com
   - DOMAIN,fooae.com
   - DOMAIN,food-wine.cn
   - DOMAIN,food114.cn
@@ -10364,7 +10355,6 @@ payload:
   - DOMAIN,foozrrli.shop
   - DOMAIN,fopsl.cn
   - DOMAIN,for-wps.com.cn
-  - DOMAIN,forbes-v.top
   - DOMAIN,metrics.ford.com
   - DOMAIN,smetrics.ford.com
   - DOMAIN,smetrics.sandbox.ford.com
@@ -10415,6 +10405,7 @@ payload:
   - DOMAIN,mon11-misc-lq.fqnovel.com
   - DOMAIN,mon3-misc.fqnovel.com
   - DOMAIN,mon3-misc-lf.fqnovel.com
+  - DOMAIN,rtlog3-applog.fqnovel.com
   - DOMAIN,rtlog3-applog-hl.fqnovel.com
   - DOMAIN,rtlog3-applog-lf.fqnovel.com
   - DOMAIN,rtlog3-applog-lq.fqnovel.com
@@ -10481,6 +10472,7 @@ payload:
   - DOMAIN,fs57.cn
   - DOMAIN,fsa-kuailian.com.cn
   - DOMAIN,fshonly.com
+  - DOMAIN,fsjjrbz.cn
   - DOMAIN,fsmores.com
   - DOMAIN,fspringscasino.com
   - DOMAIN,fspwxalu.cc
@@ -10495,7 +10487,6 @@ payload:
   - DOMAIN,fttdtshmudsfffhhtgjs.top
   - DOMAIN,fuanxingtai.com
   - DOMAIN,fuckingmeth.com
-  - DOMAIN,fucku.top
   - DOMAIN,fucnm.com
   - DOMAIN,amoeba.fudata.cn
   - DOMAIN,fudingmajangqun.com.cn
@@ -10607,7 +10598,6 @@ payload:
   - DOMAIN,h.g1d.net
   - DOMAIN,ppva.g1d.net
   - DOMAIN,video-va.g1d.net
-  - DOMAIN,g22.com
   - DOMAIN,g2q3e.cn
   - DOMAIN,kcc.g31hc.cn
   - DOMAIN,g32.cn
@@ -10659,6 +10649,7 @@ payload:
   - DOMAIN,jiaoben.ganji.cn
   - DOMAIN,wuliao.ganji.cn
   - DOMAIN,ad.ganji.com
+  - DOMAIN,analytics.ganji.com
   - DOMAIN,click.ganji.com
   - DOMAIN,ganjituiguang.ganji.com
   - DOMAIN,sta.ganji.com
@@ -10746,6 +10737,7 @@ payload:
   - DOMAIN,gatehl.hl.cn
   - DOMAIN,gatemk.hl.cn
   - DOMAIN,gatevs.hl.cn
+  - DOMAIN,apipro.gateweb3.cc
   - DOMAIN,gatexf.hl.cn
   - DOMAIN,gatezw.hl.cn
   - DOMAIN,gavinallinson.com
@@ -10756,6 +10748,7 @@ payload:
   - DOMAIN,gbitcoin.cn
   - DOMAIN,gbw600.com
   - DOMAIN,gcbflvx.cn
+  - DOMAIN,gcclife.cn
   - DOMAIN,gcgo.cn
   - DOMAIN,gclick.cn
   - DOMAIN,gclyg.com
@@ -10792,8 +10785,10 @@ payload:
   - DOMAIN,geclaw.com.cn
   - DOMAIN,status.geek-talk.cn
   - DOMAIN,monitor-v1.geekery.cn
+  - DOMAIN,analytics.geekyminds.net
   - DOMAIN,g.gegeyingshi.com
   - DOMAIN,geindex.com
+  - DOMAIN,apk.gelinboer.cn
   - DOMAIN,gem9bet.com
   - DOMAIN,genecine.com.cn
   - DOMAIN,genepoker.com
@@ -10829,6 +10824,7 @@ payload:
   - DOMAIN,getzw.com
   - DOMAIN,biz.gexing.com
   - DOMAIN,gf-telegram.com.cn
+  - DOMAIN,gfdzckm.com
   - DOMAIN,gfi-firefox.com.cn
   - DOMAIN,gg-shadowsocketa.hl.cn
   - DOMAIN,gg-shadowsockete.hl.cn
@@ -10969,6 +10965,7 @@ payload:
   - DOMAIN,seal.globalsign.com
   - DOMAIN,globalso.top
   - DOMAIN,africa.edm.globalsources.com
+  - DOMAIN,analytics.globalsources.com
   - DOMAIN,electronics.edm.globalsources.com
   - DOMAIN,electronics.tradeshow.globalsources.com
   - DOMAIN,exhibition.edm.globalsources.com
@@ -10979,6 +10976,7 @@ payload:
   - DOMAIN,gsmatch.edm.globalsources.com
   - DOMAIN,gsol.edm.globalsources.com
   - DOMAIN,gsols.edm.globalsources.com
+  - DOMAIN,home.edm.globalsources.com
   - DOMAIN,indoeasia.edm.globalsources.com
   - DOMAIN,lifestyle.edm.globalsources.com
   - DOMAIN,lifestyle.tradeshow.globalsources.com
@@ -10994,6 +10992,7 @@ payload:
   - DOMAIN,globaltrustledgers.com
   - DOMAIN,globego.life
   - DOMAIN,globetrade-x.cn
+  - DOMAIN,hnjgdl.geps.glodon.com
   - DOMAIN,1.glook.cn
   - DOMAIN,gloomix.com
   - DOMAIN,glotv.click
@@ -11067,7 +11066,6 @@ payload:
   - DOMAIN,gmz.cc
   - DOMAIN,gndrzx.cn
   - DOMAIN,gnfdt.cn
-  - DOMAIN,gniey.top
   - DOMAIN,gnumla.com
   - DOMAIN,1349874791.gnway.cc
   - DOMAIN,appeur.gnway.cc
@@ -11094,8 +11092,6 @@ payload:
   - DOMAIN,goal-whatsapp.com.cn
   - DOMAIN,goalie.cn
   - DOMAIN,gob-google.com.cn
-  - DOMAIN,gobeipe.qpon
-  - DOMAIN,gocye.com
   - DOMAIN,god123.cn
   - DOMAIN,goddessmaria.com
   - DOMAIN,godloveme.cn
@@ -11125,6 +11121,10 @@ payload:
   - DOMAIN,gongfu360.com
   - DOMAIN,gonghaowan.com
   - DOMAIN,gongjiangedu.cn
+  - DOMAIN,xla.gongkaohao.cn
+  - DOMAIN,cch.gongkaozhu.cn
+  - DOMAIN,zcdj.gongweiwang.cn
+  - DOMAIN,analytics.gongwuyuan.shop
   - DOMAIN,gongxifc.com
   - DOMAIN,gongyichuangyi.net
   - DOMAIN,cdn.file6.goodid.com
@@ -11299,6 +11299,7 @@ payload:
   - DOMAIN,grandbet88mhp.cn
   - DOMAIN,cms.grandcloud.cn
   - DOMAIN,download.grandcloud.cn
+  - DOMAIN,analytics.granddongshan.com
   - DOMAIN,grandexmedia.com
   - DOMAIN,grandfortune.net
   - DOMAIN,grandirectorio.com
@@ -11328,6 +11329,7 @@ payload:
   - DOMAIN,groupde.click
   - DOMAIN,countly.growatt.com
   - DOMAIN,growin.cn
+  - DOMAIN,growing-up.cn
   - DOMAIN,growingio.cn
   - DOMAIN,growingio.com
   - DOMAIN,growthsource.net
@@ -11448,8 +11450,7 @@ payload:
   - DOMAIN,gwps.com.cn
   - DOMAIN,gwrpceo.cn
   - DOMAIN,gwxl-google.com.cn
-  - DOMAIN,b.gwylm.com
-  - DOMAIN,y.gwylm.com
+  - DOMAIN,gwylm.com
   - DOMAIN,gx-clash.com.cn
   - DOMAIN,gxbuliu.cn
   - DOMAIN,gxdowell.cn
@@ -11541,7 +11542,6 @@ payload:
   - DOMAIN,haijw3.com
   - DOMAIN,status.haikyu.cn
   - DOMAIN,ad.hailangouwu.com
-  - DOMAIN,js.hailangouwu.com
   - DOMAIN,countly-rel-usa.haimacloud.com
   - DOMAIN,countly.haimawan.com
   - DOMAIN,haimeec.com
@@ -11562,6 +11562,7 @@ payload:
   - DOMAIN,cmp.haiwei007.com
   - DOMAIN,haixte.com
   - DOMAIN,haiyuyinshua.com
+  - DOMAIN,hajkdgfgeu77.com
   - DOMAIN,haleima.cn
   - DOMAIN,aria.halfpower.top
   - DOMAIN,web.halfpower.top
@@ -11623,6 +11624,7 @@ payload:
   - DOMAIN,m1.hapi123.net
   - DOMAIN,sdkreport.happilygame.com
   - DOMAIN,happy-mksports.com.cn
+  - DOMAIN,happybao.com.cn
   - DOMAIN,collect.happyelements.com
   - DOMAIN,log.dc.cn.happyelements.com
   - DOMAIN,qaq.blog.happysec.cn
@@ -11641,6 +11643,7 @@ payload:
   - DOMAIN,hashnest.com
   - DOMAIN,hasil-gov-my.shop
   - DOMAIN,hasilgov-my.my.id
+  - DOMAIN,treat.hat-whatsapp-8.com.cn
   - DOMAIN,hathorrising.com
   - DOMAIN,hatu-school.com
   - DOMAIN,haut.vip
@@ -11660,6 +11663,7 @@ payload:
   - DOMAIN,img1.hblds.com
   - DOMAIN,hblfcl.com.cn
   - DOMAIN,hbmoss.com
+  - DOMAIN,hbnfwz.com
   - DOMAIN,datareportapi.hbooker.com
   - DOMAIN,sensorsdata.hbooker.com
   - DOMAIN,hbshdsy.com
@@ -11773,6 +11777,11 @@ payload:
   - DOMAIN,adx.ads.heytapmobi.com
   - DOMAIN,album-cn01a.ocloud.heytapmobi.com
   - DOMAIN,album-sg01a.ocloud.heytapmobi.com
+  - DOMAIN,api-cn.cdo.heytapmobi.com
+  - DOMAIN,api-gl.cdo.heytapmobi.com
+  - DOMAIN,api-id.game.heytapmobi.com
+  - DOMAIN,api-id.theme.heytapmobi.com
+  - DOMAIN,apisnd.heytapmobi.com
   - DOMAIN,b1-data.ads.heytapmobi.com
   - DOMAIN,b2-data.ads.heytapmobi.com
   - DOMAIN,bdapi-id.ads.heytapmobi.com
@@ -11792,6 +11801,7 @@ payload:
   - DOMAIN,data.ads.heytapmobi.com
   - DOMAIN,dc-dragate-cn.heytapmobi.com
   - DOMAIN,dcintl.push.heytapmobi.com
+  - DOMAIN,device-ups.push.heytapmobi.com
   - DOMAIN,dragate-cn.dc.heytapmobi.com
   - DOMAIN,dragate-in.dc.heytapmobi.com
   - DOMAIN,dragate-sg.dc.heytapmobi.com
@@ -11878,9 +11888,48 @@ payload:
   - DOMAIN,hh6poker.cn
   - DOMAIN,hhbet0.com
   - DOMAIN,hhbet1.com
+  - DOMAIN,hhctcloud.com
   - DOMAIN,hhdezhoupokerjulebu.com.cn
+  - DOMAIN,hhhhhh.cyou
+  - DOMAIN,hhhtfanyi.com.cn
   - DOMAIN,m.hhinternational.cn
+  - DOMAIN,hhj-google.com.cn
+  - DOMAIN,hhj-wps.com.cn
+  - DOMAIN,hhly88.com
+  - DOMAIN,hho-sbetsports.com.cn
+  - DOMAIN,hhpoker888.cn
+  - DOMAIN,hhpokerapp.com.cn
+  - DOMAIN,hhpokercc.cn
+  - DOMAIN,hhpokerdepu.com.cn
+  - DOMAIN,hhpokerdepuguanwang.com.cn
+  - DOMAIN,hhpokerdepujulebu.com.cn
+  - DOMAIN,hhpokerdepuquan.com.cn
+  - DOMAIN,hhpokerdepuquanguanfangkefu.com.cn
+  - DOMAIN,hhpokerdepuquanjulebu.com.cn
+  - DOMAIN,hhpokerdezhoupuke.com.cn
+  - DOMAIN,hhpokerguanfangbanxiazai.com.cn
+  - DOMAIN,hhpokerguanfangzhengban.com.cn
+  - DOMAIN,hhpokerguanwangjulebu.com.cn
+  - DOMAIN,hhpokerjulebuduoshao.com.cn
+  - DOMAIN,hhpokerjulebuidzenmezhao.com.cn
+  - DOMAIN,hhpokerjulebunajiahao.com.cn
+  - DOMAIN,hhpokerkefuguanwang.com.cn
+  - DOMAIN,hhpokerpingtaizenmeyang.com.cn
+  - DOMAIN,hhpokerrn.cn
+  - DOMAIN,hhpokerrw.cn
+  - DOMAIN,hhpokerxinyujulebu.com.cn
+  - DOMAIN,hhpokeryouduoshaogelianmeng.com.cn
+  - DOMAIN,hhpokerzenmejiarujulebu.com.cn
+  - DOMAIN,hhpokerzenmexiazai.com.cn
+  - DOMAIN,hhskkmmtyust.cn
+  - DOMAIN,hhttm.top
+  - DOMAIN,hhtzq.com
+  - DOMAIN,hhbs.hhu.edu.cn
+  - DOMAIN,hi-sogou.com.cn
+  - DOMAIN,hi-winy.cn
+  - DOMAIN,hi-wps.com.cn
   - DOMAIN,sdd.hi1718.com
+  - DOMAIN,hi9377.com
   - DOMAIN,s1.hiapk.com
   - DOMAIN,s2.hiapk.com
   - DOMAIN,vps.hicane.com
@@ -11895,13 +11944,23 @@ payload:
   - DOMAIN,events-dra.op.hicloud.com
   - DOMAIN,events-dre.op.hicloud.com
   - DOMAIN,events-drru.op.hicloud.com
+  - DOMAIN,events.op.hicloud.com
   - DOMAIN,grs.hicloud.com
   - DOMAIN,logbak.hicloud.com
   - DOMAIN,logservice.hicloud.com
   - DOMAIN,logservice-dra.platform.hicloud.com
   - DOMAIN,logservice-dre.platform.hicloud.com
   - DOMAIN,logservice1.hicloud.com
+  - DOMAIN,sdkserver-dra.op.hicloud.com
   - DOMAIN,kmbk8.hicp.net
+  - DOMAIN,hidatabase.cn
+  - DOMAIN,higame.club
+  - DOMAIN,higame123.com
+  - DOMAIN,high-bet365.com.cn
+  - DOMAIN,high-five-casino.com
+  - DOMAIN,high-win.cn
+  - DOMAIN,highcountryhba.com
+  - DOMAIN,highfivefood.shop
   - DOMAIN,apm-ap.yun.hihonor.com
   - DOMAIN,apm-eu.yun.hihonor.com
   - DOMAIN,apm-fr.yun.hihonor.com
@@ -11914,6 +11973,9 @@ payload:
   - DOMAIN,ads-drcn.platform.hihonorcloud.com
   - DOMAIN,ads-dre.platform.hihonorcloud.com
   - DOMAIN,ads-drru.platform.hihonorcloud.com
+  - DOMAIN,honorsearch-dra.hiboard.hihonorcloud.com
+  - DOMAIN,honorsearch-drcn.hiboard.hihonorcloud.com
+  - DOMAIN,honorsearch-dre.hiboard.hihonorcloud.com
   - DOMAIN,log-dra.platform.hihonorcloud.com
   - DOMAIN,log-drcn.platform.hihonorcloud.com
   - DOMAIN,log-dre.platform.hihonorcloud.com
@@ -11924,11 +11986,34 @@ payload:
   - DOMAIN,remoteconfig-uat-drcn.platform.hihonorcloud.com
   - DOMAIN,tracking-data-drru.platform.hihonorcloud.com
   - DOMAIN,tracking-data.platform.hihonorcloud.com
+  - DOMAIN,hiido.com
+  - DOMAIN,hiltyun.com
+  - DOMAIN,himalware.cn
+  - DOMAIN,himbunkar.com
   - DOMAIN,webapi.hiplay777.cn
+  - DOMAIN,hire-qyh.com.cn
+  - DOMAIN,analytics.shop.hisense.com
   - DOMAIN,sgtm.hisense.com
+  - DOMAIN,hishabnikash.com
   - DOMAIN,statu.hishd.top
   - DOMAIN,ad-cmp.hismarttv.com
   - DOMAIN,ad-download.hismarttv.com
+  - DOMAIN,api-4know-em.hismarttv.com
+  - DOMAIN,api-bos.hismarttv.com
+  - DOMAIN,api-cloudfalcon.hismarttv.com
+  - DOMAIN,api-dynhost.hismarttv.com
+  - DOMAIN,api-gps.hismarttv.com
+  - DOMAIN,api-gps-em.hismarttv.com
+  - DOMAIN,api-gps-eu.hismarttv.com
+  - DOMAIN,api-gps-na.hismarttv.com
+  - DOMAIN,api-gps-sa.hismarttv.com
+  - DOMAIN,api-launcher-em.hismarttv.com
+  - DOMAIN,api-launcher-eu.hismarttv.com
+  - DOMAIN,api-launcher-na.hismarttv.com
+  - DOMAIN,api-launcher-sa.hismarttv.com
+  - DOMAIN,api-logsdk.hismarttv.com
+  - DOMAIN,api-vidaaasst.hismarttv.com
+  - DOMAIN,api.eu.hismarttv.com
   - DOMAIN,auth-em.hismarttv.com
   - DOMAIN,auth-eu.hismarttv.com
   - DOMAIN,auth-jp.hismarttv.com
@@ -11954,44 +12039,164 @@ payload:
   - DOMAIN,unified-ter-na.hismarttv.com
   - DOMAIN,upgrade-update.hismarttv.com
   - DOMAIN,v2-api-channel-launcher.hismarttv.com
+  - DOMAIN,histar.com
+  - DOMAIN,hitfinds.com
   - DOMAIN,stun.hitv.com
+  - DOMAIN,hivecn.cn
+  - DOMAIN,hiwin-cn.cn
+  - DOMAIN,hj-wps.com.cn
+  - DOMAIN,hj217.com
   - DOMAIN,gentian-frd.hjapi.com
   - DOMAIN,resu8.hjfile.cn
+  - DOMAIN,hjgen.cn
+  - DOMAIN,hjonline.com.cn
+  - DOMAIN,hjpqt.cn
+  - DOMAIN,hjsq6.cc
+  - DOMAIN,hjvghh.com
+  - DOMAIN,hjyqzyg.cn
+  - DOMAIN,hk-ch-google.hl.cn
+  - DOMAIN,hk-clash.com.cn
+  - DOMAIN,hk-deepl.hl.cn
+  - DOMAIN,hk-feishu.com.cn
+  - DOMAIN,hk-telegram.cn
+  - DOMAIN,hk-wending.com.cn
+  - DOMAIN,hk-wps365.com.cn
+  - DOMAIN,hk-youdao.com.cn
+  - DOMAIN,hk-zoom.com.cn
+  - DOMAIN,hk2-wps3.com.cn
+  - DOMAIN,hk603.hk
+  - DOMAIN,dfjk.hkbinbin.fun
+  - DOMAIN,hkcn-wps.com.cn
+  - DOMAIN,hkjgnkyy.cn
+  - DOMAIN,hkmc.online
+  - DOMAIN,hkqgo.help
+  - DOMAIN,hkrzq.xyz
+  - DOMAIN,hksafety.com.cn
+  - DOMAIN,hksysh.com
+  - DOMAIN,hkustgz-campustwin.com
+  - DOMAIN,hl-signal.hl.cn
+  - DOMAIN,hlcgw68.com
   - DOMAIN,plausible.personal.hlewfeer.cn
+  - DOMAIN,hlgw14.com
+  - DOMAIN,hlhsf.cn
+  - DOMAIN,hlhwsh.com
+  - DOMAIN,hlj.info
+  - DOMAIN,hljgl.hl.cn
+  - DOMAIN,hljiaolun.cn
+  - DOMAIN,hljslgy.com
+  - DOMAIN,hlkuailian.com.cn
+  - DOMAIN,hll-whatsapp.com.cn
+  - DOMAIN,hlpokerparty.com.cn
+  - DOMAIN,hls0.com
+  - DOMAIN,hls6.com
+  - DOMAIN,hlsgl.top
+  - DOMAIN,hlstlyy.com
+  - DOMAIN,hlwa01.com
+  - DOMAIN,hlwa03.com
+  - DOMAIN,hlwb12.com
+  - DOMAIN,hlwn5.com
+  - DOMAIN,hlxuan.top
+  - DOMAIN,hly.com
   - DOMAIN,ad.new.oe.hmgreat.com
+  - DOMAIN,hml8888.com
+  - DOMAIN,hmlkppk.cn
+  - DOMAIN,hmltw.com
+  - DOMAIN,hmstrr.cn
+  - DOMAIN,hmsyyey.com.cn
+  - DOMAIN,hmx520.com
+  - DOMAIN,hn3m.cn
+  - DOMAIN,hnbgood.com
+  - DOMAIN,hnchangyuan.cn
+  - DOMAIN,hnf.cn
   - DOMAIN,kn.hnfxty.cn
   - DOMAIN,yp.hnggzyjy.cn
+  - DOMAIN,hnhb123.cn
+  - DOMAIN,hnjczg.cn
+  - DOMAIN,hnjrdzkj.xyz
   - DOMAIN,m.hnkuangshan.cn
+  - DOMAIN,hnliyin.com
+  - DOMAIN,hnltcw.com
+  - DOMAIN,hnncp.com.cn
+  - DOMAIN,hnndxy.cn
   - DOMAIN,online.hnoexpo.com
+  - DOMAIN,hnol.net
   - DOMAIN,m.hnslynsbt.cn
   - DOMAIN,status.hnucm.cn
+  - DOMAIN,hnw-binance.com.cn
+  - DOMAIN,hnwpqy.com
+  - DOMAIN,hnxcsj.com
+  - DOMAIN,hnxyty.com
+  - DOMAIN,hnyouying.com
+  - DOMAIN,hnzbzl.cn
   - DOMAIN,c.hnzls8.cn
   - DOMAIN,v.hnzls8.cn
+  - DOMAIN,hnzzdy.cn
+  - DOMAIN,ho521.cn
+  - DOMAIN,hoclaixehcm.com
+  - DOMAIN,hofosoft.cn
+  - DOMAIN,hojehivusmanagement.sbs
   - DOMAIN,dh.holaworld.cn
   - DOMAIN,dr.holaworld.cn
   - DOMAIN,st.holaworld.cn
   - DOMAIN,metrics.hollisterco.cn
   - DOMAIN,smetrics.hollisterco.cn
+  - DOMAIN,hollywoodauroracasino.com
+  - DOMAIN,hollywoodaus.com
+  - DOMAIN,home.holmesian.org
+  - DOMAIN,hologramid.cn
+  - DOMAIN,holysuper.com
+  - DOMAIN,home-biwin.cn
+  - DOMAIN,home-bwin-huya.cn
+  - DOMAIN,home-bwinsport.com.cn
+  - DOMAIN,home-live-anbo.com.cn
+  - DOMAIN,home-match-hth-sports.com.cn
+  - DOMAIN,home-score-iyx-sports.com.cn
   - DOMAIN,bd1.home8080.cn
   - DOMAIN,bd2.home8080.cn
   - DOMAIN,log.homestyler.com
+  - DOMAIN,homlasalepl.shop
+  - DOMAIN,homo114514.com.cn
+  - DOMAIN,honeyqua.club
+  - DOMAIN,honghuiyu.com
+  - DOMAIN,hongjiu-wine.cn
   - DOMAIN,w88.hongkongdisneyland.com.cn
+  - DOMAIN,hongkongfixed.com
+  - DOMAIN,honglongpukepokerguanwg.com.cn
+  - DOMAIN,hongluosi.com
+  - DOMAIN,hongmengchuangke.com
+  - DOMAIN,hongmikeji.com.cn
+  - DOMAIN,hongqifuli.com
+  - DOMAIN,hongqisheng.com.cn
+  - DOMAIN,hongtong502.cn
+  - DOMAIN,hongyunmeta.com
   - DOMAIN,asia01-client-report.honkaiimpact3.com
   - DOMAIN,overseas01-client-report.honkaiimpact3.com
   - DOMAIN,usa01-client-report.honkaiimpact3.com
+  - DOMAIN,honlpvc.com
   - DOMAIN,ads.honor.com
   - DOMAIN,ads-adnet-drcn.cloud.honor.com
+  - DOMAIN,hookupbucks.com
+  - DOMAIN,hopemobi.net
+  - DOMAIN,hoplasingapore.shop
+  - DOMAIN,hornytraffic.com
   - DOMAIN,wxmini-log.hortorgames.com
+  - DOMAIN,horu.world
+  - DOMAIN,hospital.gd.cn
+  - DOMAIN,hostads.cn
+  - DOMAIN,hostgozar.com
   - DOMAIN,hydra.hostseba.com
   - DOMAIN,psbd3.hostseba.com
   - DOMAIN,psbd4.hostseba.com
   - DOMAIN,server9.hostseba.com
   - DOMAIN,sst.hostseba.com
+  - DOMAIN,hot-binance.com.cn
+  - DOMAIN,hotartaction.com
   - DOMAIN,hotcoin.com
   - DOMAIN,om.hotels.cn
   - DOMAIN,hotelwhales.com
   - DOMAIN,hotkuailian.com.cn
   - DOMAIN,hotpapai.com
+  - DOMAIN,analytics.houlang.cloud
   - DOMAIN,houlangdianshijumianfeiguankanwanzhengbangaoqing1.com.cn
   - DOMAIN,ad.house365.com
   - DOMAIN,adadmin.house365.com
@@ -12016,6 +12221,8 @@ payload:
   - DOMAIN,ad-log-upload-os.hoyoverse.com
   - DOMAIN,apm-log-upload-os.hoyoverse.com
   - DOMAIN,bh3-sdk-os-static.hoyoverse.com
+  - DOMAIN,devlog-upload-os.hoyoverse.com
+  - DOMAIN,hkrpg-log-upload-os.hoyoverse.com
   - DOMAIN,hyg-log-upload-os.hoyoverse.com
   - DOMAIN,log-upload-os.hoyoverse.com
   - DOMAIN,sdk-log-upload-os.hoyoverse.com
@@ -12029,6 +12236,7 @@ payload:
   - DOMAIN,hpkvaky.com
   - DOMAIN,hpplay.cn
   - DOMAIN,hpplay.com.cn
+  - DOMAIN,hpsbhq.com
   - DOMAIN,hpv112.com
   - DOMAIN,hq-wending.com.cn
   - DOMAIN,hq-wps.com.cn
@@ -12106,6 +12314,10 @@ payload:
   - DOMAIN,huaiyinshuxia.cn
   - DOMAIN,ad.huajiao.com
   - DOMAIN,hualinkejiao.cn
+  - DOMAIN,api-analytics.huami.com
+  - DOMAIN,api-analytics-cn.huami.com
+  - DOMAIN,api-analytics-de.huami.com
+  - DOMAIN,api-analytics-us.huami.com
   - DOMAIN,app-analytics.huami.com
   - DOMAIN,app-analytics-de.huami.com
   - DOMAIN,app-analytics-ru.huami.com
@@ -12209,6 +12421,7 @@ payload:
   - DOMAIN,humblyman.com
   - DOMAIN,e.hun3f.cn
   - DOMAIN,m.hun3f.cn
+  - DOMAIN,analytics.hunanjintai.com
   - DOMAIN,corp.hunantv.com
   - DOMAIN,log.hunantv.com
   - DOMAIN,huntsvilleohio.com
@@ -12252,8 +12465,10 @@ payload:
   - DOMAIN,huweimail.cn
   - DOMAIN,huwz.com
   - DOMAIN,ad-sdk.huxiu.com
+  - DOMAIN,api-ad-product.huxiu.com
   - DOMAIN,log-api.huxiu.com
   - DOMAIN,log-api-mn.huxiu.com
+  - DOMAIN,df.huya.com
   - DOMAIN,e-ad-monitor.huya.com
   - DOMAIN,e-stat.huya.com
   - DOMAIN,fileserverpcdn.cdn.huya.com
@@ -12356,6 +12571,7 @@ payload:
   - DOMAIN,hzqnmy.com
   - DOMAIN,hzquwei.cn
   - DOMAIN,hzrve.com
+  - DOMAIN,api.hzsanjiaomao.com
   - DOMAIN,sdk.hzsanjiaomao.com
   - DOMAIN,adashx.ut.hzshudian.com
   - DOMAIN,h-adashx.ut.hzshudian.com
@@ -12365,6 +12581,7 @@ payload:
   - DOMAIN,ad-collect.hzyoka.com
   - DOMAIN,sdk.hzzfcm.com
   - DOMAIN,hzzxxny.com
+  - DOMAIN,i-bidding.com
   - DOMAIN,i-fk.cn
   - DOMAIN,i-h-d-a.com
   - DOMAIN,i-monero.com
@@ -12410,6 +12627,7 @@ payload:
   - DOMAIN,ib00.cn
   - DOMAIN,ibdtec.cn
   - DOMAIN,ibit.cn
+  - DOMAIN,iblock.online
   - DOMAIN,iboyoo.com
   - DOMAIN,iboyotech.com
   - DOMAIN,log.ibreader.com
@@ -12465,7 +12683,6 @@ payload:
   - DOMAIN,ideeplearn.com
   - DOMAIN,identified.cn
   - DOMAIN,identityinclusion.com
-  - DOMAIN,js.idgdmgroup.com.cn
   - DOMAIN,idmchina.net
   - DOMAIN,idme.buzz
   - DOMAIN,idme.mom
@@ -12500,11 +12717,13 @@ payload:
   - DOMAIN,ieor.cn
   - DOMAIN,ietheivaicai.com
   - DOMAIN,iexpo.online
+  - DOMAIN,analytics.ifanrusercontent.com
   - DOMAIN,ifawj9hvvl.com
   - DOMAIN,ifeart.ltd
   - DOMAIN,ifeishu.com.cn
   - DOMAIN,9fum.ifeng.com
   - DOMAIN,ax.ifeng.com
+  - DOMAIN,bdmap1.ifeng.com
   - DOMAIN,err.ifengcloud.ifeng.com
   - DOMAIN,iaclick.ifeng.com
   - DOMAIN,online.3g.ifeng.com
@@ -12568,8 +12787,10 @@ payload:
   - DOMAIN,ij1kuailian.com.cn
   - DOMAIN,ij2-kuailian.com.cn
   - DOMAIN,ijinshan.com
+  - DOMAIN,api.ijunhai.com
   - DOMAIN,e.ik20nd.cn
   - DOMAIN,m.ik20nd.cn
+  - DOMAIN,a3.ikafan.com
   - DOMAIN,a4.ikafan.com
   - DOMAIN,ikivis.com
   - DOMAIN,posthog.ikuai8.com
@@ -12608,6 +12829,7 @@ payload:
   - DOMAIN,imgpop.online
   - DOMAIN,imindmap.cc
   - DOMAIN,imlb2c.com
+  - DOMAIN,api.immomo.com
   - DOMAIN,app-log-lab.immomo.com
   - DOMAIN,app-log-oversea.immomo.com
   - DOMAIN,connperf.immomo.com
@@ -12680,6 +12902,7 @@ payload:
   - DOMAIN,indoor-ayxsports.com.cn
   - DOMAIN,ineygup.cn
   - DOMAIN,infang.com
+  - DOMAIN,analytics.infility.cn
   - DOMAIN,link.infineon.cn
   - DOMAIN,infinisteps.com
   - DOMAIN,paytest.infinitegalaxy.cn
@@ -12696,6 +12919,7 @@ payload:
   - DOMAIN,umami.ikxin.com.a1.initdd.com
   - DOMAIN,trk-esa-ob-sgp-gs-trickcal.bilibiligame.net.a1.initxa.com
   - DOMAIN,app.inke.com
+  - DOMAIN,apidns.kwd.inkuai.com
   - DOMAIN,httpdns.kwd.inkuai.com
   - DOMAIN,yoda.kwd.inkuai.com
   - DOMAIN,inmobi.cn
@@ -12714,6 +12938,7 @@ payload:
   - DOMAIN,inschool.top
   - DOMAIN,insenz.com
   - DOMAIN,insidemekong.com
+  - DOMAIN,api-data-collection.insta360.cn
   - DOMAIN,sentry.insta360.com
   - DOMAIN,sentry-sg.insta360.com
   - DOMAIN,instagrame.com.cn
@@ -12750,6 +12975,7 @@ payload:
   - DOMAIN,csbase-sentry-aws-online.intsig.net
   - DOMAIN,invaluablu.com
   - DOMAIN,inveno.com
+  - DOMAIN,io-better.cn
   - DOMAIN,io-googlse.com.cn
   - DOMAIN,tz.ioioi.cn
   - DOMAIN,1j5p551644.iok.la
@@ -12770,6 +12996,7 @@ payload:
   - DOMAIN,ip0591.com
   - DOMAIN,2019.ip138.com
   - DOMAIN,ip777xxx.com
+  - DOMAIN,ad.ipadview.com
   - DOMAIN,ipanda.online
   - DOMAIN,c81.ipanocloud.com
   - DOMAIN,isgame.ipark.cn
@@ -12785,6 +13012,7 @@ payload:
   - DOMAIN,ips.com
   - DOMAIN,ipsos-onlinereport.com.cn
   - DOMAIN,iptujwgl.shop
+  - DOMAIN,api.tz.ipxr.cn
   - DOMAIN,ibd-as-api.iq.com
   - DOMAIN,iqbar.cn
   - DOMAIN,iqiak.cn
@@ -12794,6 +13022,7 @@ payload:
   - DOMAIN,gimg.iqilu.com
   - DOMAIN,statapp.iqilu.com
   - DOMAIN,act.vip.iqiyi.com
+  - DOMAIN,apisgame.iqiyi.com
   - DOMAIN,c.uaa.iqiyi.com
   - DOMAIN,cards-css.iqiyi.com
   - DOMAIN,cm.passport.iqiyi.com
@@ -12850,6 +13079,7 @@ payload:
   - DOMAIN,iscrv.com
   - DOMAIN,isfelicity.com
   - DOMAIN,ads.ishansong.com
+  - DOMAIN,api.ishen365.com
   - DOMAIN,isinwheel.shop
   - DOMAIN,isl-whatsapp.com.cn
   - DOMAIN,islamic-city.com
@@ -12871,7 +13101,6 @@ payload:
   - DOMAIN,a1.itc.cn
   - DOMAIN,itcj.cn
   - DOMAIN,itclo.store
-  - DOMAIN,itd-whatsapp.com.cn
   - DOMAIN,itdczjx.cn
   - DOMAIN,collect.iteam-dress.com
   - DOMAIN,itelco-usa.com
@@ -12921,6 +13150,7 @@ payload:
   - DOMAIN,ix-line.com.cn
   - DOMAIN,stats.ixarea.com
   - DOMAIN,ixelrsd.cn
+  - DOMAIN,api5-normal-quic-lf.ixigua.com
   - DOMAIN,search.ixigua.com
   - DOMAIN,search3-search.ixigua.com
   - DOMAIN,search5-search.ixigua.com
@@ -12936,7 +13166,6 @@ payload:
   - DOMAIN,v9-dc-ad.ixigua.com
   - DOMAIN,ixkuailian.com.cn
   - DOMAIN,ixvhwhd.cn
-  - DOMAIN,iyrwc.cn
   - DOMAIN,dev.iyuba.cn
   - DOMAIN,wan.ngx.bdy.gray.jcss.iyunxiao.com
   - DOMAIN,iz-htx.hl.cn
@@ -12982,6 +13211,7 @@ payload:
   - DOMAIN,jajx.com
   - DOMAIN,jamswkj.com
   - DOMAIN,s.jandan.com
+  - DOMAIN,a3.jandan.net
   - DOMAIN,b3.jandan.net
   - DOMAIN,dash.janyos.top
   - DOMAIN,japancaraccess.com
@@ -12990,6 +13220,7 @@ payload:
   - DOMAIN,qms.jasolar.com
   - DOMAIN,jasu8.com
   - DOMAIN,jatldn.cn
+  - DOMAIN,home.jatxh.cn
   - DOMAIN,status.jay6.tech
   - DOMAIN,jb-kuailian.com.cn
   - DOMAIN,icws.jb51.net
@@ -13044,9 +13275,6 @@ payload:
   - DOMAIN,img-x.jd.com
   - DOMAIN,janapi.jd.com
   - DOMAIN,jcm.jd.com
-  - DOMAIN,jpushjd.m.jd.com
-  - DOMAIN,jrad.jd.com
-  - DOMAIN,jrclick.jd.com
   - DOMAIN,jzt.jd.com
   - DOMAIN,kepler.jd.com
   - DOMAIN,log.jd.com
@@ -13119,6 +13347,7 @@ payload:
   - DOMAIN,jiadingtaiheng.com
   - DOMAIN,jiaixin.com
   - DOMAIN,jialeague.hl.cn
+  - DOMAIN,api.jialiangad.com
   - DOMAIN,jiamianqishiyouxi.com.cn
   - DOMAIN,jianding.org.cn
   - DOMAIN,jiangqing.xyz
@@ -13154,6 +13383,7 @@ payload:
   - DOMAIN,jieliyinshua.cn
   - DOMAIN,ad.jiemian.com
   - DOMAIN,jiequan.net
+  - DOMAIN,api.jietuhb.com
   - DOMAIN,jieyiwangke.com
   - DOMAIN,jiezhixinjituan.com
   - DOMAIN,jiezoiq.cn
@@ -13254,6 +13484,7 @@ payload:
   - DOMAIN,jisuanqishengpingf.org.cn
   - DOMAIN,jisuanqishengpingfuwanfa.com.cn
   - DOMAIN,jitaikeji.cn
+  - DOMAIN,jitaserver.com
   - DOMAIN,jiubanlv.com
   - DOMAIN,jiudianxing.cn
   - DOMAIN,jiuding-group.com
@@ -13366,6 +13597,7 @@ payload:
   - DOMAIN,job0916.cn
   - DOMAIN,jobduo.cn
   - DOMAIN,bd3.jobui.com
+  - DOMAIN,hiorange1.jobui.com
   - DOMAIN,yqg.jobui.com
   - DOMAIN,joecoon.com
   - DOMAIN,joeknowsgayporn.com
@@ -13397,150 +13629,40 @@ payload:
   - DOMAIN,jojobet-troffical.icu
   - DOMAIN,jojobet1320.icu
   - DOMAIN,jojobet1321.icu
-  - DOMAIN,jojobet8240.icu
-  - DOMAIN,jojobet8255.icu
-  - DOMAIN,jojobet8295.icu
-  - DOMAIN,jojobet8450.icu
-  - DOMAIN,joker77.bet
-  - DOMAIN,joker77.club
-  - DOMAIN,joker77.shop
-  - DOMAIN,joker77.xyz
-  - DOMAIN,joker777.app
-  - DOMAIN,joker777.games
-  - DOMAIN,jokerbet-tr-resmi-gir.icu
-  - DOMAIN,joliethai.com
-  - DOMAIN,jollyspring.com
   - DOMAIN,gdownpack.jomodns.com
   - DOMAIN,email-ap.joneslanglasalle.com.cn
-  - DOMAIN,jonesroadbeautyrebate.com
   - DOMAIN,ad.jooancloud.com
   - DOMAIN,telemetry.api.joox.com
-  - DOMAIN,jooytec.com
-  - DOMAIN,jotoglobal.com
-  - DOMAIN,joy-bet365.com.cn
   - DOMAIN,ab-sg-imp.joy-bid.com
   - DOMAIN,sentry.joybest.com.cn
   - DOMAIN,cactus.joybuy.com
   - DOMAIN,clk-m.joybuy.com
   - DOMAIN,h5log.joybuy.com
-  - DOMAIN,joyfartech.com
-  - DOMAIN,joygift.hk
-  - DOMAIN,joyjili.link
-  - DOMAIN,joyjili.top
-  - DOMAIN,joyjili.win
-  - DOMAIN,joyloveapparel.com
-  - DOMAIN,jp-dingtallk.com.cn
-  - DOMAIN,jp-feishu.com.cn
-  - DOMAIN,jp-google.hl.cn
-  - DOMAIN,jp-htx.hl.cn
   - DOMAIN,admin.jp-nasdaq.com
-  - DOMAIN,jp-quark.com.cn
-  - DOMAIN,jp-todesk.com.cn
-  - DOMAIN,jp-zoom.com.cn
-  - DOMAIN,jpcn-wps.com.cn
-  - DOMAIN,jpg2.cn
-  - DOMAIN,jpmorganpayments.cn
-  - DOMAIN,jpush.cn
-  - DOMAIN,jpush.io
-  - DOMAIN,jpushoa.com
-  - DOMAIN,jpwq.cn
-  - DOMAIN,jq-kuailian.com.cn
-  - DOMAIN,jqkbet.bet
-  - DOMAIN,jqkweb.bet
-  - DOMAIN,jqor-9betsports.com.cn
-  - DOMAIN,jrcapital.cn
-  - DOMAIN,jrds.net.cn
   - DOMAIN,ad.ah.jrgphq.cn
-  - DOMAIN,jriczu.com
-  - DOMAIN,jrs-huya.hl.cn
-  - DOMAIN,jrsdidiaokanmianfeigaoqingzhibo11.com.cn
-  - DOMAIN,jrubmm.com
-  - DOMAIN,js-hiwin.com
-  - DOMAIN,js-lydz.com
   - DOMAIN,aix-server.jsaix.cn
   - DOMAIN,ad.jschina.com.cn
-  - DOMAIN,jscxkf.net
-  - DOMAIN,jsebmcv.cn
-  - DOMAIN,jsfxds.com
   - DOMAIN,m.jsgcgg.com
-  - DOMAIN,jsgytg.com
-  - DOMAIN,jshbbs.cn
-  - DOMAIN,jshjgs.com
-  - DOMAIN,jsing.net
-  - DOMAIN,jsjgd.cn
-  - DOMAIN,jskuailian.com.cn
-  - DOMAIN,jsllq.com.cn
-  - DOMAIN,jslogo.cn
-  - DOMAIN,jsmttpoker.cn
-  - DOMAIN,jsmxkj.com
-  - DOMAIN,jspcdn.cn
   - DOMAIN,countly.jspp.com
-  - DOMAIN,jspqx.cn
   - DOMAIN,fpb1.jsq886.com
-  - DOMAIN,jsqkuailian.com.cn
-  - DOMAIN,jsrdy.cn
   - DOMAIN,gs.jsscxx.com
-  - DOMAIN,jst.hair
-  - DOMAIN,jst.skin
-  - DOMAIN,jstudio.cn
-  - DOMAIN,jsuanqishengpingfurangqiushengpingfuhunhe.com.cn
-  - DOMAIN,jswps.com.cn
-  - DOMAIN,jsxdnm.com
-  - DOMAIN,jsxqhr.com
-  - DOMAIN,jsxwkj.com
   - DOMAIN,dm.jsyst.cn
-  - DOMAIN,jszctech.com
-  - DOMAIN,jszhijunh.com
-  - DOMAIN,jszl-rolls.com
-  - DOMAIN,jt2x.com
   - DOMAIN,app-analytics.jtexpress.com.cn
   - DOMAIN,log.jtexpress.com.cn
   - DOMAIN,sentry.jtexpress.com.cn
-  - DOMAIN,jtj-iqiyi.com.cn
-  - DOMAIN,jtj-qq.com.cn
   - DOMAIN,lm10111.jtrincc.cn
-  - DOMAIN,jtttty.com
-  - DOMAIN,jtzt.net
-  - DOMAIN,ju8811.com
-  - DOMAIN,ju8856.com
-  - DOMAIN,juairiahkarim.cn
-  - DOMAIN,juandou.com
-  - DOMAIN,jubaoke.cn
-  - DOMAIN,jubaoonline.com.cn
-  - DOMAIN,judhw.com
-  - DOMAIN,judi2u.asia
-  - DOMAIN,judijudi365.live
-  - DOMAIN,judithweiner.com
-  - DOMAIN,jue188.com
-  - DOMAIN,jue88.com
-  - DOMAIN,juejinnba.com
-  - DOMAIN,juejinzb.cn
-  - DOMAIN,jufqydv.cn
-  - DOMAIN,jugao.com
   - DOMAIN,m.juhuasuanguanwang.cn
   - DOMAIN,n.juhuasuanguanwang.cn
-  - DOMAIN,juhuisuan.com
-  - DOMAIN,juicybigass.com
-  - DOMAIN,jukuailian.hl.cn
-  - DOMAIN,juliasbookbag.com
-  - DOMAIN,juliuscasino77.com
+  - DOMAIN,analytics.julebu.co
   - DOMAIN,c.jumorecn.com.cn
   - DOMAIN,v.jumorecn.com.cn
-  - DOMAIN,junfull.com
-  - DOMAIN,juniperme.club
-  - DOMAIN,junkunderjeans.com
-  - DOMAIN,junmaomoban.com
-  - DOMAIN,junnwei.com
-  - DOMAIN,junshi8181.com
-  - DOMAIN,junshizhanlue.com
-  - DOMAIN,junsie.cn
-  - DOMAIN,juntucm.top
   - DOMAIN,css.juqingba.cn
   - DOMAIN,wuliao.juqingba.cn
   - DOMAIN,juqishan.com.cn
   - DOMAIN,jusha.com
   - DOMAIN,1.jushtong.com
   - DOMAIN,just-wendingyule.com.cn
+  - DOMAIN,watchmovies.just4umedia.com
   - DOMAIN,justdotrip.com
   - DOMAIN,justnowmn.com
   - DOMAIN,juuhe.com
@@ -13596,6 +13718,7 @@ payload:
   - DOMAIN,jzctmy.com
   - DOMAIN,jzdwl4.cn
   - DOMAIN,jzfanyi.com.cn
+  - DOMAIN,jzhl17.cn
   - DOMAIN,jzq9pzcz8b.world
   - DOMAIN,jzyq-9betsports.com.cn
   - DOMAIN,jzzl.com
@@ -13621,7 +13744,9 @@ payload:
   - DOMAIN,k55bet.com
   - DOMAIN,k69wes8q8.com
   - DOMAIN,k6bet7.com
+  - DOMAIN,k79.poker
   - DOMAIN,k8.com
+  - DOMAIN,k8v10.com
   - DOMAIN,k8velr77p.com
   - DOMAIN,k986.com
   - DOMAIN,k99.cc
@@ -13657,7 +13782,6 @@ payload:
   - DOMAIN,short-video.kakamobi.cn
   - DOMAIN,smart-789.kakamobi.cn
   - DOMAIN,kaktus-24.vip
-  - DOMAIN,js.kalvinbg.cn
   - DOMAIN,monitor.kamisamak.com
   - DOMAIN,kandel.cn
   - DOMAIN,mjj.kaneki.cn
@@ -13806,7 +13930,6 @@ payload:
   - DOMAIN,kgmoi.life
   - DOMAIN,kgmuenew.top
   - DOMAIN,kgmuioeiucoe.top
-  - DOMAIN,kgn-gae.qpon
   - DOMAIN,kgnecs.top
   - DOMAIN,kgnest.qpon
   - DOMAIN,kgnuios.top
@@ -13905,7 +14028,6 @@ payload:
   - DOMAIN,kmhuie.rest
   - DOMAIN,kminerl.life
   - DOMAIN,kmj-google.com.cn
-  - DOMAIN,mydpd.kmlfr.top
   - DOMAIN,kmpxq.cn
   - DOMAIN,kmras.com
   - DOMAIN,kmwqa.cn
@@ -13975,7 +14097,6 @@ payload:
   - DOMAIN,kr-google.hl.cn
   - DOMAIN,kr-wps.com.cn
   - DOMAIN,kresetx.click
-  - DOMAIN,krionificatronikal.com
   - DOMAIN,gemini-balance.krismile.vip
   - DOMAIN,krk-telegram.com.cn
   - DOMAIN,kroc.cn
@@ -13987,6 +14108,8 @@ payload:
   - DOMAIN,ks.cn
   - DOMAIN,ks718.vip
   - DOMAIN,ks905.com
+  - DOMAIN,api3.ksapisrv.com
+  - DOMAIN,apihb6.ksapisrv.com
   - DOMAIN,gdfp.ksapisrv.com
   - DOMAIN,live.ksapisrv.com
   - DOMAIN,live-redpackrain.ksapisrv.com
@@ -14012,6 +14135,7 @@ payload:
   - DOMAIN,richmanrules.ksedt.com
   - DOMAIN,odoo.kseibitools.com
   - DOMAIN,ksfoiie9io0ewtgjdfu48jfrffsjf8.com
+  - DOMAIN,andmlb.kshwtj.com
   - DOMAIN,ksiargentina.com
   - DOMAIN,ksks-youdao.com.cn
   - DOMAIN,w1.kskwai.com
@@ -14019,7 +14143,6 @@ payload:
   - DOMAIN,pgapi.ksmobile.com
   - DOMAIN,ups.ksmobile.net
   - DOMAIN,ws.ksmobile.net
-  - DOMAIN,jp-dw-collect.ksord.com
   - DOMAIN,us-dw-collect.ksord.com
   - DOMAIN,counter.ksosoft.com
   - DOMAIN,dw-collect.ksosoft.com
@@ -14030,6 +14153,7 @@ payload:
   - DOMAIN,ksshunheng.com
   - DOMAIN,kstore.space
   - DOMAIN,kstore.vip
+  - DOMAIN,api.kingdata.ksyun.com
   - DOMAIN,hdns.ksyun.com
   - DOMAIN,ssp.kss.ksyun.com
   - DOMAIN,store.log.ksyun.com
@@ -14083,6 +14207,7 @@ payload:
   - DOMAIN,kuaifase-me.cn
   - DOMAIN,rd.kuaigames.com
   - DOMAIN,log.kuaigeng.com
+  - DOMAIN,apkbox.kuaijigu.com
   - DOMAIN,kuail-ian.hl.cn
   - DOMAIN,kuaili-an.hl.cn
   - DOMAIN,kuailian-123.com.cn
@@ -14325,7 +14450,6 @@ payload:
   - DOMAIN,fanxing.kugou.com
   - DOMAIN,gatecollect.kugou.com
   - DOMAIN,install.kugou.com
-  - DOMAIN,jswebcollects.kugou.com
   - DOMAIN,kgipadstat.kugou.com
   - DOMAIN,kgipadstatbak.kugou.com
   - DOMAIN,kgmobilestat.kugou.com
@@ -14380,6 +14504,7 @@ payload:
   - DOMAIN,ss.wfpay.xyz.w.kunlunpi.com
   - DOMAIN,ssjcw.com.w.kunlunpi.com
   - DOMAIN,wxblockchain.cn.w.kunlunpi.com
+  - DOMAIN,api.kunshop.cn
   - DOMAIN,kuojiatc.com
   - DOMAIN,kupitraf.com
   - DOMAIN,m.kuptmf.cn
@@ -14426,6 +14551,7 @@ payload:
   - DOMAIN,kvxc7buwv3.com
   - DOMAIN,p66-ad.adkwai.com.v1.kwaiselfcdn.com
   - DOMAIN,v66-ad.ndcjl.com.v1.kwaiselfcdn.com
+  - DOMAIN,api.kwaizt.com
   - DOMAIN,open.kwaizt.com
   - DOMAIN,kwalai.com
   - DOMAIN,kwfkp.com
@@ -14438,6 +14564,7 @@ payload:
   - DOMAIN,kxjszd.org
   - DOMAIN,ky29.cn
   - DOMAIN,ky595images.com
+  - DOMAIN,kyat01.casino
   - DOMAIN,kychq.cn
   - DOMAIN,kyclaw.cn
   - DOMAIN,kyhosin.com
@@ -14460,6 +14587,7 @@ payload:
   - DOMAIN,l-kuailian.hl.cn
   - DOMAIN,l-line.com.cn
   - DOMAIN,l-ou-whatsapp.com.cn
+  - DOMAIN,l-win.cn
   - DOMAIN,l-win.top
   - DOMAIN,l-za-whatsapp.com.cn
   - DOMAIN,l178.info
@@ -14519,6 +14647,9 @@ payload:
   - DOMAIN,landingbj.com.cn
   - DOMAIN,landingyin.com
   - DOMAIN,landscapek.com
+  - DOMAIN,analytics.landui.com
+  - DOMAIN,lanfw.com
+  - DOMAIN,analytics.langboat.com
   - DOMAIN,langchen.cn
   - DOMAIN,langeving.com
   - DOMAIN,language-game-center.cn
@@ -14603,6 +14734,7 @@ payload:
   - DOMAIN,lddengine.com
   - DOMAIN,ldhy.click
   - DOMAIN,adabdapi.ldmnq.com
+  - DOMAIN,apien.ldmnq.com
   - DOMAIN,ldcdn.ldmnq.com
   - DOMAIN,mnqlog.ldmnq.com
   - DOMAIN,storeen.ldmnq.com
@@ -14672,6 +14804,7 @@ payload:
   - DOMAIN,leleo.cn
   - DOMAIN,ad.lelongpp.com
   - DOMAIN,lemogames.com
+  - DOMAIN,analyze.lemurbrowser.com
   - DOMAIN,lengqianbaoappxiazai.com.cn
   - DOMAIN,m.lengyamei.cn
   - DOMAIN,lengzirui.com
@@ -14725,6 +14858,8 @@ payload:
   - DOMAIN,letsvvpn.com
   - DOMAIN,letsvvpn.hl.cn
   - DOMAIN,g3.letv.cn
+  - DOMAIN,api.hdtv.letv.com
+  - DOMAIN,api.platform.letv.com
   - DOMAIN,apple.www.letv.com
   - DOMAIN,ark.letv.com
   - DOMAIN,c.webp2p.letv.com
@@ -14766,6 +14901,7 @@ payload:
   - DOMAIN,li-wending.com.cn
   - DOMAIN,li7.net
   - DOMAIN,cache-overlay.li7g.com
+  - DOMAIN,liadano.com.cn
   - DOMAIN,engine.liandaomobi.com
   - DOMAIN,liang.world
   - DOMAIN,liangchenhaojngzhijhedianshijumianfeiguankan.com.cn
@@ -14804,8 +14940,11 @@ payload:
   - DOMAIN,nezha.lihansir.com
   - DOMAIN,lihunhoutajngyliaoshijemianfeiyuedu.com.cn
   - DOMAIN,lijaa.com
+  - DOMAIN,like22.poker
   - DOMAIN,like555.com
+  - DOMAIN,analytics.likefont.com
   - DOMAIN,likejay.cn
+  - DOMAIN,limanbet-resmi-adresler.icu
   - DOMAIN,limehouse.limebox.top
   - DOMAIN,limkokwing-edu.cn
   - DOMAIN,limobai.com
@@ -14951,7 +15090,6 @@ payload:
   - DOMAIN,status.lixda.top
   - DOMAIN,tz.lixda.top
   - DOMAIN,lixi.pro
-  - DOMAIN,liyang123456.com
   - DOMAIN,liyelaowu.cn
   - DOMAIN,mkadsearch.lizhifm.com
   - DOMAIN,lj-sogou.com.cn
@@ -14966,6 +15104,7 @@ payload:
   - DOMAIN,lk-google.hl.cn
   - DOMAIN,lk88.co
   - DOMAIN,lk88.org
+  - DOMAIN,analytics.lkarrie.com
   - DOMAIN,lkde-wending.com.cn
   - DOMAIN,lkjrc.cn
   - DOMAIN,lkme.cc
@@ -15043,6 +15182,9 @@ payload:
   - DOMAIN,longfengzb.com
   - DOMAIN,longxinfa.com
   - DOMAIN,longzuxiaoshuomianfeiyuedu.com.cn
+  - DOMAIN,host.looha.top
+  - DOMAIN,api-all-monitor.lookatthesky.cn
+  - DOMAIN,analytics.lookchem.com
   - DOMAIN,sgtm.lookfantastic.cn
   - DOMAIN,looyu.com
   - DOMAIN,lordking.net
@@ -15107,6 +15249,7 @@ payload:
   - DOMAIN,ltjtjx.cn
   - DOMAIN,ltv-whatsapp.com.cn
   - DOMAIN,affair.ltwxnpjrk.cc
+  - DOMAIN,anxiety.ltwxnpjrk.cc
   - DOMAIN,luanlun43.top
   - DOMAIN,luanlun48.top
   - DOMAIN,lubetech-dsp.com
@@ -15128,14 +15271,12 @@ payload:
   - DOMAIN,metrics.lucrin.cn
   - DOMAIN,ludashi.com
   - DOMAIN,ludingxingyuan.com.cn
-  - DOMAIN,luf01.vip
   - DOMAIN,lulingju.com
   - DOMAIN,lulumao.com.cn
   - DOMAIN,luluxiong.com
   - DOMAIN,luluyingyuandianshijumianfeiguankanzuixinzhangje.com.cn
   - DOMAIN,lumeo.cn
   - DOMAIN,monitor.lumora.cn
-  - DOMAIN,lun04.vip
   - DOMAIN,luobin.cn
   - DOMAIN,logs.luojilab.com
   - DOMAIN,luokeseals.com
@@ -15203,6 +15344,7 @@ payload:
   - DOMAIN,lxyl803.com
   - DOMAIN,lxyl980.com
   - DOMAIN,ly.mk
+  - DOMAIN,analytics.ly200.com
   - DOMAIN,lycjsix.cn
   - DOMAIN,lydownload.net
   - DOMAIN,lydt.cc
@@ -15265,6 +15407,7 @@ payload:
   - DOMAIN,m43ocq1uoj.com
   - DOMAIN,m5555.vip
   - DOMAIN,p.m5bn.com
+  - DOMAIN,analytics.m5stack.com
   - DOMAIN,m6w3d1.vip
   - DOMAIN,m85853.com.cn
   - DOMAIN,cuk.m88mz.cn
@@ -15389,7 +15532,6 @@ payload:
   - DOMAIN,marshaclub.com
   - DOMAIN,martin98.com
   - DOMAIN,martin98.top
-  - DOMAIN,martinaveyard.com
   - DOMAIN,marveousarise.com
   - DOMAIN,maryhelverson.com
   - DOMAIN,marykaytrading.com.cn
@@ -15397,6 +15539,7 @@ payload:
   - DOMAIN,masbene.com
   - DOMAIN,mashangyoushu.cn
   - DOMAIN,masrm.cn
+  - DOMAIN,master112.casino
   - DOMAIN,masterlaser.cn
   - DOMAIN,matbet1005.cam
   - DOMAIN,matbet9435.icu
@@ -15408,6 +15551,7 @@ payload:
   - DOMAIN,matbet9710.icu
   - DOMAIN,matbet9740.icu
   - DOMAIN,matbet999.icu
+  - DOMAIN,matbetgiris-01.cam
   - DOMAIN,matchday-live-kaiyun.com.cn
   - DOMAIN,matchjia.cn
   - DOMAIN,math4teens.com
@@ -15415,6 +15559,7 @@ payload:
   - DOMAIN,mathtype.cn
   - DOMAIN,metrics.mathworks.cn
   - DOMAIN,smetrics.mathworks.cn
+  - DOMAIN,analytics.matpool.com
   - DOMAIN,matrika.cn
   - DOMAIN,matrix-celebs.com
   - DOMAIN,mavibet-hizli-tr-giris.icu
@@ -15445,12 +15590,10 @@ payload:
   - DOMAIN,mbrp.cn
   - DOMAIN,mbtfcu.com
   - DOMAIN,mc017.com
-  - DOMAIN,2697v22.mc5173.cn
   - DOMAIN,tracking.mcdonalds.com.cn
   - DOMAIN,mcdoon.com
   - DOMAIN,mcgonline.com.cn
   - DOMAIN,mckuailian.com.cn
-  - DOMAIN,mcmarykom.com
   - DOMAIN,mcnhywc.cn
   - DOMAIN,bossrem.mcpaldo.com
   - DOMAIN,mcrkids.shop
@@ -15523,6 +15666,7 @@ payload:
   - DOMAIN,meishupeixun.cn
   - DOMAIN,sentry.meitu-int.com
   - DOMAIN,ads.meitu.com
+  - DOMAIN,api.data.meitu.com
   - DOMAIN,corp.meitu.com
   - DOMAIN,gg.meitu.com
   - DOMAIN,message.meitu.com
@@ -15537,6 +15681,7 @@ payload:
   - DOMAIN,impdsp.meituan.com
   - DOMAIN,mads.meituan.com
   - DOMAIN,report.meituan.com
+  - DOMAIN,analytics.meituan.net
   - DOMAIN,data-sdk-uuid-log.d.meituan.net
   - DOMAIN,dreport.meituan.net
   - DOMAIN,meituan.xn--io0a7i
@@ -15562,11 +15707,14 @@ payload:
   - DOMAIN,meitustat.com
   - DOMAIN,meixinmenye.com
   - DOMAIN,meiyitai.com
+  - DOMAIN,api-game.meizu.com
+  - DOMAIN,api-push.meizu.com
   - DOMAIN,cal.meizu.com
   - DOMAIN,ebook.meizu.com
   - DOMAIN,ebook.res.meizu.com
   - DOMAIN,game-res.meizu.com
   - DOMAIN,game.res.meizu.com
+  - DOMAIN,hotapps-res.in.meizu.com
   - DOMAIN,infocenter.meizu.com
   - DOMAIN,norma-external-collect.meizu.com
   - DOMAIN,openapi-news.meizu.com
@@ -15615,6 +15763,7 @@ payload:
   - DOMAIN,metaversemolecule.com
   - DOMAIN,metaword.cn
   - DOMAIN,meto.cc
+  - DOMAIN,analytics.metro.cn
   - DOMAIN,metro.hl.cn
   - DOMAIN,mexicopuntosf.top
   - DOMAIN,meyerlight.com
@@ -15659,6 +15808,7 @@ payload:
   - DOMAIN,a.hl.mi.com
   - DOMAIN,ad.mi.com
   - DOMAIN,adx.tv.mi.com
+  - DOMAIN,api.jr.mi.com
   - DOMAIN,at.tv.global.mi.com
   - DOMAIN,au.tv.global.mi.com
   - DOMAIN,be.tv.global.mi.com
@@ -15677,6 +15827,7 @@ payload:
   - DOMAIN,gb.tv.global.mi.com
   - DOMAIN,gr.tv.global.mi.com
   - DOMAIN,h5.tv.mi.com
+  - DOMAIN,hk.tv.global.mi.com
   - DOMAIN,hr.tv.global.mi.com
   - DOMAIN,hu.tv.global.mi.com
   - DOMAIN,id.tv.global.mi.com
@@ -15743,6 +15894,7 @@ payload:
   - DOMAIN,midea.hl.cn
   - DOMAIN,midiwo.com
   - DOMAIN,midos.cn
+  - DOMAIN,apiwz.midukanshu.com
   - DOMAIN,miduoke.net
   - DOMAIN,midway.run
   - DOMAIN,miempaque.com
@@ -15769,8 +15921,10 @@ payload:
   - DOMAIN,apm-log-upload.mihoyo.com
   - DOMAIN,apm-log-upload-v6.mihoyo.com
   - DOMAIN,data-abtest-api.mihoyo.com
+  - DOMAIN,devlog-upload.mihoyo.com
   - DOMAIN,h5collector.mihoyo.com
   - DOMAIN,h5log-api-dualstack.mihoyo.com
+  - DOMAIN,hkrpg-log-upload.mihoyo.com
   - DOMAIN,log-upload.mihoyo.com
   - DOMAIN,log-upload-eur.mihoyo.com
   - DOMAIN,log-upload-os.mihoyo.com
@@ -15788,9 +15942,11 @@ payload:
   - DOMAIN,milan-live.com.cn
   - DOMAIN,mildly-kaiyunsports.com.cn
   - DOMAIN,mileenergy.xyz
+  - DOMAIN,api.mileinfo.cc
   - DOMAIN,log.mileinfo.cc
   - DOMAIN,us1-bwh.milktea.info
   - DOMAIN,millenniumstar.com.cn
+  - DOMAIN,million-gold-casino.icu
   - DOMAIN,millions-casino.com
   - DOMAIN,miltonroy.com.cn
   - DOMAIN,mimeihui.com
@@ -15816,7 +15972,6 @@ payload:
   - DOMAIN,wm.mipcdn.com
   - DOMAIN,fzcpapi.miplayu.com
   - DOMAIN,mipuntodecanje.click
-  - DOMAIN,misaldodepuntos.click
   - DOMAIN,misbp.org
   - DOMAIN,misplancgitas.com
   - DOMAIN,missdh.asia
@@ -15833,6 +15988,24 @@ payload:
   - DOMAIN,adv.l7.34.sec.miui.com
   - DOMAIN,adv.sec.miui.com
   - DOMAIN,adv.sec.intl.miui.com
+  - DOMAIN,api-rec.stellar.intl.miui.com
+  - DOMAIN,api.accelerator.intl.miui.com
+  - DOMAIN,api.aurogon.intl.miui.com
+  - DOMAIN,api.bbs.miui.com
+  - DOMAIN,api.brs.intl.miui.com
+  - DOMAIN,api.calendar.intl.miui.com
+  - DOMAIN,api.collect.data.intl.miui.com
+  - DOMAIN,api.competition.intl.miui.com
+  - DOMAIN,api.content.intl.miui.com
+  - DOMAIN,api.gallery.intl.miui.com
+  - DOMAIN,api.game.intl.miui.com
+  - DOMAIN,api.launcher.intl.miui.com
+  - DOMAIN,api.mintbrs.intl.miui.com
+  - DOMAIN,api.muc.intl.miui.com
+  - DOMAIN,api.newsfeed.intl.miui.com
+  - DOMAIN,api.sec.intl.miui.com
+  - DOMAIN,api.setting.intl.miui.com
+  - DOMAIN,api.sms.intl.miui.com
   - DOMAIN,app.miui.com
   - DOMAIN,app.greengurad.sec.miui.com
   - DOMAIN,auth.be.sec.miui.com
@@ -15857,6 +16030,8 @@ payload:
   - DOMAIN,geofence.sys.miui.com
   - DOMAIN,gtglobal.intl.miui.com
   - DOMAIN,hd.browser.miui.com
+  - DOMAIN,hot.browser.miui.com
+  - DOMAIN,hot.browser.intl.miui.com
   - DOMAIN,httpdns.browser.miui.com
   - DOMAIN,hybrid.miui.com
   - DOMAIN,in-protect-dev.sec.intl.miui.com
@@ -15924,17 +16099,22 @@ payload:
   - DOMAIN,mlhwg.cn
   - DOMAIN,mlinkj.cn
   - DOMAIN,mlinkjg.cn
+  - DOMAIN,api.mlinks.co
   - DOMAIN,mlkbjce.com
   - DOMAIN,mlmcelt.com
   - DOMAIN,mlogin.cn
   - DOMAIN,mlp-kuailian.com.cn
+  - DOMAIN,mm555.poker
   - DOMAIN,mm777.com
+  - DOMAIN,mm789.poker
   - DOMAIN,da.mmarket.com
   - DOMAIN,i.mmcdn.cn
   - DOMAIN,mmconsulting.cn
   - DOMAIN,mmda.com
   - DOMAIN,mmftdt.com
   - DOMAIN,mmfw315.com
+  - DOMAIN,mmk07.poker
+  - DOMAIN,mmk44.poker
   - DOMAIN,mmkkiivv.com
   - DOMAIN,dash.mmm.fan
   - DOMAIN,mmmmgame7.com
@@ -15964,6 +16144,7 @@ payload:
   - DOMAIN,mo-sougou.com.cn
   - DOMAIN,mob.com
   - DOMAIN,mobbt.com
+  - DOMAIN,api.mobcells.com
   - DOMAIN,mobgi.com
   - DOMAIN,mobid.cn
   - DOMAIN,mobile-bwin.cn
@@ -16055,6 +16236,7 @@ payload:
   - DOMAIN,morphocoin.vip
   - DOMAIN,morphocoin.xin
   - DOMAIN,morphocoo.one
+  - DOMAIN,mostbet-aid4.cfd
   - DOMAIN,mostbet-bke95.sbs
   - DOMAIN,motoronline.com.cn
   - DOMAIN,motovi.com
@@ -16203,6 +16385,7 @@ payload:
   - DOMAIN,hwads-t.api.my7v.com
   - DOMAIN,isms-o.api.my7v.com
   - DOMAIN,testads.api.my7v.com
+  - DOMAIN,apiyd.my91app.com
   - DOMAIN,mya2pg8cdg.com
   - DOMAIN,myaade-cars.vip
   - DOMAIN,myaccount-aade.vip
@@ -16236,6 +16419,7 @@ payload:
   - DOMAIN,myhermes.cn
   - DOMAIN,myhome24outlet.shop
   - DOMAIN,ceshi127722.obs.cn-north-4.myhuaweicloud.com
+  - DOMAIN,hmdev.obs.cn-east-2.myhuaweicloud.com
   - DOMAIN,nsp-logservice-hiview-p05-dra.obs.ap-southeast-3.myhuaweicloud.com
   - DOMAIN,nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com
   - DOMAIN,nsp-logservice-hiview-p07-dra.obs.ap-southeast-3.myhuaweicloud.com
@@ -16280,6 +16464,7 @@ payload:
   - DOMAIN,f3i5-0g49bgn-3h95-1324992141.cos.ap-jakarta.myqcloud.com
   - DOMAIN,fa-1464303226.cos.ap-guangzhou.myqcloud.com
   - DOMAIN,ggtp-1255424916.cos.ap-chengdu.myqcloud.com
+  - DOMAIN,hll912-1484535448.cos.ap-hongkong.myqcloud.com
   - DOMAIN,iubs-idea-1258344701.cos-website.ap-tianjin-dev.myqcloud.com
   - DOMAIN,j-0-09g-9bh-h-ggf-1324992141.cos.ap-bangkok.myqcloud.com
   - DOMAIN,lai-1451610695.cos.ap-guangzhou.myqcloud.com
@@ -16312,6 +16497,7 @@ payload:
   - DOMAIN,datarangers-event.myrightone.com
   - DOMAIN,mysecrettop.com
   - DOMAIN,mysepostnordsvc.my.id
+  - DOMAIN,analytics.myshoptago.com
   - DOMAIN,myslayers.cn
   - DOMAIN,mysoci.al
   - DOMAIN,tz.mysticface.top
@@ -16339,6 +16525,7 @@ payload:
   - DOMAIN,n-ua-whatsapp.com.cn
   - DOMAIN,n1-binance.com.cn
   - DOMAIN,n1m.top
+  - DOMAIN,n269yth.com
   - DOMAIN,n26mc.cn
   - DOMAIN,n4d3ev3m1.com
   - DOMAIN,n5318.com
@@ -16359,6 +16546,7 @@ payload:
   - DOMAIN,nacextr.com
   - DOMAIN,nacexx.xyz
   - DOMAIN,m.nadoo.net
+  - DOMAIN,api.oneyuan.nagezan.net
   - DOMAIN,static.live.nagezan.net
   - DOMAIN,yiyuan.nagezan.net
   - DOMAIN,ytapi1.nagezan.net
@@ -16455,7 +16643,6 @@ payload:
   - DOMAIN,nenzhao.cn
   - DOMAIN,ad.neoimaging.cn
   - DOMAIN,clientconfig.neoimaging.cn
-  - DOMAIN,jump.neoimaging.cn
   - DOMAIN,recommend.neoimaging.cn
   - DOMAIN,neoleap.site
   - DOMAIN,neolux.club
@@ -16471,6 +16658,8 @@ payload:
   - DOMAIN,ad-tj-gorgon.ntes53.netease.com
   - DOMAIN,ad.bn.netease.com
   - DOMAIN,advert.lx.netease.com
+  - DOMAIN,analytics.hz.netease.com
+  - DOMAIN,analytics.mpay.netease.com
   - DOMAIN,da.netease.com
   - DOMAIN,hsvodcdn.cc.netease.com
   - DOMAIN,httpdns-sdk.n.netease.com
@@ -16486,7 +16675,6 @@ payload:
   - DOMAIN,statis.push.netease.com
   - DOMAIN,vmonitor.ws.netease.com
   - DOMAIN,yt-adv.bn.netease.com
-  - DOMAIN,netflixapp.com.cn
   - DOMAIN,netflixzuixindianying555zaixianguankan.com.cn
   - DOMAIN,netplosion.com
   - DOMAIN,netuyc.qpon
@@ -16552,6 +16740,7 @@ payload:
   - DOMAIN,nightfall.icu
   - DOMAIN,sentry.niimbot.com
   - DOMAIN,status.niina.top
+  - DOMAIN,analytics.nike.com.cn
   - DOMAIN,nike666.com
   - DOMAIN,nikesizb.cn
   - DOMAIN,nikey.cn
@@ -16636,7 +16825,6 @@ payload:
   - DOMAIN,mdzz2019.noip.cn
   - DOMAIN,nokuailian.com.cn
   - DOMAIN,nongton.cn
-  - DOMAIN,noninimusic.com
   - DOMAIN,nooark.com
   - DOMAIN,noonaspizza.com
   - DOMAIN,noone.ren
@@ -16651,10 +16839,10 @@ payload:
   - DOMAIN,noqianbaoxiazaiappgw.com.cn
   - DOMAIN,noqianbaoxiazaigw.com.cn
   - DOMAIN,norderswing.buzz
-  - DOMAIN,jquery.norincogroup.com.cn
   - DOMAIN,northeasternuniversity.cn
   - DOMAIN,northeasttribune.com
   - DOMAIN,nortonheath.com
+  - DOMAIN,analytics.notegen.top
   - DOMAIN,noteonline-pt.shop
   - DOMAIN,notepadplusplus.cn
   - DOMAIN,noticelh.com
@@ -16663,6 +16851,7 @@ payload:
   - DOMAIN,notionapp.cn
   - DOMAIN,nouljibe.cn
   - DOMAIN,nova12.xyz
+  - DOMAIN,novabeyond.com
   - DOMAIN,wps.novah.cn
   - DOMAIN,web.novogene.com
   - DOMAIN,now-youdao.hl.cn
@@ -16702,7 +16891,6 @@ payload:
   - DOMAIN,nto-whatsapp.com.cn
   - DOMAIN,sg.ntp.pw
   - DOMAIN,ntsa-go.cyou
-  - DOMAIN,ntsaago.cc
   - DOMAIN,ntsaago.help
   - DOMAIN,ntsago.blog
   - DOMAIN,ntucs.qpon
@@ -16734,6 +16922,7 @@ payload:
   - DOMAIN,hd.nvshengjie.cn
   - DOMAIN,och.nvshengjie.cn
   - DOMAIN,y.nvshengjie.cn
+  - DOMAIN,anews7.nvwu.com
   - DOMAIN,nvxyl.cn
   - DOMAIN,nw-clash.com.cn
   - DOMAIN,nw-openclaw.com.cn
@@ -16762,6 +16951,7 @@ payload:
   - DOMAIN,nyseibukan.com
   - DOMAIN,nyvhu.cc
   - DOMAIN,nzcomenzgo.net
+  - DOMAIN,nzxlzw.com
   - DOMAIN,nzz.cc
   - DOMAIN,o-google.hl.cn
   - DOMAIN,o2-coq.cn
@@ -16807,6 +16997,7 @@ payload:
   - DOMAIN,obv3epx22d.com
   - DOMAIN,ocbagsmarket.shop
   - DOMAIN,ocean96.com
+  - DOMAIN,analytics.oceanengine.com
   - DOMAIN,lf-event-manager.oceanengine.com
   - DOMAIN,ocod.cc
   - DOMAIN,od-todesk.com.cn
@@ -16870,19 +17061,18 @@ payload:
   - DOMAIN,ogbcld.cn
   - DOMAIN,oh-sogou.com.cn
   - DOMAIN,a.oh100.com
-  - DOMAIN,js.oh100.com
   - DOMAIN,static.oh100.com
   - DOMAIN,ohneen.com
   - DOMAIN,ohvhfe.cn
   - DOMAIN,nz.s.oiapi.net
   - DOMAIN,a678157.oicp.net
-  - DOMAIN,oidradapp.com
   - DOMAIN,oigi.cn
   - DOMAIN,oigx4xs1s8lu.top
   - DOMAIN,oiioiio.com
   - DOMAIN,oily-bet365.com.cn
   - DOMAIN,apps5.oingo.com
   - DOMAIN,oioi.world
+  - DOMAIN,oj36.vip
   - DOMAIN,oj95rctd5.com
   - DOMAIN,ojg8sflgl.com
   - DOMAIN,ojmv.cn
@@ -16904,6 +17094,7 @@ payload:
   - DOMAIN,okmgy.cn
   - DOMAIN,okmusic.com.cn
   - DOMAIN,baid1.okooo.com
+  - DOMAIN,analytics.okorder.com
   - DOMAIN,okpayguanfangxiazairukou.com.cn
   - DOMAIN,okpayguanwanggw.com.cn
   - DOMAIN,okpayguanwangxiazaiapp.com.cn
@@ -16925,6 +17116,7 @@ payload:
   - DOMAIN,okuh-9betsports.com.cn
   - DOMAIN,okvipbacklink.com
   - DOMAIN,okwfx.cn
+  - DOMAIN,okx-app.cn
   - DOMAIN,okx-apzc.com.cn
   - DOMAIN,okx-okex.com.cn
   - DOMAIN,okx.xn--6frz82g
@@ -16943,6 +17135,7 @@ payload:
   - DOMAIN,olyone.com
   - DOMAIN,olzw-9betsports.com.cn
   - DOMAIN,om-youdao.com.cn
+  - DOMAIN,omd69.vip
   - DOMAIN,omg-kuailian.com.cn
   - DOMAIN,sgtm.omio.cn
   - DOMAIN,omnwy.com
@@ -16965,6 +17158,7 @@ payload:
   - DOMAIN,oneapm.com
   - DOMAIN,onelnk.com
   - DOMAIN,click.oneplus.cn
+  - DOMAIN,apaff.oneplus.com
   - DOMAIN,uc-track-ru.oneplus.com
   - DOMAIN,open.oneplus.net
   - DOMAIN,onepool.com
@@ -17073,6 +17267,7 @@ payload:
   - DOMAIN,oochiecoochie.com
   - DOMAIN,ookx.hl.cn
   - DOMAIN,ooniu.com
+  - DOMAIN,analytics.ooofoo.com
   - DOMAIN,ooojoga.com
   - DOMAIN,ooojogo.cc
   - DOMAIN,ooojogo.co
@@ -17133,7 +17328,6 @@ payload:
   - DOMAIN,bj.openstorage.cn
   - DOMAIN,iflyad.bjb.openstorage.cn
   - DOMAIN,openu-claw.com.cn
-  - DOMAIN,openwkv.com
   - DOMAIN,operatorly.sbs
   - DOMAIN,opgw-oppc.com
   - DOMAIN,ophoacit.com
@@ -17143,6 +17337,7 @@ payload:
   - DOMAIN,oponline.com.cn
   - DOMAIN,adsfs.oppomobile.com
   - DOMAIN,adsfs-in.oppomobile.com
+  - DOMAIN,api.open.oppomobile.com
   - DOMAIN,dhfs-id.oppomobile.com
   - DOMAIN,dhfs-in.oppomobile.com
   - DOMAIN,dhfs-th.oppomobile.com
@@ -17213,6 +17408,7 @@ payload:
   - DOMAIN,ott-google.com.cn
   - DOMAIN,otte-wending.com.cn
   - DOMAIN,otwmail.com
+  - DOMAIN,otww.cn
   - DOMAIN,www.ou-iqiyi.com.cn
   - DOMAIN,oubh.cn
   - DOMAIN,ouegw.org.cn
@@ -17302,7 +17498,6 @@ payload:
   - DOMAIN,static.paddlewaver.com
   - DOMAIN,track.paddlewaver.com
   - DOMAIN,xml-v4.paddlewaver.com
-  - DOMAIN,padisahbet-bonanza.cam
   - DOMAIN,padisahbet-giris-018.cam
   - DOMAIN,padisahbet-giris-21.cam
   - DOMAIN,padisahbet-giris21.cam
@@ -17333,6 +17528,9 @@ payload:
   - DOMAIN,paneajans.com
   - DOMAIN,panfletovirtual.com
   - DOMAIN,pangle.cn
+  - DOMAIN,api-access.pangolin-sdk-toutiao2.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao3.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao4.com
   - DOMAIN,panjabipremium.com
   - DOMAIN,c.panqis.cn
   - DOMAIN,jipinapi.panqis.cn
@@ -17427,6 +17625,7 @@ payload:
   - DOMAIN,parking-s.cn
   - DOMAIN,parking-y.cn
   - DOMAIN,parrotchain.xyz
+  - DOMAIN,analytics.partnerboost.com
   - DOMAIN,app.partnerboost.com
   - DOMAIN,passagethruindia.com
   - DOMAIN,cht.passeway.de
@@ -17672,6 +17871,8 @@ payload:
   - DOMAIN,download.pingan.com.cn
   - DOMAIN,gg86.pinggu.org
   - DOMAIN,img50.pingguolv.com
+  - DOMAIN,hk-sentry.pingpongx.com
+  - DOMAIN,api.pingstart.com
   - DOMAIN,pinup-az-casino.lol
   - DOMAIN,al-track.pinxiaobao.cn
   - DOMAIN,track.pinxiaobao.cn
@@ -18077,6 +18278,7 @@ payload:
   - DOMAIN,poker-explore.com.cn
   - DOMAIN,poker-king.com.cn
   - DOMAIN,poker-nbapankou.cn
+  - DOMAIN,poker-niuniu.com.cn
   - DOMAIN,poker-pfr.site
   - DOMAIN,poker-zhizun.com.cn
   - DOMAIN,poker.cn
@@ -18107,6 +18309,7 @@ payload:
   - DOMAIN,pokerleo.cn
   - DOMAIN,pokernewsteam.com
   - DOMAIN,pokerplayhub.com.cn
+  - DOMAIN,pokersky.cn
   - DOMAIN,pokersoul.net
   - DOMAIN,pokies33au.com
   - DOMAIN,pokies4bet.com
@@ -18191,6 +18394,7 @@ payload:
   - DOMAIN,pponline.com.cn
   - DOMAIN,ppqqzkn.com
   - DOMAIN,game.pps.tv
+  - DOMAIN,api.afdback.ppsimg.com
   - DOMAIN,static.g.ppstream.com
   - DOMAIN,pptiyuonline.com.cn
   - DOMAIN,pptsize.com
@@ -18202,7 +18406,6 @@ payload:
   - DOMAIN,dl4.vas.pptv.com
   - DOMAIN,g.pptv.com
   - DOMAIN,iafp.pptv.com
-  - DOMAIN,jp.as.pptv.com
   - DOMAIN,pp2.pptv.com
   - DOMAIN,ppsj.pptv.com
   - DOMAIN,pub.aplus.pptv.com
@@ -18268,7 +18471,6 @@ payload:
   - DOMAIN,provesillya.com
   - DOMAIN,prxperformance.shop
   - DOMAIN,ps941.com
-  - DOMAIN,psikologid.com
   - DOMAIN,pss-google.com.cn
   - DOMAIN,pss-kuailian.com.cn
   - DOMAIN,psscc.cn
@@ -18307,7 +18509,6 @@ payload:
   - DOMAIN,pushcfg.com
   - DOMAIN,pushpia.cn
   - DOMAIN,pussy777.net
-  - DOMAIN,pusulabet-girisi-016.cam
   - DOMAIN,pusure.com
   - DOMAIN,puu-shadowrocket.hl.cn
   - DOMAIN,pvalue.click
@@ -18352,6 +18553,7 @@ payload:
   - DOMAIN,qawxpzm.cn
   - DOMAIN,qazwex.cn
   - DOMAIN,cp.qbaobei.com
+  - DOMAIN,apilog.qbb6.com
   - DOMAIN,qbdgame.com
   - DOMAIN,qbgxl.com
   - DOMAIN,dn-growing.qbox.me
@@ -18403,7 +18605,7 @@ payload:
   - DOMAIN,qhabit.life
   - DOMAIN,qhdast.com
   - DOMAIN,qhdjhsc.com
-  - DOMAIN,jspassport.ssl.qhimg.com
+  - DOMAIN,m.qhdwlyq.com
   - DOMAIN,top.h.qhimg.com
   - DOMAIN,qhkxs.cn
   - DOMAIN,qhlz.cn
@@ -18431,7 +18633,6 @@ payload:
   - DOMAIN,ttmsg.qianqian.com
   - DOMAIN,qianxiaoyanxuan.com
   - DOMAIN,cdn.soft.qianxin.com
-  - DOMAIN,jsb.qianzhan.com
   - DOMAIN,qiaoliangyexinyiqanwenmianfeiyuedu.com.cn
   - DOMAIN,qicp.net
   - DOMAIN,426f7n6348.qicp.vip
@@ -18444,8 +18645,8 @@ payload:
   - DOMAIN,qienews.cn
   - DOMAIN,qifei.site
   - DOMAIN,edu.qigeng.com
+  - DOMAIN,qihesme.com
   - DOMAIN,haostat.qihoo.com
-  - DOMAIN,js.passport.qihucdn.com
   - DOMAIN,shouji.ssl.qihucdn.com
   - DOMAIN,qijieya.cn
   - DOMAIN,qijpaih.cn
@@ -18578,6 +18779,7 @@ payload:
   - DOMAIN,qixiwangluo.com
   - DOMAIN,qiyeyou126.cn
   - DOMAIN,m.qiyeyou163.cn
+  - DOMAIN,api.cupid.qiyi.com
   - DOMAIN,data.video.qiyi.com
   - DOMAIN,meta.video.qiyi.com
   - DOMAIN,msg.video.qiyi.com
@@ -18695,6 +18897,9 @@ payload:
   - DOMAIN,ag.qq.com
   - DOMAIN,agstat.html5.qq.com
   - DOMAIN,analy.qq.com
+  - DOMAIN,analytics.map.qq.com
+  - DOMAIN,api.youtu.qq.com
+  - DOMAIN,apikey.map.qq.com
   - DOMAIN,appcfg.v.qq.com
   - DOMAIN,appchannel.html5.qq.com
   - DOMAIN,applog.reader.qq.com
@@ -18749,9 +18954,6 @@ payload:
   - DOMAIN,info.3g.qq.com
   - DOMAIN,ipv6.kg.qq.com
   - DOMAIN,iwan-s.video.qq.com
-  - DOMAIN,jpush.html5.qq.com
-  - DOMAIN,jqmt.qq.com
-  - DOMAIN,jsapi.html5.qq.com
   - DOMAIN,kde.qq.com
   - DOMAIN,kuaibao.qq.com
   - DOMAIN,l.qq.com
@@ -18950,10 +19152,12 @@ payload:
   - DOMAIN,qtdqsl.com
   - DOMAIN,ad-cdn.qtfm.cn
   - DOMAIN,adlaunch.qtfm.cn
+  - DOMAIN,api-zhibo.qtfm.cn
   - DOMAIN,upload-up.qtfm.cn
   - DOMAIN,qtmdzsj.cn
   - DOMAIN,qtpayqianbaoxiazaianzhuang.com.cn
   - DOMAIN,qtttfdq.cn
+  - DOMAIN,api.qttunion.com
   - DOMAIN,qtumbrella.com
   - DOMAIN,ccgbub296.qty592.com
   - DOMAIN,qu05.cn
@@ -18995,6 +19199,8 @@ payload:
   - DOMAIN,gromore.pangolin-sdk-toutiao.com.230b2a2545cfa773.queniuck.com
   - DOMAIN,ads3-normal-lf.zijieapi.com.queniuiq.com
   - DOMAIN,ads3-normal-lq.zijieapi.com.queniuiq.com
+  - DOMAIN,analytics.oceanengine.com.queniuiq.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao1.com.queniuiq.com
   - DOMAIN,vangogh.bytedance.com.queniuiq.com
   - DOMAIN,is.snssdk.com.queniukw.com
   - DOMAIN,ads3-normal-hl.zijieapi.com.queniurc.com
@@ -19003,6 +19209,8 @@ payload:
   - DOMAIN,passport.bytedance.com.queniusz.com
   - DOMAIN,lf3-analytics.bytescm.com.queniuuf.com
   - DOMAIN,sf3-fe-tos.pglstatp-toutiao.com.queniuuf.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao-b.com.queniuyk.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao.com.queniuyk.com
   - DOMAIN,log-api.pangolin-sdk-toutiao.com.queniuyk.com
   - DOMAIN,tnc3-alisc1.zijieapi.com.queniuyk.com
   - DOMAIN,qufu.com.cn
@@ -19067,6 +19275,7 @@ payload:
   - DOMAIN,qxt-kuailian.com.cn
   - DOMAIN,qy-binance.com.cn
   - DOMAIN,qy-kuailian.hl.cn
+  - DOMAIN,api.ts.feedback.qy.net
   - DOMAIN,msg.qy.net
   - DOMAIN,msg-intl.qy.net
   - DOMAIN,msgv6.qy.net
@@ -19202,7 +19411,6 @@ payload:
   - DOMAIN,readingglassespro.com
   - DOMAIN,ready-bet365.com.cn
   - DOMAIN,ready-wendingyule.com.cn
-  - DOMAIN,ready.ready-whatsapp-8.com.cn
   - DOMAIN,real-bet365.com.cn
   - DOMAIN,realfine.com.cn
   - DOMAIN,in-ilockcardf.realme.com
@@ -19287,6 +19495,7 @@ payload:
   - DOMAIN,reter.cn
   - DOMAIN,reub.qpon
   - DOMAIN,revele-toi.com
+  - DOMAIN,api.revenuads.com
   - DOMAIN,info.revvity.cn
   - DOMAIN,info.revvity.com.cn
   - DOMAIN,ee.co.rewardhub-uk.web.id
@@ -19416,6 +19625,9 @@ payload:
   - DOMAIN,rnbjy.cn
   - DOMAIN,apm-fe.rnote.com
   - DOMAIN,crash.rnote.com
+  - DOMAIN,apiv1.rnqecgxo.cc
+  - DOMAIN,apiv2.rnqecgxo.cc
+  - DOMAIN,apiv3.rnqecgxo.cc
   - DOMAIN,baby.rnqecgxo.cc
   - DOMAIN,road-whatsapp.com.cn
   - DOMAIN,sg-tracking.roai.shop
@@ -19472,6 +19684,7 @@ payload:
   - DOMAIN,rq-whatapp.com.cn
   - DOMAIN,rqi-sbetsports.com.cn
   - DOMAIN,rqoi.cn
+  - DOMAIN,rqzhx.com
   - DOMAIN,rretnq.cn
   - DOMAIN,rrituals.shop
   - DOMAIN,rvva.rrpro.cn
@@ -19490,6 +19703,7 @@ payload:
   - DOMAIN,rt-express.com.cn
   - DOMAIN,rt-quickq.hl.cn
   - DOMAIN,rtbasia.com
+  - DOMAIN,rtbmax.com
   - DOMAIN,rtbn2.cn
   - DOMAIN,rtbwave.com
   - DOMAIN,rtchn.com
@@ -19528,6 +19742,7 @@ payload:
   - DOMAIN,rvzlobj.cn
   - DOMAIN,rwcn.cn
   - DOMAIN,rweekx.click
+  - DOMAIN,analytics.rwkv.cn
   - DOMAIN,rwpt.top
   - DOMAIN,rwx-bcs.vip
   - DOMAIN,rxgssllt.cn
@@ -19556,6 +19771,7 @@ payload:
   - DOMAIN,g.s8dj.com
   - DOMAIN,s8l3o.icu
   - DOMAIN,news.s9377.com
+  - DOMAIN,s94.casino
   - DOMAIN,sa-kuailian.com.cn
   - DOMAIN,sa-youdao.com.cn
   - DOMAIN,sabasports.cn
@@ -19757,13 +19973,11 @@ payload:
   - DOMAIN,sanghuangvip.com
   - DOMAIN,prints.sankuai.com
   - DOMAIN,sanlianvpin.com.cn
-  - DOMAIN,js.sanlitang.cn
   - DOMAIN,ta.sanook.com
   - DOMAIN,santalo.cn
   - DOMAIN,sanuzu.cn
   - DOMAIN,sanwangheyi.com
   - DOMAIN,dm.sanwen.net
-  - DOMAIN,js.sanwen.net
   - DOMAIN,dm.sanwen8.com
   - DOMAIN,sanxiangsan.com
   - DOMAIN,sapphireaud.com
@@ -19783,6 +19997,7 @@ payload:
   - DOMAIN,sbird.xyz
   - DOMAIN,sbjson.com
   - DOMAIN,sboite.cn
+  - DOMAIN,sbprt.com
   - DOMAIN,sbreath.life
   - DOMAIN,sbs-kuailian.com.cn
   - DOMAIN,sc-1xbet.com.cn
@@ -19850,6 +20065,7 @@ payload:
   - DOMAIN,sdzy.com
   - DOMAIN,sdzzj.com
   - DOMAIN,sea-winner.cloud
+  - DOMAIN,analytics.apps.seabroadnet.com
   - DOMAIN,seabrookla.club
   - DOMAIN,trends.search-hub.cn
   - DOMAIN,searchignited.com
@@ -19878,13 +20094,16 @@ payload:
   - DOMAIN,sehumt600.cc
   - DOMAIN,seikki.com
   - DOMAIN,seld.com.cn
+  - DOMAIN,analytics.selectdb.com
   - DOMAIN,selenlictio.com
+  - DOMAIN,analytics.selfboot.cn
   - DOMAIN,selfbutler.com
   - DOMAIN,sellbuyads.cn
   - DOMAIN,sellfox.com
   - DOMAIN,sellunitysourcecode.com
   - DOMAIN,semyoo.com
   - DOMAIN,senbiaojita.com
+  - DOMAIN,analytics.send2boox.com
   - DOMAIN,sendestar.com
   - DOMAIN,sendfile.cn
   - DOMAIN,sendroundly.com
@@ -19930,6 +20149,7 @@ payload:
   - DOMAIN,sfxl.com.cn
   - DOMAIN,sfys.cn
   - DOMAIN,sg-google.hl.cn
+  - DOMAIN,stats.sg-light-edge.com
   - DOMAIN,sg88aus88win.com
   - DOMAIN,sg92.com
   - DOMAIN,sgbuyersguide.com
@@ -19959,7 +20179,6 @@ payload:
   - DOMAIN,jdy.wzzx.shaanxigas.com
   - DOMAIN,jlyb.scb.shaanxigas.com
   - DOMAIN,ybzxjk.gdb.shaanxigas.com
-  - DOMAIN,zqzrzcto.shacukj.cn
   - DOMAIN,shadowcit.cyou
   - DOMAIN,shadowing.online
   - DOMAIN,shadowlink.site
@@ -19970,12 +20189,13 @@ payload:
   - DOMAIN,shanboyinqing.com
   - DOMAIN,testdata.shanchuangkeji.cn
   - DOMAIN,shandiantiku.com
+  - DOMAIN,shandongnfc.com
   - DOMAIN,shanghaibuilding.com.cn
   - DOMAIN,w88.shanghaidisneyresort.com.cn
+  - DOMAIN,api.shanghailingye.cn
   - DOMAIN,bid.shanghailingye.cn
   - DOMAIN,shanghairichen.com.cn
   - DOMAIN,shanglinvpn.com.cn
-  - DOMAIN,js.shangxueba.com
   - DOMAIN,shangzhishuke.com
   - DOMAIN,shanheyuemingdianshijumianfeiguankan.com.cn
   - DOMAIN,shanhulan.cn
@@ -20041,8 +20261,8 @@ payload:
   - DOMAIN,shh.bet
   - DOMAIN,html.shibeiou.com
   - DOMAIN,shicaifanxin.cn
+  - DOMAIN,hm.e.shifen.com
   - DOMAIN,httpdns.n.shifen.com
-  - DOMAIN,jpaasne.e.shifen.com
   - DOMAIN,shihuo-new.log.shihuocdn.cn
   - DOMAIN,shihuo.log.shihuocdn.cn
   - DOMAIN,statichf.shihuocdn.cn
@@ -20053,6 +20273,7 @@ payload:
   - DOMAIN,shikuangzuqiu8zuixinbuding7.org.cn
   - DOMAIN,shikuangzuqiuonlinexiazai.org.cn
   - DOMAIN,shilian168.cn
+  - DOMAIN,shillaipara.com
   - DOMAIN,shimo-office-com.cn
   - DOMAIN,shimo-office.com.cn
   - DOMAIN,shimooffice.com.cn
@@ -20115,7 +20336,6 @@ payload:
   - DOMAIN,shuaaisi.com.cn
   - DOMAIN,shuaii.cn
   - DOMAIN,shuancen.com
-  - DOMAIN,shuanei.com
   - DOMAIN,shuangansuke.com
   - DOMAIN,vps.shuangbox.cn
   - DOMAIN,shuangyingwinwin.com
@@ -20126,7 +20346,6 @@ payload:
   - DOMAIN,shukongbiancheng.com
   - DOMAIN,shumaomao.com
   - DOMAIN,ad.shunchangzhixing.com
-  - DOMAIN,js.shunqi.com
   - DOMAIN,shunshoubao.com
   - DOMAIN,shunxinzf.com
   - DOMAIN,shuqw.com
@@ -20166,6 +20385,7 @@ payload:
   - DOMAIN,siji-safe.com.cn
   - DOMAIN,sijiaxiu.com
   - DOMAIN,silk-bet365.com.cn
+  - DOMAIN,slice.silk-whatsapp-8.com.cn
   - DOMAIN,silurian.cn
   - DOMAIN,silverfernbrandshop.shop
   - DOMAIN,silversandsgoa.com
@@ -20273,6 +20493,7 @@ payload:
   - DOMAIN,sincerelyleather.com
   - DOMAIN,sincerelyone.com
   - DOMAIN,singapore-11.com
+  - DOMAIN,apk.singerdream.com
   - DOMAIN,dashboard-nezha.sinlov.cn
   - DOMAIN,sino-dragons.com
   - DOMAIN,sinodream.ltd
@@ -20288,6 +20509,7 @@ payload:
   - DOMAIN,sisiyy.com
   - DOMAIN,sistemaxmastercard.help
   - DOMAIN,mail.sitzone.cn
+  - DOMAIN,analytics.sixt.cn
   - DOMAIN,siyou.org.cn
   - DOMAIN,siyuanmall.com
   - DOMAIN,sj-firefox.com.cn
@@ -20328,8 +20550,8 @@ payload:
   - DOMAIN,log.skyroam.com.cn
   - DOMAIN,skytec.com.cn
   - DOMAIN,static-us-img.skywork.ai
+  - DOMAIN,analytics.skywt.cn
   - DOMAIN,sl.ink
-  - DOMAIN,slate-ad-scripts.s3.amazonaws.com
   - DOMAIN,sleepwearinc.com
   - DOMAIN,sletter.click
   - DOMAIN,slewing-bearings.cn
@@ -20368,7 +20590,6 @@ payload:
   - DOMAIN,sugs.m.sm.cn
   - DOMAIN,video-ad.sm.cn
   - DOMAIN,sm123.co
-  - DOMAIN,sm9527.top
   - DOMAIN,smakotin.com
   - DOMAIN,tz.smallkun.cn
   - DOMAIN,smart-dmp.com
@@ -20425,10 +20646,12 @@ payload:
   - DOMAIN,snkqyy.com
   - DOMAIN,snmi.cn
   - DOMAIN,snow-bwinsports.cn
+  - DOMAIN,soap.snow-whatsapp-8.com.cn
   - DOMAIN,snowfire.cn
   - DOMAIN,snri.cn
   - DOMAIN,snsggyysxh.com
   - DOMAIN,abtest-ch.snssdk.com
+  - DOMAIN,analytics.snssdk.com
   - DOMAIN,applog.snssdk.com
   - DOMAIN,aweme.snssdk.com
   - DOMAIN,bds.snssdk.com
@@ -20440,7 +20663,6 @@ payload:
   - DOMAIN,ib.snssdk.com
   - DOMAIN,ic.snssdk.com
   - DOMAIN,is.snssdk.com
-  - DOMAIN,jsb.snssdk.com
   - DOMAIN,log.snssdk.com
   - DOMAIN,log-hl.snssdk.com
   - DOMAIN,log-lf.snssdk.com
@@ -20475,6 +20697,14 @@ payload:
   - DOMAIN,vcl-brain.snssdk.com
   - DOMAIN,xlog.snssdk.com
   - DOMAIN,sntzq.com
+  - DOMAIN,snvse.top
+  - DOMAIN,snwlai.top
+  - DOMAIN,snyu.com
+  - DOMAIN,snzfj.net
+  - DOMAIN,snzsb.com
+  - DOMAIN,so-sogouinput.com.cn
+  - DOMAIN,so-wending.com.cn
+  - DOMAIN,so-wps.com.cn
   - DOMAIN,p.sug.so.com
   - DOMAIN,spro.so.com
   - DOMAIN,tran.news.so.com
@@ -20537,6 +20767,8 @@ payload:
   - DOMAIN,888.tv.sohu.com
   - DOMAIN,ad.sohu.com
   - DOMAIN,ads.sohu.com
+  - DOMAIN,api.danmu.tv.sohu.com
+  - DOMAIN,api.tv.sohu.com
   - DOMAIN,assp.sohu.com
   - DOMAIN,bd.hd.sohu.com
   - DOMAIN,changyan.sohu.com
@@ -20575,6 +20807,7 @@ payload:
   - DOMAIN,soizvffz.com
   - DOMAIN,solacebeauty.shop
   - DOMAIN,solar-wind.cn
+  - DOMAIN,api-dt.qj7h5.soletower.com
   - DOMAIN,smetrics.solidigmtech.com.cn
   - DOMAIN,smetrics.solidigmtechnology.cn
   - DOMAIN,solidluck33.com
@@ -20588,7 +20821,6 @@ payload:
   - DOMAIN,sonear-sports.com.cn
   - DOMAIN,songlaoban.cn
   - DOMAIN,songshulaodie.com.cn
-  - DOMAIN,songtavip.com
   - DOMAIN,songthaogroup.com
   - DOMAIN,gg.sonhoo.com
   - DOMAIN,sonicrecruit.com
@@ -20646,6 +20878,7 @@ payload:
   - DOMAIN,sougouii.com.cn
   - DOMAIN,sougoullqvv.com.cn
   - DOMAIN,sougouyy.com.cn
+  - DOMAIN,knock.soul-whatsapp-8.com.cn
   - DOMAIN,ad-r.soulapp.cn
   - DOMAIN,data-collector.soulapp.cn
   - DOMAIN,roi.soulapp.cn
@@ -20726,6 +20959,7 @@ payload:
   - DOMAIN,srtvnet.com
   - DOMAIN,srtzjt.hl.cn
   - DOMAIN,srv2trking.com
+  - DOMAIN,api.ssdk.cn
   - DOMAIN,ssecom.cn
   - DOMAIN,ssim-guadalajar.top
   - DOMAIN,ssl-wps.com.cn
@@ -20739,6 +20973,7 @@ payload:
   - DOMAIN,sss348499.com
   - DOMAIN,sss437942.com
   - DOMAIN,sss495830.com
+  - DOMAIN,sssjhvycytjnjoo.cn
   - DOMAIN,ssur.cc
   - DOMAIN,st-kuailian.com.cn
   - DOMAIN,st-sougou.com.cn
@@ -20747,7 +20982,9 @@ payload:
   - DOMAIN,staimall.com
   - DOMAIN,star-media.cn
   - DOMAIN,star8.net
+  - DOMAIN,starda-casino-ch.ch
   - DOMAIN,stargame.com
+  - DOMAIN,analytics.starmakerstudios.com
   - DOMAIN,monitor.starmantech.com
   - DOMAIN,startogether1.com
   - DOMAIN,startservicefounds.com
@@ -20762,8 +20999,6 @@ payload:
   - DOMAIN,trackmarketing.staubli.cn
   - DOMAIN,stbpr.com
   - DOMAIN,ste000u5mk.com
-  - DOMAIN,steadyau.net
-  - DOMAIN,steadyaud.online
   - DOMAIN,steam66.cn
   - DOMAIN,steamcommunity.cn
   - DOMAIN,steamgift.site
@@ -20793,6 +21028,7 @@ payload:
   - DOMAIN,story-cdn.cn
   - DOMAIN,strack.life
   - DOMAIN,strategy-whatsapp.com.cn
+  - DOMAIN,panel.straw-whatsapp-8.com.cn
   - DOMAIN,strenduscasino.org
   - DOMAIN,stripcheck.bond
   - DOMAIN,sts-cisco.com
@@ -20830,6 +21066,7 @@ payload:
   - DOMAIN,suitcasesklep.shop
   - DOMAIN,suitdaily.com
   - DOMAIN,suiux.qpon
+  - DOMAIN,api.suizong.com
   - DOMAIN,sujev.cn
   - DOMAIN,suka2cuci.website
   - DOMAIN,sukasuka2.online
@@ -20853,6 +21090,7 @@ payload:
   - DOMAIN,dcbpm.suning.cn
   - DOMAIN,adls.suning.com
   - DOMAIN,aliwsapubboce.suning.com
+  - DOMAIN,dfp.suning.com
   - DOMAIN,mads.suning.com
   - DOMAIN,mmds.suning.com
   - DOMAIN,ossapp.suning.com
@@ -20862,6 +21100,7 @@ payload:
   - DOMAIN,sunlogin.cn
   - DOMAIN,status.sunmite.com
   - DOMAIN,sunny-bet365.com.cn
+  - DOMAIN,sunoce.com
   - DOMAIN,sunpubc.com
   - DOMAIN,sunrim.com.cn
   - DOMAIN,sunriseoutdoor.cn
@@ -20908,6 +21147,9 @@ payload:
   - DOMAIN,suzhouzexu.com
   - DOMAIN,suzhouzihong.com
   - DOMAIN,svbet15.com
+  - DOMAIN,analytics.sve.cc
+  - DOMAIN,api.sve.cc
+  - DOMAIN,api.taboola.sve.cc
   - DOMAIN,sverige-casino-win9.best
   - DOMAIN,svetorva.sbs
   - DOMAIN,svglow.cn
@@ -20966,6 +21208,8 @@ payload:
   - DOMAIN,dapp.syncprotocoi.vip
   - DOMAIN,sysjhy.cn
   - DOMAIN,system32.help
+  - DOMAIN,systemhub.nx.cn
+  - DOMAIN,systemhub.sc.cn
   - DOMAIN,sytimewell.com
   - DOMAIN,syux-sbetsports.com.cn
   - DOMAIN,sywtll.com
@@ -21022,15 +21266,9 @@ payload:
   - DOMAIN,t2m7k4.shop
   - DOMAIN,t33y.com
   - DOMAIN,t3ckoutdoor.com
-  - DOMAIN,t45725.com
-  - DOMAIN,t45730.com
-  - DOMAIN,t45734.com
   - DOMAIN,t45739.com
-  - DOMAIN,t45743.com
-  - DOMAIN,t45746.com
-  - DOMAIN,t45752.com
-  - DOMAIN,t45754.com
-  - DOMAIN,t45757.com
+  - DOMAIN,t45750.com
+  - DOMAIN,t45751.com
   - DOMAIN,t47888.com
   - DOMAIN,t50888.com
   - DOMAIN,buy.t60.top
@@ -21096,6 +21334,7 @@ payload:
   - DOMAIN,cmc.tanx.com
   - DOMAIN,cms.tanx.com
   - DOMAIN,cms.opendsp.tanx.com
+  - DOMAIN,df.tanx.com
   - DOMAIN,ef-dongfeng.tanx.com
   - DOMAIN,ef.opendsp.tanx.com
   - DOMAIN,et.tanx.com
@@ -21238,7 +21477,7 @@ payload:
   - DOMAIN,error.taobao.com.danuoyi.tbcache.com
   - DOMAIN,httpdns.danuoyi.tbcache.com
   - DOMAIN,g.tbcdn.cn
-  - DOMAIN,tbh3339.vip
+  - DOMAIN,tbgbet45.com
   - DOMAIN,tbhmajia.com
   - DOMAIN,tbi-hiwin.cn
   - DOMAIN,tbl1.cn
@@ -21246,8 +21485,6 @@ payload:
   - DOMAIN,a1.tbuz.com.cn
   - DOMAIN,tbvbt.com
   - DOMAIN,tbwysx.cn
-  - DOMAIN,tbyh7.com
-  - DOMAIN,tbyh9.com
   - DOMAIN,tc-conieer.com
   - DOMAIN,tc9.ltd
   - DOMAIN,tcdnos.com
@@ -21268,7 +21505,6 @@ payload:
   - DOMAIN,tcm77.com
   - DOMAIN,tcm77.net
   - DOMAIN,tcreat.life
-  - DOMAIN,tcs-mdr-collector-cloud-prod-downloads-art514.s3.amazonaws.com
   - DOMAIN,tcsbuilders.com
   - DOMAIN,tcthe.top
   - DOMAIN,tcwetland.com
@@ -21303,7 +21539,6 @@ payload:
   - DOMAIN,teamtechco.com.cn
   - DOMAIN,teamviewer.hl.cn
   - DOMAIN,teaonline.com.cn
-  - DOMAIN,js.static.tebaidu.cn
   - DOMAIN,tebiede.cn
   - DOMAIN,tg.tebiezhuan.com
   - DOMAIN,log.tec73.com
@@ -21321,7 +21556,6 @@ payload:
   - DOMAIN,telcel-sco.top
   - DOMAIN,telceuni.biz
   - DOMAIN,tele-gram.vip
-  - DOMAIN,js.telega.cn
   - DOMAIN,telegram-bot.com.cn
   - DOMAIN,telegram-desktop.org
   - DOMAIN,telegram-kk.com.cn
@@ -21346,9 +21580,14 @@ payload:
   - DOMAIN,data.tempersyi.com
   - DOMAIN,inland-sdklog.trtc.tencent-cloud.com
   - DOMAIN,intl-sdklog.trtc.tencent-cloud.com
+  - DOMAIN,apd-pcdnvodstat.teg.tencent-cloud.net
+  - DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
+  - DOMAIN,apd-pcdnwxnat.teg.tencent-cloud.net
+  - DOMAIN,apd-pcdnwxstat.teg.tencent-cloud.net
   - DOMAIN,astat-bugly-tgw4l.mig.tencent-cloud.net
   - DOMAIN,beacon.sparta.mig.tencent-cloud.net
   - DOMAIN,trace.zhiyan.tencent-cloud.net
+  - DOMAIN,android.bugly.tencent.com
   - DOMAIN,beacon.tencent.com
   - DOMAIN,galileotelemetry.tencent.com
   - DOMAIN,guid.tpns.hk.tencent.com
@@ -21404,6 +21643,7 @@ payload:
   - DOMAIN,tensai146.icu
   - DOMAIN,tensealservices.com
   - DOMAIN,dc.tensgpt.com
+  - DOMAIN,answers.teradata.com.cn
   - DOMAIN,terange.com
   - DOMAIN,teraverseapp.com
   - DOMAIN,terieno.com
@@ -21482,6 +21722,7 @@ payload:
   - DOMAIN,theim.top
   - DOMAIN,advert.api.thejoyrun.com
   - DOMAIN,themclones.com
+  - DOMAIN,m.themee.cn
   - DOMAIN,theofficeofusfashion.shop
   - DOMAIN,theofficeofusonline.shop
   - DOMAIN,theoreticalw.com
@@ -21500,8 +21741,10 @@ payload:
   - DOMAIN,stats.thermoscientific.cn
   - DOMAIN,theseohawk.com
   - DOMAIN,thewaycm.com
+  - DOMAIN,analytics.thinkingcloud.net
   - DOMAIN,thinkingdata.cn
   - DOMAIN,thinkmarkets.cn
+  - DOMAIN,ad.thinkmedia.cn
   - DOMAIN,thinkxic.com
   - DOMAIN,thirdweb-centralsystem.com
   - DOMAIN,thirdweb-growcentral.com
@@ -21577,9 +21820,11 @@ payload:
   - DOMAIN,tinya1.cn
   - DOMAIN,www.tiompanalley.com
   - DOMAIN,tisszhb.cn
+  - DOMAIN,budjs.titan007.com
   - DOMAIN,img2.titan007.com
   - DOMAIN,tiyupingtaigwdlrukoushoujiban.com.cn
   - DOMAIN,a.tiyuxiu.com
+  - DOMAIN,tj89.poker
   - DOMAIN,tjblhg.cn
   - DOMAIN,tjfytech.com
   - DOMAIN,tjnkxy.cn
@@ -21941,6 +22186,7 @@ payload:
   - DOMAIN,turbotaxplan.life
   - DOMAIN,turiqeri.com
   - DOMAIN,turnski.club
+  - DOMAIN,api.tusdk.com
   - DOMAIN,tushenbao.com
   - DOMAIN,win5.tustop.com
   - DOMAIN,tutorialjungle.com
@@ -22065,6 +22311,7 @@ payload:
   - DOMAIN,adashx.ut.uc.cn
   - DOMAIN,ads.uc.cn
   - DOMAIN,adtrack.uc.cn
+  - DOMAIN,api.mp.uc.cn
   - DOMAIN,app.uc.cn
   - DOMAIN,applog.uc.cn
   - DOMAIN,applog-perf.uc.cn
@@ -22099,6 +22346,7 @@ payload:
   - DOMAIN,cms.ucweb.com
   - DOMAIN,gjapplog.ucweb.com
   - DOMAIN,gjtrack.ucweb.com
+  - DOMAIN,hk.napi.ucweb.com
   - DOMAIN,i18nmmstat.ucweb.com
   - DOMAIN,insafe.ucweb.com
   - DOMAIN,insight.ucweb.com
@@ -22178,12 +22426,15 @@ payload:
   - DOMAIN,ultrabet-four.icu
   - DOMAIN,ultrabet-giris-019.cam
   - DOMAIN,ultrabet-giris-16.cam
+  - DOMAIN,ultrabet-me.icu
   - DOMAIN,ultrapay.net
   - DOMAIN,ultruth.com
+  - DOMAIN,um-public-panel-prod.s3.amazonaws.com
   - DOMAIN,um1.cn
   - DOMAIN,umapi.cn
   - DOMAIN,umeng.com
   - DOMAIN,gf.umenglog.com
+  - DOMAIN,analytics.umetrip.com
   - DOMAIN,sensors.umetrip.com.cn
   - DOMAIN,umgoods.com
   - DOMAIN,a.umilu.com
@@ -22251,6 +22502,7 @@ payload:
   - DOMAIN,adsoss.uqualities.com
   - DOMAIN,uquyuww76.shop
   - DOMAIN,uqz.com
+  - DOMAIN,ur66.poker
   - DOMAIN,urbe-wending.com.cn
   - DOMAIN,urdisl.com
   - DOMAIN,urgalaxy.com
@@ -22301,7 +22553,6 @@ payload:
   - DOMAIN,usercenter.nx.cn
   - DOMAIN,usercenter.org.cn
   - DOMAIN,usercenter.yn.cn
-  - DOMAIN,usgsupply.shop
   - DOMAIN,ushaqi.com
   - DOMAIN,usn.cc
   - DOMAIN,usrainbet.com
@@ -22326,7 +22577,6 @@ payload:
   - DOMAIN,uu1505.com
   - DOMAIN,uu33au.com
   - DOMAIN,uu654.com
-  - DOMAIN,uucm.cn
   - DOMAIN,uuhl.cn
   - DOMAIN,uuid.top
   - DOMAIN,uulucky.com
@@ -22350,6 +22600,7 @@ payload:
   - DOMAIN,uwgnpkd.cn
   - DOMAIN,uwubbv.cn
   - DOMAIN,uwxj.cn
+  - DOMAIN,ux72.casino
   - DOMAIN,knight.uxiaod.com
   - DOMAIN,uxjw.cn
   - DOMAIN,v2.uyan.cc
@@ -22369,6 +22620,7 @@ payload:
   - DOMAIN,v-google.hl.cn
   - DOMAIN,v-holdings.com.vn
   - DOMAIN,v-ke.com
+  - DOMAIN,api.apk.v-mate.mobi
   - DOMAIN,log.apk.v-mate.mobi
   - DOMAIN,v-telegram.hl.cn
   - DOMAIN,v-v.tech
@@ -22413,11 +22665,13 @@ payload:
   - DOMAIN,collect.vans.com.cn
   - DOMAIN,sea-log-rcv.vansound.com
   - DOMAIN,vapor-whatsapp.com.cn
+  - DOMAIN,api.vasb.cn
   - DOMAIN,vastro.shop
   - DOMAIN,vataotao.com
   - DOMAIN,tz.vay1314.top
   - DOMAIN,vaycasino-qiris.icu
   - DOMAIN,vb-kuailian.com.cn
+  - DOMAIN,vb912.casino
   - DOMAIN,vbe-sbetsports.com.cn
   - DOMAIN,vbio.top
   - DOMAIN,vblog.online
@@ -22430,6 +22684,7 @@ payload:
   - DOMAIN,vdprotocoi.com
   - DOMAIN,vdq-binance.com.cn
   - DOMAIN,ve-kuailian.com.cn
+  - DOMAIN,analytics.umetrip.com.c.vedcdnlb.com
   - DOMAIN,log.veeka.chat
   - DOMAIN,vegaschina.cn
   - DOMAIN,vehicle-aade2026.vip
@@ -22470,6 +22725,7 @@ payload:
   - DOMAIN,vgrdshuyyg.cn
   - DOMAIN,vgtredft.com
   - DOMAIN,vguitarlessons.com
+  - DOMAIN,vgydea.com
   - DOMAIN,m.vheituz.cn
   - DOMAIN,vhgu5ivtew.com
   - DOMAIN,web.m182.vhostgo.com
@@ -22498,6 +22754,7 @@ payload:
   - DOMAIN,www.videonhadat.com
   - DOMAIN,vidiofy.co
   - DOMAIN,vapi.apk.vidmate.net
+  - DOMAIN,apkdata.vidmatefilm.org
   - DOMAIN,conf.vidown.cn
   - DOMAIN,gg.vidown.cn
   - DOMAIN,minisite.vidown.cn
@@ -22533,6 +22790,7 @@ payload:
   - DOMAIN,vip-xzq-sogou.com.cn
   - DOMAIN,vip-yidai-sogou.com.cn
   - DOMAIN,vip-zhiboba-sogou.com.cn
+  - DOMAIN,api.union.vip.com
   - DOMAIN,click.union.vip.com
   - DOMAIN,n-st.vip.com
   - DOMAIN,vip11.club
@@ -22541,6 +22799,7 @@ payload:
   - DOMAIN,vip7337.com
   - DOMAIN,vip777au.com
   - DOMAIN,vip7787.com
+  - DOMAIN,vip8000.poker
   - DOMAIN,vipads.cn
   - DOMAIN,in.vipliangmei.com
   - DOMAIN,vippayqianbaoguanfangxiazaianzhuang.com.cn
@@ -22902,6 +23161,7 @@ payload:
   - DOMAIN,c.vl665.cn
   - DOMAIN,v.vl665.cn
   - DOMAIN,vland-official.com
+  - DOMAIN,apiv7.vlink.cc
   - DOMAIN,vlion.cn
   - DOMAIN,vluomu.cn
   - DOMAIN,m.vmiua.com
@@ -23013,6 +23273,7 @@ payload:
   - DOMAIN,vungle.cn
   - DOMAIN,vv.cc
   - DOMAIN,dash.vv1234.cn
+  - DOMAIN,vv123tv.com
   - DOMAIN,vvcdh.com.cn
   - DOMAIN,vvcdh.net.cn
   - DOMAIN,vvcxz.asia
@@ -23071,6 +23332,7 @@ payload:
   - DOMAIN,wanbiqianbaoappxiazaianzhuangzuixinban.com.cn
   - DOMAIN,wanbomanbetx-promo.cn
   - DOMAIN,wandering-wino.com
+  - DOMAIN,analytics.med.wanfangdata.com.cn
   - DOMAIN,medad.med.wanfangdata.com.cn
   - DOMAIN,wanfeng1.com
   - DOMAIN,wang-whatsapp.com.cn
@@ -23093,7 +23355,9 @@ payload:
   - DOMAIN,wangwangshangliao.hl.cn
   - DOMAIN,wangxiaofei.icu
   - DOMAIN,wangyouxs.cn
+  - DOMAIN,analytics.wangzhanmao.com
   - DOMAIN,wangzheqp24xiaoshirengongkefu.com.cn
+  - DOMAIN,analytics.wanmei.com
   - DOMAIN,analytics-gw.games.wanmei.com
   - DOMAIN,clientlog.wanmei.com
   - DOMAIN,dlog.wanmei.com
@@ -23104,7 +23368,6 @@ payload:
   - DOMAIN,wanyuchaowan.com
   - DOMAIN,wap-bet365.com.cn
   - DOMAIN,wap-ebet-qq.cn
-  - DOMAIN,wap-okx.hl.cn
   - DOMAIN,wap-pgslots.com.cn
   - DOMAIN,wap-wendinggame.com.cn
   - DOMAIN,wapadv.com
@@ -23129,6 +23392,7 @@ payload:
   - DOMAIN,watertek.fyi
   - DOMAIN,ggw.watertu.com
   - DOMAIN,bd.watu.cn
+  - DOMAIN,api.anti.wauee.com
   - DOMAIN,wbecrisfro.com
   - DOMAIN,wbesryx.cn
   - DOMAIN,appdownload.wbiao.cn
@@ -23187,7 +23451,6 @@ payload:
   - DOMAIN,web-dingtalk-cn.com.cn
   - DOMAIN,web-dingtalkdingtal.com.cn
   - DOMAIN,web-dod-whatsapp.com.cn
-  - DOMAIN,web-faq-whatsapp.com.cn
   - DOMAIN,web-feats.com
   - DOMAIN,web-google.nm.cn
   - DOMAIN,web-got-whatsapp.com.cn
@@ -23224,6 +23487,8 @@ payload:
   - DOMAIN,webmypc.com
   - DOMAIN,webnjwhatsapp.com.cn
   - DOMAIN,log.webnovel.com
+  - DOMAIN,m.weboser.com
+  - DOMAIN,analyze.webruix.cn
   - DOMAIN,webs-bwin-qq.cn
   - DOMAIN,webs-chrome.com.cn
   - DOMAIN,webs.cn
@@ -23261,6 +23526,7 @@ payload:
   - DOMAIN,tui.weibo.com
   - DOMAIN,widget.weibo.com
   - DOMAIN,weidforum.cn
+  - DOMAIN,api-z.weidian.com
   - DOMAIN,logtake.weidian.com
   - DOMAIN,res.weidiaocha.com
   - DOMAIN,weidingmu.com.cn
@@ -23269,6 +23535,7 @@ payload:
   - DOMAIN,1.weiheshidai.com
   - DOMAIN,weihuikang.com
   - DOMAIN,weikeji.icu
+  - DOMAIN,analytics.weilanx.com
   - DOMAIN,weilei.site
   - DOMAIN,ads.weilitoutiao.net
   - DOMAIN,mj.weimob.net
@@ -23325,6 +23592,7 @@ payload:
   - DOMAIN,westbanks2026.vip
   - DOMAIN,westernunion.cloud
   - DOMAIN,westib.cn
+  - DOMAIN,westlake-winker.top
   - DOMAIN,westnorths.cn
   - DOMAIN,crashsight.wetest.net
   - DOMAIN,perfsight.wetest.net
@@ -23348,7 +23616,6 @@ payload:
   - DOMAIN,wharfholdings.com.cn
   - DOMAIN,what-bet365.com.cn
   - DOMAIN,whatappip.asia
-  - DOMAIN,whats-apps.cn
   - DOMAIN,whatsapapp.hl.cn
   - DOMAIN,whatsapp-cps.com.cn
   - DOMAIN,whatsapp-dwon.com.cn
@@ -23389,9 +23656,6 @@ payload:
   - DOMAIN,whzqt.com
   - DOMAIN,damawang.wicp.net
   - DOMAIN,rouji5200.wicp.net
-  - DOMAIN,24e26s2854.wicp.vip
-  - DOMAIN,273o4d5660.wicp.vip
-  - DOMAIN,27ow345733.wicp.vip
   - DOMAIN,36ho560717.wicp.vip
   - DOMAIN,3t254q3120.wicp.vip
   - DOMAIN,widbylabel.com
@@ -23537,6 +23801,7 @@ payload:
   - DOMAIN,winwin96.com
   - DOMAIN,winwinfly.asia
   - DOMAIN,winwingedu.com
+  - DOMAIN,winwinpay.cn
   - DOMAIN,winwins.cn
   - DOMAIN,winwinsc.com
   - DOMAIN,winwinsports.com.cn
@@ -23575,6 +23840,7 @@ payload:
   - DOMAIN,wjxcdn.com
   - DOMAIN,wk-htx.hl.cn
   - DOMAIN,wk-zrp-whatsapp.com.cn
+  - DOMAIN,h1.wk2.com
   - DOMAIN,wkanx.com
   - DOMAIN,wkp-zm-whatsapp.com.cn
   - DOMAIN,lm1.wkpcw.cn
@@ -23600,11 +23866,13 @@ payload:
   - DOMAIN,wnunisa.com
   - DOMAIN,wnvabhxh.cc
   - DOMAIN,wny-kuailian.com.cn
+  - DOMAIN,hmrz.wo.cn
   - DOMAIN,woaifeishu.com.cn
   - DOMAIN,wobeg.com
   - DOMAIN,wohuitao.cn
   - DOMAIN,wok-google.com.cn
   - DOMAIN,womenwan.com
+  - DOMAIN,analytics.wondershare.cc
   - DOMAIN,matomo.wondershare.cn
   - DOMAIN,cbs.wondershare.com
   - DOMAIN,event.wondershare.com
@@ -23616,17 +23884,16 @@ payload:
   - DOMAIN,woopami.com
   - DOMAIN,woospin.org
   - DOMAIN,woospin.vip
+  - DOMAIN,analytics.woozooo.com
   - DOMAIN,statics.woozooo.com
   - DOMAIN,woqianbaogf.com.cn
   - DOMAIN,word-bet365.com.cn
-  - DOMAIN,shelf.word-whatsapp-8.com.cn
   - DOMAIN,work-ding.com.cn
   - DOMAIN,work-sougou.com.cn
   - DOMAIN,workflowr.cloud
   - DOMAIN,chat.grup.whatsappp.workzs.com
   - DOMAIN,whatsapp18.workzs.com
   - DOMAIN,world-cup-bodingtbao.com.cn
-  - DOMAIN,290684.en.world-stone.com
   - DOMAIN,cept.en.world-stone.com
   - DOMAIN,world-wendinggame.com.cn
   - DOMAIN,world99aud.com
@@ -23741,6 +24008,13 @@ payload:
   - DOMAIN,update.wps.cn
   - DOMAIN,vipapi.wps.cn
   - DOMAIN,wpsweb-dc.wps.cn
+  - DOMAIN,api-ad-adapter.wps.com
+  - DOMAIN,api-ad-adapter-ff.wps.com
+  - DOMAIN,api-ad-adapter-jp.wps.com
+  - DOMAIN,api-ad-adapter-mb.wps.com
+  - DOMAIN,api-ad-adapter-ru.wps.com
+  - DOMAIN,api-ad-adapter-sg.wps.com
+  - DOMAIN,api-ad-adapter-us.wps.com
   - DOMAIN,sentry.wps.com
   - DOMAIN,wps2-office3.com.cn
   - DOMAIN,wps365-cn.com.cn
@@ -23834,7 +24108,6 @@ payload:
   - DOMAIN,wssafe.top
   - DOMAIN,wstart.life
   - DOMAIN,f0.wstx.com
-  - DOMAIN,wsugv.com
   - DOMAIN,mlog.wangsu.com.wswebcdn.com
   - DOMAIN,update.taobao.cn.wswebcdn.com
   - DOMAIN,taoche.cn.wswebpic.com
@@ -24019,8 +24292,10 @@ payload:
   - DOMAIN,wzoom.cn
   - DOMAIN,wzscales.com
   - DOMAIN,wzx037600.cn
+  - DOMAIN,wzzhtc.com
   - DOMAIN,x-diy.cn
   - DOMAIN,x-google.hl.cn
+  - DOMAIN,x-okx.hl.cn
   - DOMAIN,x-safew.com.cn
   - DOMAIN,x-sougou.hl.cn
   - DOMAIN,x-steam.com
@@ -24078,7 +24353,6 @@ payload:
   - DOMAIN,xci7g.cn
   - DOMAIN,xcicvio.cn
   - DOMAIN,server.xcj.pw
-  - DOMAIN,vi12x.xcle.cn
   - DOMAIN,blog.xcnya.cn
   - DOMAIN,xcrrd.com
   - DOMAIN,us.log.xcthings.com
@@ -24091,6 +24365,9 @@ payload:
   - DOMAIN,xdcjr.cn
   - DOMAIN,xdcq3.com
   - DOMAIN,xdd.info
+  - DOMAIN,analytics.xdiarys.com
+  - DOMAIN,analytics1.xdiarys.com
+  - DOMAIN,analytics2.xdiarys.com
   - DOMAIN,stat.xdplt.com
   - DOMAIN,xdrig.com
   - DOMAIN,xdrun.com
@@ -24120,6 +24397,7 @@ payload:
   - DOMAIN,xgc002.com
   - DOMAIN,xgc004.com
   - DOMAIN,xgc09.com
+  - DOMAIN,analytics.xgimi.com
   - DOMAIN,pics.xgo-img.com.cn
   - DOMAIN,img.xgo.com.cn
   - DOMAIN,imp.xgo.com.cn
@@ -24233,6 +24511,12 @@ payload:
   - DOMAIN,a.union.xiaomi.com
   - DOMAIN,activity.hybrid.xiaomi.com
   - DOMAIN,ad.quickapp.hybrid.xiaomi.com
+  - DOMAIN,api.ads.xiaomi.com
+  - DOMAIN,api.hybrid.xiaomi.com
+  - DOMAIN,api.installer.xiaomi.com
+  - DOMAIN,api.miui.security.xiaomi.com
+  - DOMAIN,api.xmpush.xiaomi.com
+  - DOMAIN,api.xmpush.global.xiaomi.com
   - DOMAIN,app.xiaomi.com
   - DOMAIN,app.migc.xiaomi.com
   - DOMAIN,appstore.cdn.pandora.xiaomi.com
@@ -24276,6 +24560,7 @@ payload:
   - DOMAIN,globalvideo.cdn.pandora.intl.xiaomi.com
   - DOMAIN,gstat.pandora.xiaomi.com
   - DOMAIN,heyue.xiaomi.com
+  - DOMAIN,hook.gitv.pandora.xiaomi.com
   - DOMAIN,huosai.xiaomi.com
   - DOMAIN,id-miuilog.sms.intl.xiaomi.com
   - DOMAIN,idmb-api.xmpush.global.xiaomi.com
@@ -24365,6 +24650,9 @@ payload:
   - DOMAIN,xadx.file.market.xiaomi.com
   - DOMAIN,xiazai.xiaomi.com
   - DOMAIN,alisgp-sentry.d.xiaomi.net
+  - DOMAIN,api.device.xiaomi.net
+  - DOMAIN,api.g.micloud.xiaomi.net
+  - DOMAIN,api.micloud.xiaomi.net
   - DOMAIN,bugreport.xiaomi.net
   - DOMAIN,findapi.micloud.xiaomi.net
   - DOMAIN,idmb.app.chat.global.xiaomi.net
@@ -24514,6 +24802,7 @@ payload:
   - DOMAIN,xioooo.com
   - DOMAIN,www8.xitek.com
   - DOMAIN,xitongqingli.com
+  - DOMAIN,hi.xiunm.cn
   - DOMAIN,xiuren.cloud
   - DOMAIN,xiuseyuyan.com
   - DOMAIN,xixiche666.com
@@ -24649,6 +24938,7 @@ payload:
   - DOMAIN,xrci.com
   - DOMAIN,xryrylt.cn
   - DOMAIN,xsao-sbetsports.com.cn
+  - DOMAIN,xsbhly.com
   - DOMAIN,bchina-1.xsfaya.com
   - DOMAIN,xsh-bite.com.cn
   - DOMAIN,xsh-wps.com.cn
@@ -24705,6 +24995,8 @@ payload:
   - DOMAIN,adsp.xunlei.com
   - DOMAIN,advertpay-vip-ssl.xunlei.com
   - DOMAIN,advertpay.vip.xunlei.com
+  - DOMAIN,analytics-union.xunlei.com
+  - DOMAIN,api-u-ssl.xunlei.com
   - DOMAIN,beacon.credit.xunlei.com
   - DOMAIN,ct.niu.xunlei.com
   - DOMAIN,dm.xiazaibao.xunlei.com
@@ -24828,7 +25120,6 @@ payload:
   - DOMAIN,y2wj8.cn
   - DOMAIN,y387.top
   - DOMAIN,y506s.cn
-  - DOMAIN,y61b3.com
   - DOMAIN,y6a7ap3io3.com
   - DOMAIN,y7wr7.cn
   - DOMAIN,y82o3.icu
@@ -24837,7 +25128,6 @@ payload:
   - DOMAIN,y9zp7.com
   - DOMAIN,ya-xin-111.com
   - DOMAIN,ya19si8.lol
-  - DOMAIN,ya1b1.com
   - DOMAIN,nz.yaangs.cn
   - DOMAIN,yab44.com
   - DOMAIN,yabet.cn
@@ -24942,7 +25232,9 @@ payload:
   - DOMAIN,ybrl.com
   - DOMAIN,vm.ybtech.gold
   - DOMAIN,yby31.com
+  - DOMAIN,yby437.cfd
   - DOMAIN,yby438.cfd
+  - DOMAIN,yby450.cfd
   - DOMAIN,ybyjiaoyu.com
   - DOMAIN,ybywedding.com.cn
   - DOMAIN,ybzhao.com
@@ -24955,6 +25247,7 @@ payload:
   - DOMAIN,ychfengshui.com
   - DOMAIN,yckaiji.com
   - DOMAIN,yclaw.com.cn
+  - DOMAIN,apidll.ycrqwl.cn
   - DOMAIN,ycshop.net
   - DOMAIN,ycsit.cn
   - DOMAIN,yctuoyu.com
@@ -25022,6 +25315,7 @@ payload:
   - DOMAIN,yf-kuailian.hl.cn
   - DOMAIN,yfandxt.asia
   - DOMAIN,yfanyi.com.cn
+  - DOMAIN,yfhcloud.com
   - DOMAIN,yfuwchb.cn
   - DOMAIN,yfynwl.com
   - DOMAIN,yfzcuw.cn
@@ -25124,6 +25418,7 @@ payload:
   - DOMAIN,yi-sogou.com.cn
   - DOMAIN,yibeacon.com
   - DOMAIN,ad.yicai.com
+  - DOMAIN,analytics.yicai.com
   - DOMAIN,yicaige.com
   - DOMAIN,yicha.cn
   - DOMAIN,adx.yiche.com
@@ -25133,6 +25428,7 @@ payload:
   - DOMAIN,yicp.net
   - DOMAIN,yidacad.com
   - DOMAIN,yidali.hl.cn
+  - DOMAIN,api.yidaomobi.com
   - DOMAIN,yidaqiquan.com
   - DOMAIN,hw.yideng.co
   - DOMAIN,wm.yideng.co
@@ -25190,6 +25486,7 @@ payload:
   - DOMAIN,yinghua-club.com.cn
   - DOMAIN,yinghua-dmlf.com.cn
   - DOMAIN,yinghua-dongman-guanwang.hl.cn
+  - DOMAIN,yinghua-dq.cn
   - DOMAIN,yinghua-home.org.cn
   - DOMAIN,yinghua-hot.com.cn
   - DOMAIN,yinghua-html5.org.cn
@@ -25218,6 +25515,7 @@ payload:
   - DOMAIN,yinghua-shipina.cn
   - DOMAIN,yinghua-site.org.cn
   - DOMAIN,yinghua-spin.cn
+  - DOMAIN,yinghua-tv.cn
   - DOMAIN,yinghua-video.bj.cn
   - DOMAIN,yinghua-vip.org.cn
   - DOMAIN,yinghua-yh.cn
@@ -25380,6 +25678,7 @@ payload:
   - DOMAIN,yinghuadongmanzaixian4.org.cn
   - DOMAIN,yinghuadongmanzaixianguankan1.com.cn
   - DOMAIN,yinghuadongmanzaixianguankan3.net.cn
+  - DOMAIN,yinghuadongmanzaixianguankan4.net.cn
   - DOMAIN,yinghuadongmanzaixiankan.net.cn
   - DOMAIN,yinghuadongmanzhengban.net.cn
   - DOMAIN,yinghuadongmanzhuanzhudongmanguanfangmenhu.net.cn
@@ -25395,7 +25694,9 @@ payload:
   - DOMAIN,yinghuadyw.com.cn
   - DOMAIN,yinghuadyy.com.cn
   - DOMAIN,yinghuadyyingyuan.hi.cn
+  - DOMAIN,yinghuadyykl.cn
   - DOMAIN,yinghuae.cn
+  - DOMAIN,yinghuaee.cn
   - DOMAIN,yinghuaengine.com
   - DOMAIN,yinghuaeye.com.cn
   - DOMAIN,yinghuafabu.cn
@@ -25436,6 +25737,7 @@ payload:
   - DOMAIN,yinghuakfok.com.cn
   - DOMAIN,yinghuakgyt.com.cn
   - DOMAIN,yinghualanman1.org.cn
+  - DOMAIN,yinghualei.cn
   - DOMAIN,yinghuam.cn
   - DOMAIN,yinghuaman365.com.cn
   - DOMAIN,yinghuaman88.com.cn
@@ -25482,6 +25784,7 @@ payload:
   - DOMAIN,yinghuanime.com.cn
   - DOMAIN,yinghuanio.cn
   - DOMAIN,yinghuanzw.cn
+  - DOMAIN,yinghuao.cn
   - DOMAIN,yinghuaoirs.cn
   - DOMAIN,yinghuaouyy.cn
   - DOMAIN,yinghuaqi.cn
@@ -25489,6 +25792,7 @@ payload:
   - DOMAIN,yinghuaqzkm.cn
   - DOMAIN,yinghuar.cn
   - DOMAIN,yinghuar.com.cn
+  - DOMAIN,yinghuareshuiqi.cn
   - DOMAIN,yinghuari-jkl.cn
   - DOMAIN,yinghuariyu.net.cn
   - DOMAIN,yinghuariyuwangzhan-cn5.cn
@@ -25557,6 +25861,7 @@ payload:
   - DOMAIN,yinghuaspwzn.cn
   - DOMAIN,yinghuaspzhong.com.cn
   - DOMAIN,yinghuaspzxgkan.cn
+  - DOMAIN,yinghuasq.cn
   - DOMAIN,yinghuate.cn
   - DOMAIN,yinghuatextile.com.cn
   - DOMAIN,yinghuating.cn
@@ -25643,6 +25948,7 @@ payload:
   - DOMAIN,yinghuayysy.cn
   - DOMAIN,yinghuayyu.com.cn
   - DOMAIN,yinghuayyuands.cn
+  - DOMAIN,yinghuazaixgkh.cn
   - DOMAIN,yinghuazaixian.com.cn
   - DOMAIN,yinghuazaixiandongman.cn
   - DOMAIN,yinghuazhai.cn
@@ -25661,10 +25967,13 @@ payload:
   - DOMAIN,yingyonghao8.com
   - DOMAIN,img.yingyonghui.com
   - DOMAIN,yinhe.top
+  - DOMAIN,yinliheng.com
   - DOMAIN,yinoo.cn
   - DOMAIN,log.yinshantech.cn
   - DOMAIN,yinsl.cn
   - DOMAIN,yintuprint.com
+  - DOMAIN,analytics.yinxiang.com
+  - DOMAIN,yinyin888.com
   - DOMAIN,yinyuehu.cn
   - DOMAIN,yinyueqishui.com.cn
   - DOMAIN,yiokx.hl.cn
@@ -25697,7 +26006,6 @@ payload:
   - DOMAIN,abc.yjbys.com
   - DOMAIN,d.yjbys.com
   - DOMAIN,da.yjbys.com
-  - DOMAIN,js.yjbys.com
   - DOMAIN,yjdrcz.com
   - DOMAIN,yjds.asia
   - DOMAIN,yjhroot.top
@@ -25705,6 +26013,7 @@ payload:
   - DOMAIN,yjpoker.com.cn
   - DOMAIN,yjrc.net.cn
   - DOMAIN,yjre-wending.com.cn
+  - DOMAIN,qpb1.sohu.com.cname209.yjs-cdn.com
   - DOMAIN,yjtcl.com
   - DOMAIN,ykaitiyuappgwdlrukoushoujiban.com.cn
   - DOMAIN,ykaitiyugwdlrukoushoujiban.com.cn
@@ -25725,7 +26034,6 @@ payload:
   - DOMAIN,ymcdn.cn
   - DOMAIN,yminsgdb.cn
   - DOMAIN,ymjdyp.com
-  - DOMAIN,ymk9.work
   - DOMAIN,ymmobi.com
   - DOMAIN,ymtcc.com
   - DOMAIN,ymtrack.com
@@ -25741,6 +26049,7 @@ payload:
   - DOMAIN,ynrubber.cn
   - DOMAIN,ynsyys.com
   - DOMAIN,ynthfph.cn
+  - DOMAIN,analytics.ynu.edu.cn
   - DOMAIN,ynwcsjhcgby.com
   - DOMAIN,ynyfcz.cn
   - DOMAIN,ynztzh.com
@@ -25839,6 +26148,7 @@ payload:
   - DOMAIN,adashx.ut.youku.com
   - DOMAIN,adx-core.youku.com
   - DOMAIN,adx-open-service.youku.com
+  - DOMAIN,apiv4-iyes.youku.com
   - DOMAIN,b.smartvideo.youku.com
   - DOMAIN,cad.youku.com
   - DOMAIN,dl.m.youku.com
@@ -25856,10 +26166,12 @@ payload:
   - DOMAIN,player-lg.youku.com
   - DOMAIN,playlog.youku.com
   - DOMAIN,push.m.youku.com
+  - DOMAIN,s-adashx.ut.youku.com
   - DOMAIN,s.p.youku.com
   - DOMAIN,sdk.m.youku.com
   - DOMAIN,service.danmu.youku.com
   - DOMAIN,stat-common.youku.com
+  - DOMAIN,statis.api.3g.youku.com
   - DOMAIN,statis.mobile.youku.com
   - DOMAIN,un-acs.youku.com
   - DOMAIN,wan.youku.com
@@ -25875,6 +26187,7 @@ payload:
   - DOMAIN,youmi.net
   - DOMAIN,young-fight.com
   - DOMAIN,global-report.ml.youngjoygame.com
+  - DOMAIN,api.youngle.site
   - DOMAIN,youngrussia.com
   - DOMAIN,youniyouwo.com
   - DOMAIN,youpiantie.com
@@ -25893,6 +26206,7 @@ payload:
   - DOMAIN,youtubeavi.com
   - DOMAIN,youwoai.cn
   - DOMAIN,youwoai.net
+  - DOMAIN,dev.tg.youxi.com
   - DOMAIN,d1.youxi8848.com
   - DOMAIN,youxiaoad.com
   - DOMAIN,youxiaoxi.top
@@ -25913,6 +26227,7 @@ payload:
   - DOMAIN,yq-kuailian.com.cn
   - DOMAIN,yqiwksu.cn
   - DOMAIN,yqjqsm.com
+  - DOMAIN,yqlxkzs.cn
   - DOMAIN,yqqxybm.asia
   - DOMAIN,yqrxxx.click
   - DOMAIN,yque-wending.com.cn
@@ -25930,14 +26245,13 @@ payload:
   - DOMAIN,log.ys7.com
   - DOMAIN,ysbaojia.com
   - DOMAIN,ysdq.hl.cn
-  - DOMAIN,ysgsq.cn
   - DOMAIN,ysjwj.com
   - DOMAIN,ysont.cn
   - DOMAIN,yspoker.cn
   - DOMAIN,z.ysshj.cn
-  - DOMAIN,ysti.org
   - DOMAIN,yswin.com
   - DOMAIN,yswin3.com
+  - DOMAIN,yt31.casino
   - DOMAIN,ytfengshang.cn
   - DOMAIN,ytiyuappgwrukoushoujiban.com.cn
   - DOMAIN,ytiyuappgwrukoushoujibanbaidu.com.cn
@@ -25972,7 +26286,6 @@ payload:
   - DOMAIN,yuguz.com
   - DOMAIN,yujianweb.cn
   - DOMAIN,yujie88.com
-  - DOMAIN,yujinshan.cn
   - DOMAIN,yumimobi.com
   - DOMAIN,yummy-bet365.com.cn
   - DOMAIN,yummy-wendingyule.com.cn
@@ -26042,7 +26355,6 @@ payload:
   - DOMAIN,hw-ot-ad.a.yximgs.com
   - DOMAIN,hw-p2p-v2.pull.yximgs.com
   - DOMAIN,hw-p2p.pull.yximgs.com
-  - DOMAIN,js-ad.a.yximgs.com
   - DOMAIN,ks-p2p-v2.pull.yximgs.com
   - DOMAIN,ks-p2p.pull.yximgs.com
   - DOMAIN,ks.pull.yximgs.com
@@ -26060,7 +26372,6 @@ payload:
   - DOMAIN,bbcc.yxlady.com
   - DOMAIN,dm50.yxlady.com
   - DOMAIN,dm53.yxlady.com
-  - DOMAIN,js50.yxlady.com
   - DOMAIN,mmcc.yxlady.com
   - DOMAIN,bfer.yxle.cn
   - DOMAIN,yxu-9betsports.com.cn
@@ -26109,7 +26420,7 @@ payload:
   - DOMAIN,z-openclaw.com.cn
   - DOMAIN,z0rto0758.com
   - DOMAIN,z1-binance.com.cn
-  - DOMAIN,z6.com
+  - DOMAIN,z62.poker
   - DOMAIN,z650.cn
   - DOMAIN,z6j.cn
   - DOMAIN,z7293.cn
@@ -26182,6 +26493,7 @@ payload:
   - DOMAIN,zcuke.com
   - DOMAIN,zdgautoglass.com
   - DOMAIN,zdgx.net
+  - DOMAIN,zdiban.cn
   - DOMAIN,zdkuailian.com.cn
   - DOMAIN,s2.zdmimg.com
   - DOMAIN,sentry-monitor-new.zdmimg.com
@@ -26204,6 +26516,12 @@ payload:
   - DOMAIN,zellerfeldstudio.shop
   - DOMAIN,zentravodigital.com
   - DOMAIN,zephiloyd.com
+  - DOMAIN,api-analytics.zepp.com
+  - DOMAIN,api-analytics-cn.zepp.com
+  - DOMAIN,api-analytics-cn3.zepp.com
+  - DOMAIN,api-analytics-de.zepp.com
+  - DOMAIN,api-analytics-us.zepp.com
+  - DOMAIN,api-analytics-us3.zepp.com
   - DOMAIN,app-analytics.zepp.com
   - DOMAIN,app-analytics-de.zepp.com
   - DOMAIN,app-analytics-ru.zepp.com
@@ -26212,6 +26530,7 @@ payload:
   - DOMAIN,app-analytics-us3.zepp.com
   - DOMAIN,zerkalo-1leonbetss.lol
   - DOMAIN,zerkalo-leonbets14.lol
+  - DOMAIN,zerkalo-leonbets31.lol
   - DOMAIN,status.zeruns.com
   - DOMAIN,zesenai.com
   - DOMAIN,zeszo.cn
@@ -26284,6 +26603,7 @@ payload:
   - DOMAIN,zh-safew-com.hl.cn
   - DOMAIN,zh-telegramxz.com.cn
   - DOMAIN,zh-trustwallet.cn
+  - DOMAIN,zh-wellbet-qq.cn
   - DOMAIN,zh-wendinggame.com.cn
   - DOMAIN,zh-wendinggames.com.cn
   - DOMAIN,zh-wintop.com
@@ -26321,6 +26641,7 @@ payload:
   - DOMAIN,status.zhaoting.li
   - DOMAIN,zhaoyaodianshijumianfeiguankanqanjwanzhengban.com.cn
   - DOMAIN,zhaozecheng.cn
+  - DOMAIN,analytics.zhaozi.cn
   - DOMAIN,slotabrosdev.zharev.com
   - DOMAIN,slotabrosuat.zharev.com
   - DOMAIN,zhatuogz.com
@@ -26370,6 +26691,7 @@ payload:
   - DOMAIN,zhihu-web-analytics.zhihu.com
   - DOMAIN,zhihuanai.com
   - DOMAIN,collector2c.zhihuishu.com
+  - DOMAIN,analytics.zhihuiya.com
   - DOMAIN,zhijianxx.top
   - DOMAIN,zhijin.net
   - DOMAIN,zhikey.com
@@ -26598,6 +26920,7 @@ payload:
   - DOMAIN,afp.zol-img.com.cn
   - DOMAIN,p.zol-img.com.cn
   - DOMAIN,pic.zol-img.com.cn
+  - DOMAIN,api.zol.com
   - DOMAIN,apppv.zol.com.cn
   - DOMAIN,cpro.zol.com.cn
   - DOMAIN,direct.wap.zol.com.cn
@@ -26605,7 +26928,6 @@ payload:
   - DOMAIN,down10d.zol.com.cn
   - DOMAIN,dynamic.zol.com.cn
   - DOMAIN,imp.zol.com.cn
-  - DOMAIN,js.zol.com.cn
   - DOMAIN,mstat.zol.com.cn
   - DOMAIN,p.zol.com.cn
   - DOMAIN,pv.zol.com.cn
@@ -26688,6 +27010,7 @@ payload:
   - DOMAIN,zua.com
   - DOMAIN,zucaionline.com.cn
   - DOMAIN,ad.zui.com
+  - DOMAIN,api.bs.zui.com
   - DOMAIN,lds.zui.com
   - DOMAIN,zuiceshi.net
   - DOMAIN,ad.zuimeitianqi.com
