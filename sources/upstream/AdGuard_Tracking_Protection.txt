@@ -2193,6 +2193,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||fbthirdpartypixel.com^$third-party
 ||tracking.parte.com^$third-party
 ||permutive.app^$third-party
+||prmutv.co^$third-party
 ||f.sen.seg.br^$third-party
 ||stat-feedot.ru^$third-party
 ||analytics.kkb.com.tr^$third-party
@@ -118642,6 +118643,9 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||pa.cdn.uis.awsstatic.com^
+||monitoring.senpai.house^
+||px.washingtonpost.com^
 ||rt.hwupgrade.it^
 ||matomo.5element.by^
 ||snap.licdn.com^
@@ -125633,9 +125637,12 @@ prd.api.bleacherreport.com^
 ||telemetry.dzen.ru^
 ||gtm.temu.com^
 .prod.pr.analytics.console.aws.a2z.com
-||log.shortbread.analytics.console.aws.a2z.com^
+||log.shortbread.console.api.aws^
 ||log.shortbread.aws.dev^
+||shortbread.analytics.console.aws.a2z.com^
+||tools.shortbread.panorama.console.api.aws^
 ||trck.*.prod-na.turntable.sonic.advertising.amazon.dev^
+||d2c.aws.amazon.com^
 ||minerva.devices.a2z.com^
 ||s.pie.org^
 ||t.pie.org^
@@ -534571,7 +534578,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 /impr-trck?
 /prgr-trk?
 ! Umami
-||umami.$domain=~umami.is|~umami.recipes
+||umami.$domain=~umami.is|~umami.recipes|~umami.software
 ! Geo Targetly
 .co/gr?id=
 ! Rybbit
@@ -535276,6 +535283,13 @@ mexc.com#%#//scriptlet('set-local-storage-item', '_yjsu_yjad', '$remove$')
 ||google-analytics.com^$object,redirect=noopjs
 ||googletagmanager.com/gtag/$third-party,object,redirect=noopjs
 !
+! Preventing port scanning
+! TODO: remove aglint directives when https://github.com/AdguardTeam/VscodeAdblockSyntax/issues/160 will be resolved
+! aglint-disable no-invalid-modifiers
+$domain=gettr.com|raycast.com,permissions=loopback-network=()
+$domain=gettr.com|raycast.com,permissions=local-network=()
+! aglint-enable no-invalid-modifiers
+!
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234682#issuecomment-4887914109
 naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.device_sr', '3840x2160', '$.evts[*].nlog_id', 'args', '', 'jsonpath')
 naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '3840x2160', '$.evts[*].nlog_id', 'args', '', 'jsonpath')
@@ -535283,8 +535297,21 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||api.atomicmail.io/v*/users/analytics/
+||api.atomicmail.io/v*/nudges/visit
+||console.aws.amazon.com/panoramaroute|
+||panorama.console.api.aws/panoramaroute|
+||console.api.aws/telemetry/
+||console.aws.a2z.com/telemetry/
+||classicrank.com/api/hi?
+||classicrank.com/assets/cr-analytics.js^
+||assets.voyado.com/jsfiles/analytics_*.min.js
+||blog.hatena.ne.jp/api/log?
 ||ibaotv.com/xhs/c.js^
 ||cdn.diginetica.net/fingerprint/
+||api.alphasquare.co.kr/alphaquest/v1/alphaquests/visits|
+||api.alphasquare.co.kr/insight/v1/posts/increase-view-count|
+||api.alphasquare.co.kr/unleash/proxy/client/metrics|
 ||incogni.com/fpomup/
 ||wikily.gg/*/api/event
 ||hisarhospital.com/fdyr/
@@ -545210,6 +545237,8 @@ d4?appid*type*
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250502
+@@||st-*.dynamicyield.com/st/$domain=platekompaniet.no
 ! https://x.com/etsujiro/status/2133302847160897602
 @@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~third-party
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249780
@@ -550442,6 +550471,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||autoeffort.com^
 ||automaticside.com^
 ||automaticturkey.com^
+||autoooze.com^
 ||autoowns.com^
 ||availablerest.com^
 ||avalonalbum.com^
@@ -551159,6 +551189,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||executeknowledge.com^
 ||exhibitsneeze.com^
 ||existholistic.com^
+||existingwell.com^
 ||exitblocked.com^
 ||expansioneggnog.com^
 ||expertfang.com^
@@ -551168,6 +551199,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||extraliner.com^
 ||extralocker.com^
 ||extramonies.com^
+||extrataco.com^
 ||exuberantedge.com^
 ||fabcharting.com^
 ||fabledglory.com^
@@ -551224,6 +551256,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||feralfop.com^
 ||fewjuice.com^
 ||fewkittens.com^
+||fictioncoop.com^
 ||fieldconfig.com^
 ||figsprotein.com^
 ||figurehunter.net^
@@ -551235,6 +551268,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||finalleague.com^
 ||finaloptics.com^
 ||financefear.com^
+||financegrab.com^
 ||financepunch.com^
 ||findcalculator.com^
 ||findpenny.com^
@@ -551287,10 +551321,12 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||flutteringfireman.com^
 ||fluxdecor.com^
 ||flyflightstar.com^
+||flyrighttees.com^
 ||flystranger.com^
 ||flysupercars.com^
 ||flyyoung.net^
 ||focalvocabulary.com^
+||focusedrider.com^
 ||focusfitwear.com^
 ||folderplan.com^
 ||followborder.com^
@@ -551307,6 +551343,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||forgetfulflowers.com^
 ||forgetfulsnail.com^
 ||fortbeach.com^
+||forthsocial.com^
 ||fortunatemark.com^
 ||fortyninemaps.com^
 ||forwardslashetc.com^
@@ -551328,6 +551365,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||friedone.com^
 ||friendlycrayon.com^
 ||friendlyfold.com^
+||friendlylook.com^
 ||frogator.com^
 ||fronttoad.com^
 ||frozekitchen.com^
@@ -551357,6 +551395,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||gamerone.net^
 ||gammamaximum.com^
 ||gardenovens.com^
+||garterbox.com^
 ||gaslessgrapes.com^
 ||gaudyairplane.com^
 ||gearbubbles.com^
@@ -551391,6 +551430,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||glisteningguide.com^
 ||glisteningsign.com^
 ||glitteringbrook.com^
+||globalgloss.com^
 ||globalorders.net^
 ||globeaqua.com^
 ||gloomyseason.com^
@@ -552614,6 +552654,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||smoggysongs.com^
 ||smoggystation.com^
 ||smoketester.com^
+||snackmittens.com^
 ||snacksalive.com^
 ||snacktoken.com^
 ||snakenecklace.com^
@@ -552686,6 +552727,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||spicesonwheels.com^
 ||spicevikings.com^
 ||spicyframes.com^
+||spicyprints.com^
 ||spiffymachine.com^
 ||spirebaboon.com^
 ||spiredevelop.com^
@@ -552915,6 +552957,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||themangotea.com^
 ||themegoats.com^
 ||themepicker.com^
+||themerun.com^
 ||thepetcube.com^
 ||thepowerstones.com^
 ||therapeuticcars.com^
@@ -553209,6 +553252,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||wordchip.com^
 ||wordsthatfit.com^
 ||workhorsefunds.com^
+||workingeagle.com^
 ||workoperation.com^
 ||workplacelight.com^
 ||workwithdrones.com^
