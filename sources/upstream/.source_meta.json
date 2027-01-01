@@ -9,40 +9,40 @@
     "updated_at": "2026-12-31 19:51:05"
   },
   "AdGuard_Annoyances.txt": {
-    "etag": "W/\"96cb7134ff54ad433552b0fbd1011932c07a5cc4a3d1b72bfd1ec9cc8ebe4966\"",
+    "etag": "W/\"29ab5e6c27147c413f81967af0e476a5255f5f0d9ee4ebb537cf64a1c9376334\"",
     "filename": "AdGuard_Annoyances.txt",
     "last_modified": "",
-    "lines": 72864,
-    "sha256": "1529d5a41f597aaee601bd03b2a1c24a5ebb4f6affbb00e5e53ac70493827dac",
+    "lines": 72876,
+    "sha256": "8ba5c7166d7f5a4f8cf1abc1aada48a021f5b41feee49b1af59c2ce925a5d848",
     "source_url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_14_Annoyances/filter.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:53"
   },
   "AdGuard_Base_filter.txt": {
-    "etag": "W/\"d34b9efca9dab9c3ecbb256869ec78ba7ad163ff7215d671f25712628a056588\"",
+    "etag": "W/\"9c1d28316b2816e54bb213091b1925583bc36b2bf3b5c05dbcafd9089e45c9db\"",
     "filename": "AdGuard_Base_filter.txt",
     "last_modified": "",
-    "lines": 176403,
-    "sha256": "3b8153f6713e1d019115f01b0b129c19753e54c45a03a2eaedf9a6243b428065",
+    "lines": 176778,
+    "sha256": "9844e1141f0fb5a7a3a6d984f39d569b41d39a69b46356c161352915bd470732",
     "source_url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
-    "updated_at": "2026-12-31 19:51:07"
+    "updated_at": "2027-01-01 20:06:53"
   },
   "AdGuard_Chinese_filter.txt": {
-    "etag": "W/\"12ac4d91c73f3f9120c8ddcdd02b4ba0e005355317f4ba8e72d619247b0364ff\"",
+    "etag": "W/\"2ef24c4c2a4aa1680032dc143f07ec19e34bc3421c19df3f18a8c71818930a0b\"",
     "filename": "AdGuard_Chinese_filter.txt",
     "last_modified": "",
-    "lines": 21860,
-    "sha256": "225fdff564cfb5ab1cd2828c3ae724a1160d8b024790c63a6ed180153d6d482a",
+    "lines": 21876,
+    "sha256": "3335a0f901ebb248e2d9b580fe7daac0b5ee69837e02045eaa0c8c92759302ad",
     "source_url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_224_Chinese/filter.txt",
-    "updated_at": "2026-12-31 19:51:05"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "AdGuard_DNS_filter.txt": {
-    "etag": "W/\"6b3629c2-4f5b58\"",
+    "etag": "W/\"6b377b2e-4f7d18\"",
     "filename": "AdGuard_DNS_filter.txt",
-    "last_modified": "Thu, 31 Dec 2026 10:09:06 GMT",
-    "lines": 214756,
-    "sha256": "43608fe41901d971e58dae6807b184c7e075814ab62cd8025449e6ce98a4f0ff",
+    "last_modified": "Fri, 01 Jan 2027 10:08:46 GMT",
+    "lines": 215148,
+    "sha256": "c729ade23add39fc63c2a6ca998ac5915ff442cd1938d485de1d7635c3569327",
     "source_url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:53"
   },
   "AdGuard_Mobile_Ads_filter.txt": {
     "etag": "W/\"c5edde575e8d67adb8220ae93ba9b4c285168cafc26c944aeb3b936582d2c5ee\"",
@@ -54,22 +54,22 @@
     "updated_at": "2026-12-30 19:28:22"
   },
   "AdGuard_Tracking_Protection.txt": {
-    "etag": "W/\"dbbd9aaa3a308ddc8a9821d4705a9b621969d2d3fdbf0980866704d392dca50b\"",
+    "etag": "W/\"61ee7007f15be0a35855124c9cffd852296164167434db010c30aa3edf15e23e\"",
     "filename": "AdGuard_Tracking_Protection.txt",
     "last_modified": "",
-    "lines": 189797,
-    "sha256": "71db1f7291b449b4b8543ef64b8ef7f9fd1dc3d95ceb51a69aac204e8351b14e",
+    "lines": 189813,
+    "sha256": "5128d066a8aac8a6f9b3bee4da51c1ab3be1213715f3fb8109def4a13e4b5039",
     "source_url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:53"
   },
   "AdRules_DNS_List.txt": {
-    "etag": "W/\"3820bf240bdf7ebc82c5693bd7711b8fcf8d7f75981c7d8624207dfce445cb6b\"",
+    "etag": "W/\"89668311dd21a62cc4fc8dce2da4508aaf42f76c072c10695c7b1223851349c6\"",
     "filename": "AdRules_DNS_List.txt",
     "last_modified": "",
-    "lines": 234172,
-    "sha256": "0d5b5ba13237ae1f4fc014254090e667329fa99abc55b8f2591b9b3c41eb36a0",
+    "lines": 234607,
+    "sha256": "3ff7b34855400a5703d10a936305c91faeca85a03a3760dc67f00720ff1789db",
     "source_url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:53"
   },
   "CERT.PL's_Warning_List.txt": {
     "etag": "W/\"69f03b5f-4607cb\"",
@@ -90,40 +90,40 @@
     "updated_at": "2026-12-07 22:45:07"
   },
   "DNS-Blocklists_Light.txt": {
-    "etag": "W/\"b76e30feff181704979ea9272d6c0bd05bb1ba0b47494404825bd199a3511de9\"",
+    "etag": "W/\"f563d10f82c045785dea1c62f12ed6c04afdfd094b1035cb467c39e66b6f3bda\"",
     "filename": "DNS-Blocklists_Light.txt",
     "last_modified": "",
-    "lines": 101758,
-    "sha256": "2314dd7fd59f2486a50d93736f384cbd8975a469fad1f28dc1d3e2258dcf73d0",
+    "lines": 102161,
+    "sha256": "79682e38e5cab85752c34239d7b7e7d6403d67e5849722ca4d1f294b27d689a9",
     "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt",
-    "updated_at": "2026-12-30 19:28:22"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "EasyList.txt": {
-    "etag": "\"cd504edc87da96665beda59895cc4eba:1798717544.804697\"",
+    "etag": "\"e9b118441a5371c2668a33013ad99ba1:1798804601.730185\"",
     "filename": "EasyList.txt",
-    "last_modified": "Thu, 31 Dec 2026 11:44:13 GMT",
-    "lines": 87752,
-    "sha256": "adefa28b8dd5a2a4ea2373c146b5bb94bf26b1ecefc17ffd6a027453b5cf0e4d",
+    "last_modified": "Fri, 01 Jan 2027 11:54:39 GMT",
+    "lines": 88125,
+    "sha256": "d0097c192c3fe8c912d8d8a9e0bae542d164aa3ef02b73697cd233dbdba63c57",
     "source_url": "https://easylist-downloads.adblockplus.org/easylist.txt",
-    "updated_at": "2026-12-31 19:51:07"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "EasyList_China.txt": {
-    "etag": "\"4fc2f3b40d8507e5bf9d1010b627716f:1798717545.085153\"",
+    "etag": "\"1b2db6cd7705a63248fe670851dd4493:1798804602.038471\"",
     "filename": "EasyList_China.txt",
-    "last_modified": "Thu, 31 Dec 2026 11:44:13 GMT",
-    "lines": 17725,
-    "sha256": "9f1fb5b7ade36216c9ee3a538fc917927acf2a211875ecf4cdbf15f822004d05",
+    "last_modified": "Fri, 01 Jan 2027 11:54:39 GMT",
+    "lines": 17737,
+    "sha256": "25c80a95e6ecdd891d770598f3298e92320d30432129275928a7be5eaa3a98e9",
     "source_url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "EasyPrivacy.txt": {
-    "etag": "\"95c0888ff01a6f6e2e4ddebbd3253a0a:1798717546.558668\"",
+    "etag": "\"fe0fecb76d28f26383e4b205bf1d7526:1798805198.269763\"",
     "filename": "EasyPrivacy.txt",
-    "last_modified": "Thu, 31 Dec 2026 11:44:13 GMT",
-    "lines": 54840,
-    "sha256": "4ef72b77ddfaba7012de70890128e34783e56a11dd4a55144810cec91bfb92e7",
+    "last_modified": "Fri, 01 Jan 2027 12:05:02 GMT",
+    "lines": 54842,
+    "sha256": "15eea7e5c8735a046c21f5ea22e66ca72be0f005e21ca45ae50967201b3bafb2",
     "source_url": "https://easylist-downloads.adblockplus.org/easyprivacy.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:53"
   },
   "HaGeZi's_Apple_Tracker_Blocklist.txt": {
     "etag": "W/\"6b263ca5-c83\"",
@@ -135,22 +135,22 @@
     "updated_at": "2026-12-19 17:57:42"
   },
   "HaGeZi's_Badware_Hoster_Blocklist.txt": {
-    "etag": "W/\"6b363846-4e68\"",
+    "etag": "W/\"6b3789c7-4e88\"",
     "filename": "HaGeZi's_Badware_Hoster_Blocklist.txt",
-    "last_modified": "Thu, 31 Dec 2026 11:11:02 GMT",
-    "lines": 1382,
-    "sha256": "1a17a1c4c5aa39cc2cb2ff119a474cb886f8779be2111762aa3e71d8700cc9ec",
+    "last_modified": "Fri, 01 Jan 2027 11:11:03 GMT",
+    "lines": 1384,
+    "sha256": "7d31304ae46443a9a53caa8b5a0bd84599a591932632bdae9fa9e6c24a07cf67",
     "source_url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_55.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "HaGeZi's_Gambling_Blocklist.txt": {
-    "etag": "W/\"ae6b924c0d4a36aaaa4ba5a33e68db1cef22ebe14bb25bfdb8c053484785e137\"",
+    "etag": "W/\"b3a544c81280600a2855b3f2fda4c40149a855df51076cb27ff12e5c25233ad1\"",
     "filename": "HaGeZi's_Gambling_Blocklist.txt",
     "last_modified": "",
-    "lines": 756405,
-    "sha256": "4b8c528eebf4131d205d4c95337c1aba2a623f97cb5e4422d1390a6403000c02",
+    "lines": 764372,
+    "sha256": "2b202e233fa19dc4bfc95ae6e10ca2ddfcff21a459f4091520d77979012d5eb5",
     "source_url": "https://raw.githubusercontent.com/AdguardTeam/HostlistsRegistry/refs/heads/main/filters/other/filter_47_HageziGamblingBlocklist/filter.txt",
-    "updated_at": "2026-12-31 19:51:08"
+    "updated_at": "2027-01-01 20:06:54"
   },
   "HaGeZi's_OPPO_&_Realme_Tracker_Blocklist.txt": {
     "etag": "W/\"d57076b6c4cfd8e873dbce34bd4d159f7d51593da66c3d92b34318e03d519d40\"",
@@ -216,58 +216,58 @@
     "updated_at": "2026-12-29 19:51:28"
   },
   "HageziMultiPro.txt": {
-    "etag": "W/\"bb67742716aa3ed95b4cab105a40e0d610524beabe49a7642bced2dbb63f4887\"",
+    "etag": "W/\"5579fe0f462b64811523cdbf5e5ec9e64fd8cd1c61005048c3cd66c03115b11e\"",
     "filename": "HageziMultiPro.txt",
     "last_modified": "",
-    "lines": 242403,
-    "sha256": "a1078fade9c381a8678bbaf79752a5a48f9b7eab1ab4d086a26b54227c6fb0c6",
+    "lines": 242777,
+    "sha256": "c8bbeb9d2e46b878e02b9e66c435e85a891d5de6e5ad2ee4626b4413b404f4c4",
     "source_url": "https://raw.githubusercontent.com/AdguardTeam/HostlistsRegistry/refs/heads/main/filters/general/filter_48_HageziMultiPro/filter.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:53"
   },
   "Hblock.txt": {
-    "etag": "W/\"6b35b11b-bb69d6\"",
+    "etag": "W/\"6b3702a7-bb7424\"",
     "filename": "Hblock.txt",
-    "last_modified": "Thu, 31 Dec 2026 01:34:19 GMT",
-    "lines": 508410,
-    "sha256": "8a2d3968c0857daff558929e1e6296fcd80fe63ee5eaac8952e579148c2e8f9e",
+    "last_modified": "Fri, 01 Jan 2027 01:34:31 GMT",
+    "lines": 509005,
+    "sha256": "5672cacd970271aa811b674fce5f328ec5d3ea2b4becf9d22d3316553e57d071",
     "source_url": "https://hblock.molinero.dev/hosts_adblock.txt",
-    "updated_at": "2026-12-31 19:51:07"
+    "updated_at": "2027-01-01 20:06:54"
   },
   "Malicious_URL_Blocklist.txt": {
-    "etag": "W/\"6b363846-12b05\"",
+    "etag": "W/\"6b3789c3-131d8\"",
     "filename": "Malicious_URL_Blocklist.txt",
-    "last_modified": "Thu, 31 Dec 2026 11:11:02 GMT",
-    "lines": 3126,
-    "sha256": "c50fa85b5b6bd6d65e2a17f7c80e7bc4aae55fa6350c84109deea130697c0da4",
+    "last_modified": "Fri, 01 Jan 2027 11:10:59 GMT",
+    "lines": 3193,
+    "sha256": "919d98819e8700e91a68e0f72ba858ab0766f1e21ffb1da6a2445f06e11c33da",
     "source_url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "OISD_Basic.txt": {
-    "etag": "\"6b360dbf-968fc\"",
+    "etag": "\"6b376f7f-9501f\"",
     "filename": "OISD_Basic.txt",
-    "last_modified": "Thu, 31 Dec 2026 08:09:35 GMT",
-    "lines": 71434,
-    "sha256": "6b194052b72ec664ad82b33db95aa023a12ecc9c1a38310f94f08bfc07b61c75",
+    "last_modified": "Fri, 01 Jan 2027 09:18:55 GMT",
+    "lines": 70704,
+    "sha256": "5821c3f07f64412942bf5f1a9eb7779e4f78768a286119a001d6519f22ed2ec5",
     "source_url": "https://abp.oisd.nl/basic/",
-    "updated_at": "2026-12-31 19:51:07"
+    "updated_at": "2027-01-01 20:06:54"
   },
   "OISD_Big.txt": {
-    "etag": "\"6b36383b-19946f\"",
+    "etag": "\"6b376f4c-18c0a7\"",
     "filename": "OISD_Big.txt",
-    "last_modified": "Thu, 31 Dec 2026 11:10:51 GMT",
-    "lines": 220806,
-    "sha256": "828222926d791e52c229cccaa82aec52cfe39558b3dc4bce45b2c5c3cdb48026",
+    "last_modified": "Fri, 01 Jan 2027 09:18:04 GMT",
+    "lines": 212265,
+    "sha256": "1b55a4b365dd4af12b2ea1f89b03c1936c28d14ac58132ecf1e8317f33b00737",
     "source_url": "https://big.oisd.nl",
-    "updated_at": "2026-12-31 19:51:08"
+    "updated_at": "2027-01-01 20:06:54"
   },
   "Online_Malicious_URL_Blocklist.txt": {
-    "etag": "\"0ef26c5fa75a439919317d8ec2faf796efc5f36d4da16d33b76f6f1a3f0732cf-gzip\"",
+    "etag": "\"725216eb12890f2fb38769ae12ac2c5d709548733beca6b87c14693f0fb426b9-gzip\"",
     "filename": "Online_Malicious_URL_Blocklist.txt",
-    "last_modified": "Thu, 31 Dec 2026 00:32:04 GMT",
-    "lines": 2543,
-    "sha256": "089a97292c48dfe09fd327a6a5b9adacc8c8ff96463dc03731ffd79d08d38a72",
+    "last_modified": "Fri, 01 Jan 2027 00:31:46 GMT",
+    "lines": 2558,
+    "sha256": "a21a44e1cde515ab6e20ae116b32deea79ad66d4b9aca3c86ca75eacdc6b8f19",
     "source_url": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh-online.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "PeterLowe.txt": {
     "etag": "W/\"995d91db76ba933fbe88b9d57a004da1aec22caf4a050748e737bba96bec048d\"",
@@ -279,13 +279,13 @@
     "updated_at": "2026-12-30 19:28:22"
   },
   "Phishing_URL_Blocklist.txt": {
-    "etag": "W/\"6b363846-6749d\"",
+    "etag": "W/\"6b3789c7-661e9\"",
     "filename": "Phishing_URL_Blocklist.txt",
-    "last_modified": "Thu, 31 Dec 2026 11:11:02 GMT",
-    "lines": 14111,
-    "sha256": "8b97a1bd52a0d6283595a21241aa3565da546b83c6d4779914198380e75b345c",
+    "last_modified": "Fri, 01 Jan 2027 11:11:03 GMT",
+    "lines": 13983,
+    "sha256": "586ce0509f50bda401465b47cdac224cc994dbdb369dbe07effcf6db6ea0aed6",
     "source_url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_30.txt",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "Pollock_hosts.txt": {
     "etag": "W/\"6066c-663687e2434c4\"",
@@ -324,40 +324,40 @@
     "updated_at": "2026-10-31 17:48:01"
   },
   "StevenBlack_hosts.txt": {
-    "etag": "W/\"daf1d658809a1f897a4b7287d5c852e7d41cdf3d92abfba3b3285f50dc7593c6\"",
+    "etag": "W/\"4fdec4bad808934e663e16a15963eef01f8b12c9590160aa178a3b593c3910d2\"",
     "filename": "StevenBlack_hosts.txt",
     "last_modified": "",
-    "lines": 89653,
-    "sha256": "7d2df0caaa43248b1aef6b1bef8a714923f93016b43dd66054524e8790233030",
+    "lines": 90210,
+    "sha256": "dd31f90d261c1027c716c984d0f40bf7c9ee62502ef76309249daab8660bd928",
     "source_url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-    "updated_at": "2026-12-31 19:51:06"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "anti-AD.txt": {
-    "etag": "W/\"154c90da75efaa1d9cc3e502000a54d2e6d1d4b918283c14ff2d20734de51924\"",
+    "etag": "W/\"94724068a123aa31b9041cf6e90d95c3dd728c9180a86f55e006da4fe7582d06\"",
     "filename": "anti-AD.txt",
     "last_modified": "",
-    "lines": 101103,
-    "sha256": "117772796063adc2c7d1a310d871965bbbeba92abb6cc3c02f219698b585842a",
+    "lines": 102519,
+    "sha256": "a1730d4e2d02e5c5348592956730d4e88ac28a0328e30304b8461870703d67cc",
     "source_url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt",
-    "updated_at": "2026-12-29 19:51:29"
+    "updated_at": "2027-01-01 20:06:53"
   },
   "jiekouAD.txt": {
-    "etag": "W/\"f364d18e062c56563f321896423ae882b3224a1bde5a61d04540877f23bfc64c\"",
+    "etag": "W/\"cf4b06f40ca5f0ff651d0a77f087a62664d8e7216ed3f995a7cc9f8a36e4f667\"",
     "filename": "jiekouAD.txt",
     "last_modified": "",
-    "lines": 5944,
-    "sha256": "205b4d74e9d3e913dfc1af7188fc2a5909f5f3977e03d01dc11c4e2409333c2f",
+    "lines": 5946,
+    "sha256": "5542cd77eaa41f44b2f4c612f0c5ee46c354a72ed0960d57993768f12f598dc6",
     "source_url": "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt",
-    "updated_at": "2026-12-30 19:28:22"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "lingeringsound_adblock_auto.txt": {
-    "etag": "W/\"27841b01a4b2e64a21c12f88ee03326e4adbe3232a279464c7562116d0ae3748\"",
+    "etag": "W/\"19b18897fad40ff1c889ea4e9e8716fd54947bfb6bf2c320a8d47ff4e3c51fe5\"",
     "filename": "lingeringsound_adblock_auto.txt",
     "last_modified": "",
-    "lines": 294978,
-    "sha256": "3a37ed20ec3ee92fdb71a651e16d89917ac603ce3450293549ed5173701c56c7",
+    "lines": 295423,
+    "sha256": "3414a3ac8c3f096463ec2fb5183ebb5146d29657da0896de8b05d1f163e7dacc",
     "source_url": "https://raw.githubusercontent.com/lingeringsound/adblock_auto/main/Rules/adblock_auto.txt",
-    "updated_at": "2026-12-31 19:51:07"
+    "updated_at": "2027-01-01 20:06:53"
   },
   "uBlock_Ads.txt": {
     "etag": "W/\"676712010f35c45bf57782593e81d25c78764776e2a5f19ee68f91024cc8b103\"",
@@ -378,13 +378,13 @@
     "updated_at": "2026-12-31 19:51:06"
   },
   "uBlock_Privacy.txt": {
-    "etag": "W/\"58a9c7ca1562a04c4e4f57aebec3e4c21e667196244b53e8e11d4a517bd0785c\"",
+    "etag": "W/\"7755e9604ecb433c30a1a3b5fb9559abc9f82be62d0f2f23ca8555db691e9527\"",
     "filename": "uBlock_Privacy.txt",
     "last_modified": "",
-    "lines": 2950,
-    "sha256": "2122ca8973ea8fc53008ff0a2055a7fe01d477dedd328ea3fa7e73d15d03066c",
+    "lines": 2952,
+    "sha256": "44f452727c42c8def641f2efdaa1ed1431890d0b8f092cae00a6e5717303dee6",
     "source_url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/privacy.txt",
-    "updated_at": "2026-12-26 18:57:26"
+    "updated_at": "2027-01-01 20:06:52"
   },
   "xinggsf_mv.txt": {
     "etag": "W/\"eda83bb4f797bd0948ac80db63f0409295b62996312faab2a1038120b638598e\"",
